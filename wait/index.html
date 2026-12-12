@@ -84,13 +84,13 @@
 
 <main class="gate">
   <h1 data-open-text="الأكاديمية فتحت">الأكاديمية بتفتح ١ يناير ٢٠٢٧</h1>
-  <p class="lede" data-open-text="الدروس بتنزل مسار ورا مسار، والمكتبة مفتوحة تقرا وتحمّل من دلوقتي.">الدروس والتسجيل بيفتحوا يوم الافتتاح. لحد ساعتها المكتبة مفتوحة تقرا وتحمّل.</p>
+  <p class="lede" data-open-text="اختار مسارك وابدأ أول درس، أو افتح المكتبة واقرأ وحمّل الكتب مجانًا.">الدروس والتسجيل بيفتحوا يوم الافتتاح. لحد ساعتها المكتبة مفتوحة تقرا وتحمّل.</p>
 
   <div class="clock" id="clock" aria-live="polite" data-open-hide></div>
   <p class="clock-note" id="clock-note" data-open-hide>باقي على الافتتاح</p>
 
   <h2 class="sec-h2"><span data-open-text="المسارات المتاحة">المسارات اللي بتفتح يوم الافتتاح</span>: <span id="n-tracks">٨</span></h2>
-  <p class="map-note" id="map-note" data-open-text="المسارات دي بتبدأ من الصفر، وكل مسار فيه دروسه وتمارينه.">المسارات دي بتبدأ من الصفر، وكل مسار فيه دروسه وتمارينه. الباقي بينزل مسار ورا مسار بعد الافتتاح.</p>
+  <p class="map-note" id="map-note">المسارات دي بتبدأ من الصفر، وكل مسار فيه دروسه وتمارينه.</p>
   <div class="map" id="map"></div>
 
   <p class="gate-cta" data-launch-cta="ادخل الأكاديمية"></p>
@@ -186,10 +186,8 @@ document.addEventListener("DOMContentLoaded", function () {
   /* عدّاد المكتبة من books.json */
   fetch("../books.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
     var ready = d.books.filter(function (b) { return b.status === "ready"; }).length;
-    var soon = d.books.length - ready;
     document.getElementById("lib-line").textContent =
-      ar(ready) + " " + pl(ready, "كتاب متاح للتحميل", "كتابين متاحين للتحميل", "كتب متاحة للتحميل", "كتاب متاح للتحميل") +
-      (soon ? " · " + ar(soon) + " في الطريق" : "");
+      ar(ready) + " " + pl(ready, "كتاب متاح للتحميل", "كتابين متاحين للتحميل", "كتب متاحة للتحميل", "كتاب متاح للتحميل");
   }).catch(function () {});
 });
 </script>

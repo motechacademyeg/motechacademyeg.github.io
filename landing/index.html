@@ -206,7 +206,7 @@ img{max-width:100%;height:auto}
     <div class="sec-head">
       <p class="eyebrow eyebrow--plain"><span class="rule" aria-hidden="true"></span>اختار بدايتك</p>
       <h2>مساراتك في البرمجة</h2>
-      <p class="sec-sub" id="tracks-sub">كل المسارات بتبدأ من الصفر. خد مسار واحد وامشي فيه لآخره، وآخر كل مسار مشروع كامل بتعمله بإيدك.</p>
+      <p class="sec-sub" id="tracks-sub">اختار المجال اللي يهمك. كل المسارات بتبدأ من الصفر. دوس على القسم عشان تشوف مساراته.</p>
     </div>
 
     <div class="tracks" id="tracks-grid"></div>
@@ -215,7 +215,7 @@ img{max-width:100%;height:auto}
       <span class="library-cover library-icon" aria-hidden="true">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M10 4h4.5A1.5 1.5 0 0 1 16 5.5v13a1.5 1.5 0 0 1-1.5 1.5H10z"/><path d="M17.2 5.3l2.4.6a1.4 1.4 0 0 1 1 1.7l-2.7 11a1.4 1.4 0 0 1-1.7 1l-1.9-.5"/></svg>
       </span>
-      <span class="library-copy"><strong>المكتبة</strong><span id="library-line">كتب الأكاديمية: تقراها هنا أو تحمّلها</span></span>
+      <span class="library-copy"><strong>المكتبة</strong><span id="library-line">كتب الأكاديمية: اقرأها هنا أو حمّلها</span></span>
       <svg class="library-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 16L16 8M16 8H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
     </a>
   </div>
@@ -473,18 +473,16 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
   }
 
   var sections = Course.sections || [{ id: "all", name: "" }];
-  var html = "", openTotal = 0;
+  var html = "";
   sections.forEach(function (s) {
     var items = Course.tracks.filter(function (t) { return (t.section || "all") === s.id; });
     if (!items.length) return;
-    var live = items.filter(function (t) { return Course.trackOpen(t.id); }).length;
-    openTotal += live;
-    var sectionInfo = num(items.length) + ' ' + pl(items.length, "مسار", "مسارين", "مسارات", "مسار") + ' · ';
+    var sectionInfo = num(items.length) + ' ' + pl(items.length, "مسار", "مسارين", "مسارات", "مسار");
     html += '<section class="acc" id="lsec-' + s.id + '">' +
       '<h3 class="acc-h3"><button type="button" class="acc-h" aria-expanded="false" aria-controls="lacc-' + s.id + '" data-sec="' + s.id + '">' +
       '<span class="acc-ic">' + (ICONS[s.id] || "") + '</span>' +
       '<span class="acc-t"><span class="acc-n">' + esc(s.name) + '</span>' +
-      '<span class="acc-m"' + (live ? ' data-open-text="' + sectionInfo + num(live) + ' متاح"' : '') + '>' + sectionInfo + (live ? num(live) + ' بيفتح ١ يناير' : 'لسه بيتكتب') + '</span></span>' +
+      '<span class="acc-m">' + sectionInfo + '</span></span>' +
       '<span class="acc-x" aria-hidden="true"></span></button></h3>' +
       '<div class="acc-body" id="lacc-' + s.id + '" hidden><ul class="trk">';
     items.forEach(function (t, i) {
@@ -517,16 +515,6 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
     if (!was) setOpen(id, true);
   });
 
-  var sub = document.getElementById("tracks-sub");
-  var rest = Course.tracks.length - openTotal;
-  if (sub) {
-    var intro = num(Course.tracks.length) + " " + pl(Course.tracks.length, "مسار", "مسارين", "مسارات", "مسار") +
-      " في " + num(sections.length) + " " + pl(sections.length, "قسم", "قسمين", "أقسام", "قسم") +
-      "، كلهم بيبدأوا من الصفر: " + num(openTotal);
-    var ending = "، و" + num(rest) + " لسه بيتكتبوا. دوس على القسم تشوف مساراته.";
-    sub.textContent = intro + " محتواهم اتكتب وبيفتحوا ١ يناير" + ending;
-    sub.setAttribute("data-open-text", intro + " متاحين دلوقتي" + ending);
-  }
   if (window.moApplyLaunchState) window.moApplyLaunchState();
 });
 </script>
@@ -534,7 +522,6 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 document.addEventListener("DOMContentLoaded", function () {
   fetch("../books.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
     var ready = d.books.filter(function (b) { return b.status === "ready"; }).length;
-    var soon = d.books.length - ready;
     var el = document.getElementById("library-line");
     var n = function (v) { return String(v).replace(/[0-9]/g, function (x) { return "٠١٢٣٤٥٦٧٨٩"[+x]; }); };
     function pl(k, one, two, few, many) {
@@ -547,8 +534,7 @@ document.addEventListener("DOMContentLoaded", function () {
     var bEl = document.getElementById("stat-books");
     if (bEl && ready) bEl.textContent = n(ready);
     if (!el) return;
-    el.textContent = n(ready) + " " + pl(ready, "كتاب متاح للتحميل", "كتابين متاحين للتحميل", "كتب متاحة للتحميل", "كتاب متاح للتحميل") +
-      (soon ? " · " + n(soon) + " " + pl(soon, "كتاب في الطريق", "كتابين في الطريق", "كتب في الطريق", "كتاب في الطريق") : "");
+    el.textContent = n(ready) + " " + pl(ready, "كتاب متاح للتحميل", "كتابين متاحين للتحميل", "كتب متاحة للتحميل", "كتاب متاح للتحميل");
   }).catch(function () {});
 });
 document.addEventListener("error", function (e) {
