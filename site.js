@@ -371,7 +371,7 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
   /* --- المحرر الحر في آخر كل درس --- */
-  if (document.body.hasAttribute("data-lesson")) {
+  if (document.body.hasAttribute("data-lesson") && document.getElementById("editor")) {
     const main = document.getElementById("main");
     if (main && !document.getElementById("lab-nudge")) {
       const sec = document.createElement("section");
@@ -380,7 +380,7 @@ document.addEventListener("DOMContentLoaded", function () {
       sec.innerHTML = '<div class="card">' +
         '<h2 class="card-h" style="font-size:19px;margin:0 0 6px">جرّب الحاجة اللي لسه اتعلمتها هنا</h2>' +
         '<p class="card-s" style="margin:0 0 14px">المحرر الحر: اكتب أي كود وشغّله وشوف الناتج، من غير ما تسيب الدرس.</p>' +
-        '<a class="btn btn-primary" href="editor.html">افتح المحرر</a></div>';
+        '<a class="btn btn-primary" href="#editor">افتح المحرر</a></div>';
       main.appendChild(sec);
     }
   }
