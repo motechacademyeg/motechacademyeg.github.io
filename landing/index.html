@@ -127,8 +127,8 @@ img{max-width:100%;height:auto}
 <section class="stats-strip" aria-label="معلومات الأكاديمية">
   <div class="wrap stats-grid">
     <div class="stat"><strong id="stat-books">٣٥</strong><span>كتاب متاح للتحميل</span></div>
-    <div class="stat"><strong id="stat-tracks">٨</strong><span data-open-text="مسارات متاحة">مسارات بتفتح ١ يناير</span></div>
-    <div class="stat"><strong>٧</strong><span>أقسام برمجة</span></div>
+    <div class="stat"><strong id="stat-tracks"></strong><span data-open-text="مسار متاح">مسار بيفتح ١ يناير</span></div>
+    <div class="stat"><strong id="stat-sections"></strong><span>أقسام برمجة</span></div>
     <div class="stat"><strong>مجانًا</strong><span>بالكامل، مفيش اشتراك</span></div>
   </div>
 </section>
@@ -439,7 +439,7 @@ img{max-width:100%;height:auto}
 })();
 </script>
 
-<script defer src="../course.js?v=2026121304"></script>
+<script defer src="https://motech-lessons.motechacademyeg.workers.dev/course.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
@@ -449,6 +449,8 @@ document.addEventListener("DOMContentLoaded", function () {
   var AR = "٠١٢٣٤٥٦٧٨٩";
   function num(v) { return String(v).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   if (tEl) tEl.textContent = num(open.length);
+  var sEl = document.getElementById("stat-sections");
+  if (sEl && window.Course.sections) sEl.textContent = num(window.Course.sections.length);
 });
 </script>
 <!-- كروت المسارات بتتبني تحت من #tracks-grid. البلوك القديم اللي كان بيبني لينكات لـ track.html اتشال

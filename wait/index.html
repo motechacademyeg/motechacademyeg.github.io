@@ -89,7 +89,7 @@
   <div class="clock" id="clock" aria-live="polite" data-open-hide></div>
   <p class="clock-note" id="clock-note" data-open-hide>باقي على الافتتاح</p>
 
-  <h2 class="sec-h2"><span data-open-text="المسارات المتاحة">المسارات اللي بتفتح يوم الافتتاح</span>: <span id="n-tracks">٨</span></h2>
+  <h2 class="sec-h2"><span data-open-text="المسارات المتاحة">المسارات اللي بتفتح يوم الافتتاح</span><span id="n-tracks"></span></h2>
   <p class="map-note" id="map-note">المسارات دي بتبدأ من الصفر، وكل مسار فيه دروسه وتمارينه.</p>
   <div class="map" id="map"></div>
 
@@ -129,7 +129,7 @@
 </footer>
 
 <script defer src="../site.js?v=2026121304"></script>
-<script src="../course.js?v=2026121304"></script>
+<script defer src="https://motech-lessons.motechacademyeg.workers.dev/course.js"></script>
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   "use strict";
@@ -171,7 +171,8 @@ document.addEventListener("DOMContentLoaded", function () {
     var map = document.getElementById("map");
     var sections = Course.sections || [];
     /* العدد = المسارات الكاملة المتاحة بس، بيتحسب من course.js مش مكتوب بالإيد */
-    var open = Course.tracks.filter(function (t) { return t.available && t.units && t.units.length; });
+    var open = Course.tracks.filter(function (t) { return Course.trackOpen(t.id); });
+    var totalLessons = open.reduce(function (sum, t) { return sum + Course.trackLessons(t.id); }, 0);
     var openIds = open.map(function (t) { return t.section; });
     map.innerHTML = sections.filter(function (s) { return openIds.indexOf(s.id) !== -1; }).map(function (s) {
       var mine = open.filter(function (t) { return t.section === s.id; });
@@ -180,7 +181,9 @@ document.addEventListener("DOMContentLoaded", function () {
       return '<div><b>' + s.name + "</b><span>" + ar(n) + " " + pl(n, "مسار", "مسارين", "مسارات", "مسار") +
         " · " + ar(lessons) + " " + pl(lessons, "درس", "درسين", "دروس", "درس") + "</span></div>";
     }).join("");
-    document.getElementById("n-tracks").textContent = ar(open.length);
+    document.getElementById("n-tracks").textContent = ": " + ar(open.length) + " " +
+      pl(open.length, "مسار", "مسارين", "مسارات", "مسار") + " · " + ar(totalLessons) + " " +
+      pl(totalLessons, "درس", "درسين", "دروس", "درس");
   }
 
   /* عدّاد المكتبة من books.json */
