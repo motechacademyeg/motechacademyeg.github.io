@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:08:00+02:00",
+ "updated": "2026-12-12T22:47:00+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -271,7 +271,7 @@
    "status": "ready",
    "file": "java-book.pdf",
    "promise": "بعد الكتاب ده تكتب برنامج جافا كامل: أنواع وميثودز وكلاسات وواجهات، وتقرا ملفات وتظبط الاستثناءات، وتخلص مشروع دفتر حسابات شغال.",
-   "pages": 64,
+   "pages": 73,
    "chapters": 10,
    "size": "٠٫٢ ميجا",
    "cover": "java-cover.webp",
@@ -336,7 +336,8 @@
     "pm-preview-09.webp",
     "pm-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تاخد فكرة مشروع، تقسّمها لمهام، تحط خطة بمواعيد واقعية، تتابع التقدم، وتتعامل مع التغيير والمخاطر، كله بملفات بسيطة."
+   "promise": "بعد الكتاب ده تاخد فكرة مشروع، تقسّمها لمهام، تحط خطة بمواعيد واقعية، تتابع التقدم، وتتعامل مع التغيير والمخاطر، كله بملفات بسيطة.",
+   "hidden": true
   },
   {
    "id": "uiux-beginner",
@@ -361,7 +362,8 @@
     "uiux-preview-09.webp",
     "uiux-preview-10.webp"
    ],
-   "file": "uiux-book.pdf"
+   "file": "uiux-book.pdf",
+   "hidden": true
   },
   {
    "id": "cpp-beginner",
@@ -411,7 +413,8 @@
     "csharp-preview-08.webp",
     "csharp-preview-09.webp",
     "csharp-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "php-beginner",
@@ -420,7 +423,7 @@
    "title": "PHP للمبتدئين",
    "status": "ready",
    "promise": "بعد الكتاب ده تجهّز بيئة PHP على جهازك، وتكتب متغيرات وشروط وحلقات ومصفوفات ودوال، وتستقبل بيانات نماذج، وتشتغل بجلسات وملفات وقاعدة بيانات بـPDO، وتعمل تطبيق تسجيل ودخول وقائمة شغال.",
-   "pages": 122,
+   "pages": 130,
    "chapters": 13,
    "size": "١٫٤ ميجا",
    "cover": "php-cover.png",
@@ -461,7 +464,8 @@
     "linux-preview-08.webp",
     "linux-preview-09.webp",
     "linux-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "flutter-beginner",
@@ -486,7 +490,8 @@
     "flutter-preview-08.webp",
     "flutter-preview-09.webp",
     "flutter-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "db-beginner",
@@ -511,7 +516,8 @@
     "database-preview-09.webp",
     "database-preview-10.webp"
    ],
-   "file": "database-book.pdf"
+   "file": "database-book.pdf",
+   "hidden": true
   },
   {
    "id": "analytics-beginner",
@@ -536,7 +542,8 @@
     "analytics-preview-10.webp"
    ],
    "cover": "analytics-cover.png",
-   "file": "analytics-book.pdf"
+   "file": "analytics-book.pdf",
+   "hidden": true
   },
   {
    "id": "bi-beginner",
@@ -561,7 +568,8 @@
     "bi-preview-08.webp",
     "bi-preview-09.webp",
     "bi-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "gamedev-beginner",
@@ -586,7 +594,8 @@
     "gamedev-preview-09.webp",
     "gamedev-preview-10.webp"
    ],
-   "file": "gamedev-book.pdf"
+   "file": "gamedev-book.pdf",
+   "hidden": true
   },
   {
    "id": "security-beginner",
@@ -611,7 +620,8 @@
     "security-preview-09.webp",
     "security-preview-10.webp"
    ],
-   "file": "cybersecurity-book.pdf"
+   "file": "cybersecurity-book.pdf",
+   "hidden": true
   },
   {
    "id": "datascience-beginner",
@@ -636,7 +646,8 @@
     "datascience-preview-09.webp",
     "datascience-preview-10.webp"
    ],
-   "file": "datascience-book.pdf"
+   "file": "datascience-book.pdf",
+   "hidden": true
   },
   {
    "id": "robotics-beginner",
@@ -661,7 +672,8 @@
     "robotics-preview-09.webp",
     "robotics-preview-10.webp"
    ],
-   "file": "robotics-book.pdf"
+   "file": "robotics-book.pdf",
+   "hidden": true
   },
   {
    "id": "drones-beginner",
@@ -686,7 +698,8 @@
     "drone-preview-08.webp",
     "drone-preview-09.webp",
     "drone-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "typescript-beginner",
@@ -736,7 +749,8 @@
     "go-preview-09.webp",
     "go-preview-10.webp"
    ],
-   "file": "go-book.pdf"
+   "file": "go-book.pdf",
+   "hidden": true
   },
   {
    "id": "rust-beginner",
@@ -761,7 +775,8 @@
     "rust-preview-08.webp",
     "rust-preview-09.webp",
     "rust-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "kotlin-beginner",
@@ -786,7 +801,8 @@
     "kotlin-preview-08.webp",
     "kotlin-preview-09.webp",
     "kotlin-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "swift-beginner",
@@ -811,7 +827,8 @@
     "swift-preview-09.webp",
     "swift-preview-10.webp"
    ],
-   "file": "swift-book.pdf"
+   "file": "swift-book.pdf",
+   "hidden": true
   },
   {
    "id": "networks-beginner",
@@ -836,7 +853,8 @@
     "networks-preview-09.webp",
     "networks-preview-10.webp"
    ],
-   "file": "networks-book.pdf"
+   "file": "networks-book.pdf",
+   "hidden": true
   },
   {
    "id": "devops-beginner",
@@ -861,7 +879,8 @@
     "devops-preview-09.webp",
     "devops-preview-10.webp"
    ],
-   "file": "devops-book.pdf"
+   "file": "devops-book.pdf",
+   "hidden": true
   },
   {
    "id": "embedded-beginner",
@@ -886,7 +905,8 @@
     "embedded-preview-08.webp",
     "embedded-preview-09.webp",
     "embedded-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "university-beginner",
@@ -911,7 +931,8 @@
     "university-preview-09.webp",
     "university-preview-10.webp"
    ],
-   "file": "student-track-book.pdf"
+   "file": "student-track-book.pdf",
+   "hidden": true
   },
   {
    "id": "git-beginner",
@@ -936,7 +957,8 @@
     "git-preview-09.webp",
     "git-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تعمل مستودع وتتابع كل تغيير في شغلك، وتشتغل على فرع لوحدك، وتدمج الفروع وتصلّح التعارضات، وترفع مشروعك على مستودع بعيد (remote)."
+   "promise": "بعد الكتاب ده تعمل مستودع وتتابع كل تغيير في شغلك، وتشتغل على فرع لوحدك، وتدمج الفروع وتصلّح التعارضات، وترفع مشروعك على مستودع بعيد (remote).",
+   "hidden": true
   },
   {
    "id": "java-intermediate",
@@ -961,7 +983,8 @@
     "java-intermediate-preview-09.webp",
     "java-intermediate-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تكتب كود جافا منظّم: وراثة وواجهات، ومجموعات List وSet وMap، وأنواع عامة، وستريمز وlambda، وتتعامل مع الاستثناءات والملفات، وتخلص مشروع نظام مكتبة شغال."
+   "promise": "بعد الكتاب ده تكتب كود جافا منظّم: وراثة وواجهات، ومجموعات List وSet وMap، وأنواع عامة، وستريمز وlambda، وتتعامل مع الاستثناءات والملفات، وتخلص مشروع نظام مكتبة شغال.",
+   "hidden": true
   },
   {
    "id": "cpp-intermediate",
@@ -986,7 +1009,8 @@
     "cpp-intermediate-preview-08.webp",
     "cpp-intermediate-preview-09.webp",
     "cpp-intermediate-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "js-intermediate",
@@ -1036,7 +1060,8 @@
     "csharp-intermediate-preview-09.webp",
     "csharp-intermediate-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تكتب C# بمستوى أعلى: خصائص وتغليف ووراثة وواجهات، وenums وstructs وrecords، ومجموعات وGenerics وLINQ، وأحداث وشغل غير متزامن، وتخلص مشروع مكتبة صغيرة شغال."
+   "promise": "بعد الكتاب ده تكتب C# بمستوى أعلى: خصائص وتغليف ووراثة وواجهات، وenums وstructs وrecords، ومجموعات وGenerics وLINQ، وأحداث وشغل غير متزامن، وتخلص مشروع مكتبة صغيرة شغال.",
+   "hidden": true
   }
  ],
  "guides": [

@@ -523,6 +523,7 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
   fetch("../books.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+    d.books = (d.books || []).filter(function (b) { return !b.hidden; });
     var ready = d.books.filter(function (b) { return b.status === "ready"; }).length;
     var el = document.getElementById("library-line");
     var n = function (v) { return String(v).replace(/[0-9]/g, function (x) { return "٠١٢٣٤٥٦٧٨٩"[+x]; }); };
