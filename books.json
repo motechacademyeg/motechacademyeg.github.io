@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:47:00+02:00",
+ "updated": "2026-12-12T22:49:00+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -413,8 +413,7 @@
     "csharp-preview-08.webp",
     "csharp-preview-09.webp",
     "csharp-preview-10.webp"
-   ],
-   "hidden": true
+   ]
   },
   {
    "id": "php-beginner",
