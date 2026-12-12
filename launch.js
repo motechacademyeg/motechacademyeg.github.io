@@ -31,6 +31,12 @@
       if (open) hides[i].hidden = true;
     }
 
+    var tracks = document.querySelectorAll("a[data-launch-track]");
+    for (i = 0; i < tracks.length; i++) {
+      el = tracks[i];
+      el.href = open ? LESSONS + "track/" + encodeURIComponent(el.getAttribute("data-launch-track")) + "/" : "/wait/";
+    }
+
     /* زرار الأكاديمية: مفيش أي لينك في الصفحة قبل الافتتاح */
     var slots = document.querySelectorAll("[data-launch-cta]");
     for (i = 0; i < slots.length; i++) {
