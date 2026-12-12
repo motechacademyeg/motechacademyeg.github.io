@@ -25,8 +25,8 @@
 <meta name="theme-color" content="#080A09">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../kufi-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../site.css?v=2026121304">
-<script defer src="../site.js?v=2026121304"></script>
+<link rel="stylesheet" href="../site.css?v=2026121308">
+<script defer src="../site.js?v=2026121308"></script>
 <style>
 /* ---------- المكتبة ---------- */
 .lib-bar {
@@ -233,6 +233,9 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
 }
 .gate-in input:focus { outline: none; border-color: rgba(116,239,192,.6); }
 .gate-in input::placeholder { color: rgba(148,162,155,.55); }
+.gate-consent { display: flex !important; gap: 8px; align-items: flex-start; margin: 12px 0 0 !important; font-size: 12px; color: var(--ink-2); line-height: 1.75; cursor: pointer; }
+.gate-consent input { width: 16px; height: 16px; margin: 2px 0 0; flex: 0 0 16px; accent-color: #74EFC0; }
+.gate-consent span { flex: 1; }
 .gate-err { font-size: 12px; color: #FFB4A8; margin: 8px 0 0; display: none; }
 .gate-err.on { display: block; }
 .gate-acts { display: flex; gap: 8px; margin: 13px 0 0; }
@@ -243,6 +246,16 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
   text-decoration: underline; cursor: pointer;
 }
 .gate-skip.on { display: block; }
+.toast {
+  position: fixed; inset-inline: 16px; bottom: 18px; z-index: 60;
+  max-width: 460px; margin: 0 auto; padding: 12px 16px;
+  background: #14211C; border: 1px solid rgba(116,239,192,.45); border-radius: 12px;
+  color: var(--ink); font-size: 13px; line-height: 1.7; text-align: center;
+  box-shadow: 0 18px 40px -18px rgba(0,0,0,.9);
+  opacity: 0; transform: translateY(10px); pointer-events: none;
+  transition: opacity .18s ease, transform .18s ease;
+}
+.toast.on { opacity: 1; transform: none; }
 
 @media (min-width: 720px) {
   .feature { grid-template-columns: 120px 1fr; gap: 16px; padding: 15px; }
@@ -300,6 +313,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     <p class="lib-note" id="note">الكتاب بينزل لما يخلص، وبيتراجع سطر سطر. اللي جاهز دلوقتي تحت، والباقي لسه بيتكتب.</p>
     <p class="lib-note" id="lib-updated"></p>
   </section>
+  <p class="toast" id="toast" role="status" aria-live="polite"></p>
 </main>
 
 <footer class="ftr">
@@ -335,12 +349,17 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
 
 <dialog class="gate" id="gate" aria-label="تحميل الكتاب">
   <form class="gate-in" id="gate-form" method="dialog" novalidate>
-    <h2>سيب رقم واتساب وابدأ التحميل</h2>
-    <p class="g-lede">الكتب مجانية. سيب رقمك، وأول ما ينزل كتاب جديد هنقولك.</p>
+    <h2>سيب رقم واتساب (اختياري)</h2>
+    <p class="g-lede">الكتب مجانية والتحميل مفتوح من غير رقم. لو سيبت رقمك، هنبعتلك رسالة واحدة بس يوم الافتتاح.</p>
     <label for="gate-phone">رقم الواتساب</label>
     <input id="gate-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel"
            placeholder="01xxxxxxxxx" dir="ltr" maxlength="18">
+    <label class="gate-consent" for="gate-consent">
+      <input id="gate-consent" name="consent" type="checkbox">
+      <span>هنبعتلك رسالة واحدة بس يوم ما الأكاديمية تفتح. مش هنجيب سيرتك في أي حاجة تانية، ولو قلتلي امسح رقمي هيمسح.</span>
+    </label>
     <p class="gate-err" id="gate-err">الرقم مش مظبوط. اكتب رقم مصري زي ٠١٠…</p>
+    <p class="gate-err" id="gate-cerr">لازم توافق على الرسالة الواحدة الأول، أو نزّل من غير رقم.</p>
     <div class="gate-acts">
       <button class="btn btn-primary" type="submit">ابدأ التحميل</button>
       <button class="btn btn-ghost" type="button" id="gate-cancel">بعدين</button>
@@ -360,7 +379,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
      LEADS_ENABLED = false  →  مفيش خانة ومفيش إرسال، والتحميل بيفتح على طول.
      لما يترجع true:  الرقم بيتاخد من خانة المستخدم لما يدوس «إرسال» بس،
      ومفيش أي إرسال تلقائي لرقم محفوظ من غير ما صاحبه يدوس. */
-  var LEADS_ENABLED = false;
+  var LEADS_ENABLED = true;
   var LEAD_ENDPOINT = "https://motech-leads.motechacademyeg.workers.dev/lead";
   var PHONE_KEY = "motech_phone";
 
@@ -436,27 +455,35 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
   }
 
   function sendLead(phone, bookId) {
-    if (!LEADS_ENABLED || !LEAD_ENDPOINT) return;
-    if (!phone) return;
+    if (!LEADS_ENABLED || !LEAD_ENDPOINT) return Promise.resolve(false);
+    if (!phone) return Promise.resolve(false);
     var body = JSON.stringify({
       phone: phone,
       book: bookId || "",
       page: location.pathname,
       ts: new Date().toISOString()
     });
-    try {
-      fetch(LEAD_ENDPOINT, {
-        method: "POST",
-        mode: "no-cors",
-        keepalive: true,
-        headers: { "Content-Type": "text/plain;charset=UTF-8" },
-        body: body
-      }).catch(function () {});
-    } catch (e) {}
+    return fetch(LEAD_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=UTF-8" },
+      body: body
+    }).then(function (r) { return r.ok; }).catch(function () { return false; });
+  }
+
+  /* رسالة قصيرة تحت، بتقول الحقيقة: وصل ولا لأ */
+  function toast(msg) {
+    var t = document.getElementById("toast");
+    if (!t) return;
+    t.textContent = msg;
+    t.classList.add("on");
+    clearTimeout(toast.timer);
+    toast.timer = setTimeout(function () { t.classList.remove("on"); }, 8000);
   }
 
   /* زر التحميل بيفتح الخانة لو الجمع مفتوح. مفيش إرسال لأي رقم محفوظ من غير ما المستخدم يدوس. */
   function askThenDownload(file, bookId) {
+    /* بعد الافتتاح مفيش معنى لرسالة «هنقولك يوم الافتتاح» — التحميل بيفتح على طول */
+    if (window.moIsOpen && window.moIsOpen()) { openFile(file); return; }
     if (!LEADS_ENABLED || !LEAD_ENDPOINT) { openFile(file); return; }
     var gate = document.getElementById("gate");
     gate.setAttribute("data-file", file);
@@ -485,19 +512,33 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     });
     document.getElementById("gate-form").addEventListener("submit", function (e) {
       e.preventDefault();
+      var cerr = document.getElementById("gate-cerr");
+      var consent = document.getElementById("gate-consent");
       var phone = normPhone(input.value);
+      cerr.classList.remove("on");
       if (!phone) {
         err.classList.add("on");
         skip.classList.add("on");
         input.focus();
         return;
       }
+      if (!consent.checked) {
+        cerr.classList.add("on");
+        skip.classList.add("on");
+        consent.focus();
+        return;
+      }
+      err.classList.remove("on");
       var f = gate.getAttribute("data-file");
       var b = gate.getAttribute("data-book");
       rememberPhone(phone);
       closeGate();
-      sendLead(phone, b);
       if (f) openFile(f);
+      sendLead(phone, b).then(function (ok) {
+        toast(ok
+          ? "تم. رقمك وصلنا، وهنبعتلك رسالة واحدة بس يوم الافتتاح."
+          : "التحميل بدأ. بس مقدرناش نسجّل رقمك دلوقتي، جرّب تاني بعد شوية.");
+      });
     });
     gate.addEventListener("click", function (e) { if (e.target === gate) closeGate(); });
   }
