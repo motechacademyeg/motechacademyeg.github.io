@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<script src="../launch.js?v=2026121306"></script>
+<script src="../launch.js?v=2026121307"></script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-open-text="الأكاديمية فتحت · أكاديمية مو تك">الأكاديمية بتفتح ١ يناير · أكاديمية مو تك</title>
@@ -145,8 +145,8 @@ document.addEventListener("DOMContentLoaded", function () {
   }
 
 
-  /* الافتتاح: ١ يناير ٢٠٢٧ الساعة ١٢ بالليل بتوقيت القاهرة */
-  var OPEN_AT = Date.UTC(2026, 11, 31, 22, 0, 0);
+  /* الافتتاح: من launch.js بس (١ يناير ٢٠٢٧، ١٢:٠٥ ص بتوقيت القاهرة) */
+  var OPEN_AT = window.MO_LAUNCH_AT || Date.UTC(2026, 11, 31, 22, 5, 0);
   var clock = document.getElementById("clock"), note = document.getElementById("clock-note");
   function tick() {
     var left = OPEN_AT - Date.now();
