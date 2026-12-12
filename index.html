@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-<script>/* بوابة ما قبل الإطلاق */if(!/wait\.html|library\.html|terms\.html|privacy\.html/.test(location.pathname))location.replace("wait.html");</script>
+<script>/* بوابة ما قبل الإطلاق */if(!/^\/(wait|library|terms|privacy)(\/|$)/.test(location.pathname))location.replace("/wait/");</script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -13,24 +13,24 @@
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="kufi-arabic.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="site.css?v=2026121301">
-<script defer src="site.js?v=2026121250"></script>
-<script defer src="course.js?v=2026121251"></script>
-<script defer src="auth.js?v=2026121250"></script>
+<link rel="stylesheet" href="site.css?v=2026121302">
+<script defer src="site.js?v=2026121302"></script>
+<script defer src="course.js?v=2026121302"></script>
+<script defer src="auth.js?v=2026121302"></script>
 </head>
 <body>
 
 <header class="hdr">
   <div class="hdr-in">
-    <a class="brand" href="index.html">
+    <a class="brand" href="/">
       <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7 4.5 12 9 17"/><path d="M15 7l4.5 5-4.5 5"/></svg></span>
       <span class="brand-name" data-brand></span>
     </a>
     <nav aria-label="التنقل">
-      <a href="wait.html">الأكاديمية</a>
-      <a href="wait.html">المحرر</a>
-      <a href="landing/">عننا</a>
-      <a href="library.html">المكتبة</a>
+      <a href="/wait/">الأكاديمية</a>
+      <a href="/wait/">المحرر</a>
+      <a href="/landing/">عننا</a>
+      <a href="/library/">المكتبة</a>
     </nav>
   </div>
 </header>
@@ -41,7 +41,7 @@
   </div>
 
   <div class="wrap stage" data-tilt>
-    <a class="vcard" href="wait.html">
+    <a class="vcard" href="/wait/">
       <span class="top">
         <span class="chip mint">من ١ يناير ٢٠٢٧</span>
         <span class="chip">الوحدة صفر</span>
@@ -54,12 +54,12 @@
   </div>
 
   <div class="wrap cta reveal">
-    <a class="btn btn-primary" id="cta-start" href="wait.html">اختار لغتك وابدأ</a>
+    <a class="btn btn-primary" id="cta-start" href="/wait/">اختار لغتك وابدأ</a>
     <p class="sub">الأكاديمية بتفتح ١ يناير ٢٠٢٧. من يومها درس جديد جوه الأكاديمية ٦ أيام في الأسبوع، الساعة ٨ بالليل، بالعربي، ومجانًا. والكبسولة على يوتيوب وفيسبوك وتيك توك، الأحد والأربع، الساعة ٦ بالليل، ودي حاجة تانية.</p>
   </div>
 
   <div class="wrap sec reveal">
-    <a class="lrow" href="library.html">
+    <a class="lrow" href="/library/">
       <span class="n" aria-hidden="true"><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H19v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H19v3H6.5A2.5 2.5 0 0 1 4 20.5z"/></svg></span>
       <span><span class="t">المكتبة</span><span class="m">كتب الأكاديمية: تقراها هنا أو تحمّلها</span></span>
       <span class="end" aria-hidden="true">←</span>
@@ -69,14 +69,14 @@
 
 <footer class="ftr">
   <div class="wrap ftr-in">
-    <a class="brand" href="index.html">
+    <a class="brand" href="/">
       <span class="mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 7 4.5 12 9 17"/><path d="M15 7l4.5 5-4.5 5"/></svg></span>
       <span class="brand-name" data-brand></span>
     </a>
     <div class="links">
-      <a href="wait.html">الأكاديمية</a>
-      <a href="library.html">المكتبة</a>
-      <a href="landing/">عننا</a>
+      <a href="/wait/">الأكاديمية</a>
+      <a href="/library/">المكتبة</a>
+      <a href="/landing/">عننا</a>
     </div>
     <p><span data-brand-ar></span>. مجاني بالكامل، مفيش اشتراك.</p>
   </div>
@@ -89,7 +89,7 @@ document.addEventListener("DOMContentLoaded", function () {
     if (!a) return;
     var t = Course.trackId();
     if (localStorage.getItem("kod-track-v1")) {
-      a.href = "wait.html";
+      a.href = "/wait/";
       a.textContent = "كمّل في مسار " + Course.track(t).name;
     }
   } catch (e) {}
