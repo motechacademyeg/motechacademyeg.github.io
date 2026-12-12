@@ -450,40 +450,8 @@ document.addEventListener("DOMContentLoaded", function () {
   if (tEl) tEl.textContent = num(open.length);
 });
 </script>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  "use strict";
-  if (!window.Course) return;
-  var cards = Array.prototype.slice.call(document.querySelectorAll(".tracks .track"));
-  window.Course.tracks.forEach(function (track) {
-    var card = cards.filter(function (item) { return item.getAttribute("data-track-id") === track.id; })[0];
-    if (!card) return;
-    var available = window.Course.trackOpen(track.id) && window.Course.trackLessons(track.id) > 0;
-    var status = card.querySelector(".track-count");
-    if (available && card.tagName !== "A") {
-      var link = document.createElement("a");
-      link.className = card.className + " track-link";
-      link.setAttribute("data-track-id", track.id);
-      link.href = "https://motechacademyeg.github.io/track.html?next=lessons.html";
-      link.setAttribute("aria-label", "ابدأ مسار " + (card.querySelector("h3") ? card.querySelector("h3").textContent : ""));
-      while (card.firstChild) link.appendChild(card.firstChild);
-      card.replaceWith(link);
-      card = link;
-    } else if (!available && card.tagName === "A") {
-      var article = document.createElement("article");
-      article.className = card.className.replace(" track-link", "");
-      article.setAttribute("data-track-id", track.id);
-      while (card.firstChild) article.appendChild(card.firstChild);
-      card.replaceWith(article);
-      card = article;
-    }
-    if (status) {
-      status.textContent = available ? "متاح الآن" : "قريبًا";
-      status.classList.toggle("track-count--soon", !available);
-    }
-  });
-});
-</script>
+<!-- كروت المسارات بتتبني تحت من #tracks-grid. البلوك القديم اللي كان بيبني لينكات لـ track.html اتشال
+     (track.html و lessons.html مش موجودين على Pages — مكانهم الوركر). -->
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
