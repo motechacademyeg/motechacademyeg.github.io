@@ -875,3 +875,18 @@ h1,h2,h3{
   *,*::before,*::after{animation:none!important;transition:none!important}
   .logo .l-brackets,.logo .l-m,.logo .l-word{opacity:1}
 }
+
+/* ---------- التنقل على الموبايل ---------- */
+@media (max-width:1000px){
+  .header-inner{flex-wrap:wrap;row-gap:0;min-height:0;padding-top:12px;padding-bottom:10px}
+  .nav{
+    display:flex;order:3;flex:1 0 100%;margin:0;gap:20px;
+    overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;
+    padding:6px 0 2px;
+  }
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:12.5px;padding:2px 0}
+}
+@media (max-width:560px){
+  .nav{gap:16px}
+}
