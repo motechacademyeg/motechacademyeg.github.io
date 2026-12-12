@@ -2,7 +2,7 @@
    اسم الشركة: مكان واحد بس.
    غيّر الاسم هنا، وهيتغير في كل صفحات الموقع لوحده.
    ========================================================= */
-const BRAND = { name: "Mo Tech Academy", nameAr: "أكاديمية مو تك" };
+const BRAND = { name: "مو تك", nameAr: "أكاديمية مو تك", nameEn: "Mo Tech Academy" };
 
 /* =========================================================
    التحليلات: كام واحد دخل، وأنهي صفحة درس اتفتحت.
@@ -106,6 +106,9 @@ document.addEventListener("DOMContentLoaded", function () {
   });
   document.querySelectorAll("[data-brand-ar]").forEach(function (el) {
     el.textContent = BRAND.nameAr;
+  });
+  document.querySelectorAll("[data-brand-en]").forEach(function (el) {
+    el.textContent = BRAND.nameEn;
   });
 
   /* --- نسخ الكود بضغطة --- */

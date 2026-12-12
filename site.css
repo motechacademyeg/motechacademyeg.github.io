@@ -349,6 +349,7 @@ ul.plain li { margin-bottom: 6px; }
 .ftr a { color: var(--ink-2); }
 .ftr a:hover { color: var(--ink); }
 .ftr .brand { font-size: 13.5px; margin-bottom: 2px; }
+.ftr .ftr-en { font-size: 11.5px; opacity: .75; letter-spacing: .3px; }
 
 /* ---------- صفحة الحساب ---------- */
 .form { display: grid; gap: 10px; }
