@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:49:00+02:00",
+ "updated": "2026-12-12T22:52:00+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -748,8 +748,7 @@
     "go-preview-09.webp",
     "go-preview-10.webp"
    ],
-   "file": "go-book.pdf",
-   "hidden": true
+   "file": "go-book.pdf"
   },
   {
    "id": "rust-beginner",
