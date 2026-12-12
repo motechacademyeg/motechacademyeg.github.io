@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>أكاديمية مو تك | البرمجة قريبة منك</title>
+<meta name="description" content="أكاديمية مو تك بتعلّمك برمجة من الصفر، بالعربي، ومجانًا. كبسولة جديدة كل أحد وأربع، والأكاديمية بتفتح ١ يناير ٢٠٢٧.">
+<meta name="theme-color" content="#080A09">
+<link rel="stylesheet" href="style.css?v=2026121249">
+  <style>
+    a.track-link { display: flex; flex-direction: column; color: inherit; text-decoration: none; }
+    a.track-link:focus-visible { outline: 2px solid var(--mint, #74EFC0); outline-offset: 4px; }
+  #tracks-grid{display:block}
+.tracks-h{font:700 15px var(--head,system-ui);color:var(--text,#fff);margin:22px 0 10px}
+.tracks-h span{color:var(--muted,#8a9);font-weight:600;font-size:13px}
+.tracks-row{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.acc{border:1px solid var(--line2,rgba(255,255,255,.12));border-radius:14px;background:rgba(255,255,255,.02);margin:0 0 12px;overflow:hidden}
+.acc.is-open{border-color:rgba(116,239,192,.32)}
+.acc-h3{margin:0;font-size:1em}
+.acc-h{width:100%;display:flex;align-items:center;gap:12px;padding:14px 16px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;text-align:start}
+.acc-h:focus-visible{outline:2px solid var(--mint);outline-offset:-2px}
+.acc-ic{flex:none;width:40px;height:40px;border-radius:11px;display:flex;align-items:center;justify-content:center;background:rgba(116,239,192,.1);color:var(--mint);border:1px solid rgba(116,239,192,.25)}
+.acc-ic svg{width:21px;height:21px}
+.acc-t{display:flex;flex-direction:column;gap:2px;min-width:0}
+.acc-n{font:700 15.5px var(--head);color:var(--text)}
+.acc-m{font-size:12.5px;color:var(--muted)}
+.acc-x{margin-inline-start:auto;flex:none;width:10px;height:10px;border-inline-end:2px solid currentColor;border-block-end:2px solid currentColor;transform:rotate(45deg);transition:transform .18s;opacity:.7}
+.acc.is-open .acc-x{transform:rotate(-135deg)}
+.acc-body{border-top:1px solid var(--line2);padding:10px 12px 14px}
+.acc-body .trk{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.acc-body .row{display:flex;align-items:center;gap:12px;padding:11px 12px;border:1px solid var(--line2);border-radius:11px;background:rgba(255,255,255,.02);text-decoration:none;color:inherit}
+.acc-body .row.is-open{border-color:rgba(116,239,192,.4)}
+.acc-body .nm{display:block;font:700 14px var(--head);color:var(--text)}
+.acc-body .bl{display:block;font-size:12.5px;color:var(--muted);line-height:1.6;margin-top:2px}
+.acc-body .st{margin-inline-start:auto;flex:none;font-size:11.5px;font-weight:700;color:var(--mint)}
+.acc-body .st.soon{color:var(--muted);font-weight:600}
+.tn{flex:none;width:30px;text-align:center;font:700 12px var(--head);color:var(--mint);opacity:.85}
+@media(max-width:560px){.acc-h{padding:12px}.acc-n{font-size:14px}.acc-body .row{padding:10px;gap:9px}.tn{width:24px}}
+</style>
+<style>
+.stats-strip{padding:0 0 20px}.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.stat{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:15px 10px;background:var(--card);border:1px solid var(--line2);border-radius:14px}.stat strong{font:800 28px/1.2 var(--head);color:var(--mint)}.stat span{font-size:12px;color:var(--muted)}
+a.track-link{display:flex;flex-direction:column;color:inherit;text-decoration:none}a.track-link:focus-visible,.library-card:focus-visible{outline:2px solid var(--mint);outline-offset:4px}.library-card{display:flex;align-items:center;gap:16px;margin-top:14px;padding:16px 20px;background:var(--card);border:1px solid var(--line2);border-radius:14px;transition:border-color .2s,transform .2s}.library-card:hover{border-color:rgba(116,239,192,.35);transform:translateY(-2px)}.library-cover{width:64px;height:90px;object-fit:cover;border-radius:7px;border:1px solid var(--line2);box-shadow:0 6px 16px rgba(0,0,0,.3);flex:none;overflow:hidden}
+.library-icon{display:flex;align-items:center;justify-content:center;background:linear-gradient(160deg,rgba(116,239,192,.16),rgba(116,239,192,.04));color:var(--mint);border-color:rgba(116,239,192,.35)}
+.library-icon svg{width:60%;height:60%}
+img{max-width:100%;height:auto}
+.library-card{overflow:hidden}.library-copy{display:flex;flex-direction:column;gap:3px;min-width:0}.library-copy strong{font:700 15px var(--head);color:var(--text)}.library-copy span{font-size:13px;color:var(--muted)}.library-arrow{width:24px;height:24px;margin-inline-start:auto;flex:none;color:var(--mint)}
+@media(max-width:560px){.stats-grid{grid-template-columns:repeat(2,1fr);gap:8px}.stat{padding:12px 8px}.stat strong{font-size:24px}.library-card{gap:12px;padding:12px}.library-cover{width:52px;height:74px}.library-copy span{font-size:12px}}
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">تخطّي للمحتوى</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="أكاديمية مو تك">
+      <svg viewBox="131 177 637 573" role="img" aria-label="شعار أكاديمية مو تك">
+<g class="l-m"><g transform="translate(448.18,318.55) scale(1.25668)"><path d="M-83.49,102.58 L-82.72,102.50 L-81.97,102.35 L-81.23,102.12 L-80.51,101.83 L-79.82,101.47 L-79.17,101.05 L-78.56,100.57 L-77.99,100.03 L-77.49,99.44 L-77.04,98.81 L-76.65,98.14 L-76.33,97.44 L-76.08,96.72 L-75.90,95.98 L-75.80,95.22 L-75.77,94.47 L-76.90,-18.62 L-76.90,-18.79 L-76.80,-18.65 L-11.34,87.83 L-10.93,88.43 L-10.46,88.99 L-9.93,89.49 L-9.36,89.93 L-8.74,90.32 L-8.08,90.63 L-7.40,90.89 L-6.69,91.07 L-5.96,91.17 L-5.22,91.21 L-4.48,91.17 L-3.74,91.06 L-3.02,90.88 L-2.31,90.62 L-1.62,90.30 L-0.97,89.92 L-0.36,89.47 L0.21,88.97 L0.74,88.42 L1.21,87.82 L1.62,87.18 L64.64,-22.27 L64.73,-22.40 L64.73,-22.25 L63.81,87.30 L63.84,88.03 L63.93,88.74 L64.10,89.45 L64.34,90.12 L64.64,90.77 L65.00,91.38 L65.42,91.94 L65.90,92.46 L66.42,92.92 L67.00,93.33 L67.61,93.67 L68.25,93.95 L68.92,94.16 L69.61,94.30 L70.32,94.37 L71.03,94.37 L103.50,92.64 L104.20,92.57 L104.90,92.42 L105.58,92.21 L106.25,91.93 L106.89,91.59 L107.49,91.19 L108.06,90.72 L108.59,90.21 L109.07,89.65 L109.50,89.05 L109.87,88.41 L110.17,87.74 L110.42,87.04 L110.60,86.33 L110.71,85.61 L110.76,84.88 L113.46,-99.49 L113.43,-100.25 L113.34,-101.00 L113.18,-101.74 L112.95,-102.45 L112.65,-103.14 L112.29,-103.79 L111.87,-104.40 L111.39,-104.96 L110.87,-105.47 L110.30,-105.92 L109.69,-106.31 L109.04,-106.63 L108.37,-106.88 L107.67,-107.06 L106.96,-107.17 L106.24,-107.20 L69.37,-107.00 L68.65,-106.96 L67.93,-106.84 L67.23,-106.66 L66.55,-106.40 L65.89,-106.08 L65.26,-105.69 L64.67,-105.24 L64.13,-104.74 L63.63,-104.18 L63.18,-103.58 L-4.81,-1.42 L-4.91,-1.28 L-5.02,-1.41 L-75.36,-102.69 L-75.84,-103.31 L-76.37,-103.88 L-76.95,-104.39 L-77.58,-104.85 L-78.25,-105.24 L-78.95,-105.57 L-79.69,-105.82 L-80.44,-106.01 L-81.21,-106.12 L-81.98,-106.15 L-122.24,-105.92 L-123.04,-105.88 L-123.84,-105.76 L-124.61,-105.56 L-125.36,-105.28 L-126.08,-104.93 L-126.76,-104.52 L-127.40,-104.03 L-127.99,-103.49 L-128.52,-102.89 L-128.98,-102.24 L-129.39,-101.54 L-129.72,-100.81 L-129.98,-100.05 L-130.16,-99.27 L-130.26,-98.48 L-130.29,-97.67 L-127.01,97.10 L-126.96,97.86 L-126.83,98.61 L-126.63,99.34 L-126.36,100.05 L-126.01,100.72 L-125.60,101.36 L-125.12,101.94 L-124.59,102.48 L-124.00,102.96 L-123.36,103.38 L-122.69,103.74 L-121.98,104.03 L-121.24,104.25 L-120.48,104.39 L-119.71,104.46 L-118.93,104.46 Z" fill="#74EFC0" fill-rule="evenodd"/>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<path d="M-76.83,112.75 L-76.03,112.67 L-75.24,112.51 L-74.47,112.28 L-73.72,111.97 L-73.01,111.59 L-72.33,111.15 L-71.69,110.65 L-71.10,110.09 L-70.57,109.47 L-70.11,108.81 L-69.70,108.12 L-69.37,107.39 L-69.11,106.63 L-68.92,105.86 L-68.81,105.07 L-68.78,104.28 L-69.85,-13.66 L-69.85,-13.83 L-69.75,-13.69 L-1.69,97.22 L-1.26,97.84 L-0.77,98.42 L-0.22,98.94 L0.37,99.40 L1.02,99.80 L1.70,100.13 L2.41,100.39 L3.15,100.57 L3.91,100.68 L4.67,100.72 L5.44,100.68 L6.21,100.56 L6.97,100.37 L7.71,100.10 L8.42,99.77 L9.10,99.37 L9.74,98.90 L10.33,98.37 L10.88,97.80 L11.36,97.17 L11.79,96.50 L77.51,-17.63 L77.59,-17.77 L77.60,-17.61 L76.45,96.48 L76.47,97.24 L76.58,97.99 L76.75,98.72 L76.99,99.42 L77.30,100.09 L77.68,100.73 L78.12,101.31 L78.61,101.85 L79.16,102.33 L79.75,102.75 L80.38,103.11 L81.05,103.40 L81.74,103.61 L82.46,103.76 L83.19,103.83 L83.94,103.82 L117.66,101.95 L118.39,101.87 L119.11,101.72 L119.82,101.50 L120.51,101.21 L121.18,100.85 L121.81,100.43 L122.40,99.95 L122.95,99.41 L123.44,98.83 L123.89,98.20 L124.27,97.53 L124.60,96.83 L124.85,96.11 L125.04,95.37 L125.16,94.62 L125.21,93.86 L128.39,-98.15 L128.37,-98.95 L128.27,-99.73 L128.10,-100.50 L127.86,-101.24 L127.56,-101.96 L127.18,-102.64 L126.75,-103.27 L126.26,-103.86 L125.71,-104.39 L125.12,-104.86 L124.48,-105.26 L123.81,-105.60 L123.11,-105.86 L122.39,-106.05 L121.65,-106.16 L120.90,-106.20 L82.57,-105.97 L81.82,-105.93 L81.08,-105.81 L80.35,-105.62 L79.64,-105.35 L78.95,-105.01 L78.30,-104.61 L77.69,-104.14 L77.12,-103.61 L76.60,-103.03 L76.14,-102.40 L5.23,4.19 L5.12,4.34 L5.01,4.20 L-68.17,-101.43 L-68.66,-102.08 L-69.22,-102.68 L-69.82,-103.21 L-70.48,-103.69 L-71.18,-104.10 L-71.91,-104.44 L-72.68,-104.71 L-73.46,-104.90 L-74.26,-105.01 L-75.07,-105.05 L-117.09,-104.80 L-117.92,-104.75 L-118.75,-104.63 L-119.56,-104.42 L-120.34,-104.13 L-121.10,-103.76 L-121.81,-103.33 L-122.47,-102.82 L-123.09,-102.25 L-123.64,-101.63 L-124.13,-100.95 L-124.55,-100.22 L-124.89,-99.46 L-125.16,-98.66 L-125.36,-97.85 L-125.46,-97.01 L-125.49,-96.17 L-122.20,107.15 L-122.15,107.95 L-122.01,108.73 L-121.80,109.49 L-121.51,110.22 L-121.15,110.92 L-120.72,111.58 L-120.23,112.20 L-119.67,112.76 L-119.06,113.26 L-118.40,113.70 L-117.69,114.07 L-116.95,114.36 L-116.18,114.59 L-115.39,114.74 L-114.58,114.81 L-113.77,114.80 Z" fill="#74EFC0" fill-rule="evenodd"/></g></g>
+<g class="l-brackets"  fill="none" stroke="#74EFC0" stroke-width="52.17" stroke-linecap="round" stroke-linejoin="round"><path d="M245.46,252.82 L174.32,323.96 L245.46,395.11"/><path d="M654.54,252.82 L725.68,323.96 L654.54,395.11"/></g>
+<g class="l-word"><g transform="translate(124.22,691.90) scale(2.07571)"><path d="M35.200 -31.600V-37.400H50.400V-38.100Q50.400 -39.100 49.850 -39.500Q49.300 -39.900 48.300 -39.900H36.500V-44.300Q38.800 -48.200 41.750 -50.550Q44.700 -52.900 48.800 -53.900L51.400 -47.400Q50.000 -47.200 48.700 -46.750Q47.400 -46.300 46.300 -45.700H49.300Q53.700 -45.700 56.000 -43.900Q58.300 -42.100 58.300 -38.600V-31.600ZM27.200 0.000Q17.900 0.000 12.200 -5.800Q6.500 -11.600 6.500 -21.600Q6.500 -24.300 7.000 -27.450Q7.500 -30.600 8.350 -33.450Q9.200 -36.300 10.200 -38.100H27.200Q26.500 -35.000 26.100 -31.700Q25.700 -28.400 25.700 -24.800Q25.700 -20.500 28.250 -17.650Q30.800 -14.800 34.700 -14.800H65.000V-76.000H84.100V-14.800H96.900Q97.400 -14.800 97.400 -14.400V-0.500Q97.400 0.000 96.900 0.000ZM111.400 -66.700Q107.800 -66.700 105.900 -69.000Q104.000 -71.300 104.000 -74.700Q104.000 -78.200 105.900 -80.450Q107.800 -82.700 111.400 -82.700Q114.900 -82.700 116.800 -80.550Q118.700 -78.400 118.700 -74.700Q118.700 -71.000 116.700 -68.850Q114.700 -66.700 111.400 -66.700ZM131.200 -66.700Q127.800 -66.700 125.800 -68.900Q123.800 -71.100 123.800 -74.700Q123.800 -78.400 125.800 -80.550Q127.800 -82.700 131.200 -82.700Q134.600 -82.700 136.550 -80.600Q138.500 -78.500 138.500 -74.700Q138.500 -71.000 136.450 -68.850Q134.400 -66.700 131.200 -66.700ZM95.900 0.000Q95.400 0.000 95.400 -0.500V-14.400Q95.400 -14.800 95.900 -14.800H112.300V-50.200H131.200V0.000ZM247.000 -14.800Q247.500 -14.800 247.500 -14.400V-0.500Q247.500 0.000 247.000 0.000H228.900Q228.400 0.000 228.400 -0.500V-14.400Q228.400 -14.800 228.900 -14.800ZM202.100 25.300Q195.800 25.300 189.900 23.550Q184.000 21.800 179.300 19.000L186.200 5.800Q190.800 8.700 194.750 9.700Q198.700 10.700 202.200 10.700Q207.800 10.700 210.750 7.900Q213.700 5.100 213.700 1.500V0.000H208.000Q193.800 0.000 186.750 -6.500Q179.700 -13.000 179.700 -23.600Q179.700 -32.600 184.550 -38.500Q189.400 -44.400 197.550 -47.300Q205.700 -50.200 215.600 -50.200H232.400V-1.100Q232.400 11.100 224.700 18.200Q217.000 25.300 202.100 25.300ZM213.500 -14.800V-35.400H211.100Q205.600 -35.400 202.150 -32.550Q198.700 -29.700 198.700 -24.700Q198.700 -19.800 201.350 -17.300Q204.000 -14.800 209.600 -14.800ZM245.800 0.000Q245.300 0.000 245.300 -0.500V-14.400Q245.300 -14.800 245.800 -14.800H257.800Q256.400 -17.100 255.250 -20.250Q254.100 -23.400 254.100 -27.400Q254.100 -31.500 255.250 -36.400Q256.400 -41.300 259.500 -45.600Q264.700 -48.500 269.900 -50.100Q275.100 -51.700 280.400 -51.700Q284.400 -51.700 287.800 -50.950Q291.200 -50.200 294.300 -48.700Q300.500 -45.700 303.950 -39.950Q307.400 -34.200 307.400 -27.100Q307.400 -23.100 306.300 -19.350Q305.200 -15.600 302.700 -11.800Q299.300 -6.600 292.300 -3.300Q285.300 0.000 276.100 0.000ZM272.800 -25.800Q272.800 -22.800 273.450 -19.950Q274.100 -17.100 275.100 -14.800H278.100Q280.700 -14.800 283.050 -16.000Q285.400 -17.200 286.900 -19.750Q288.400 -22.300 288.400 -26.100Q288.400 -30.800 285.950 -33.400Q283.500 -36.000 280.100 -36.000Q278.600 -36.000 277.050 -35.550Q275.500 -35.100 274.100 -34.000Q273.400 -32.000 273.100 -29.750Q272.800 -27.500 272.800 -25.800Z" fill="#74EFC0"/></g></g>
+            </svg>
+    </a>
+    <nav class="nav" aria-label="أقسام الصفحة">
+      <a href="#about">تعرف علينا</a>
+      <a href="#tracks">المسارات</a>
+      <a href="#how">الطريقة</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <!-- بعد الأحد ١٣ ديسمبر، ٦ مساءً: غيّر رابط القناة إلى https://youtu.be/vivVfmreKq4 -->
+    <a class="btn btn--primary header-btn" href="https://youtube.com/@motech.academy" target="_blank" rel="noopener noreferrer">اتفرج على الكبسولة</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero">
+  <div class="wrap hero-grid">
+
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span>تعليم برمجة مجاني بالعربي</p>
+      <h1>البرمجة<br><span class="accent">قريبة</span> منك</h1>
+      <p class="hero-sub">كبسولة جديدة كل أحد وأربع، بالعربي ومجانًا، من الصفر.</p>
+      <div class="hero-actions">
+        <!-- بعد الأحد ١٣ ديسمبر، ٦ مساءً: غيّر رابط القناة إلى https://youtu.be/vivVfmreKq4 -->
+        <a class="btn btn--primary" href="https://youtube.com/@motech.academy" target="_blank" rel="noopener noreferrer">اتفرج على الكبسولة</a>
+        <a class="btn btn--ghost" href="#tracks">شوف المسارات</a>
+        <a class="btn btn--primary" href="https://motechacademyeg.github.io/wait.html">ادخل الأكاديمية</a>
+      </div>
+      <p class="hero-note">٣٠ دقيقة في اليوم كفاية تبدأ.</p>
+    </div>
+
+    <div class="hero-visual">
+      <div class="code-card">
+        <div class="code-head">
+          <span class="d r"></span>
+          <span class="d y"></span>
+          <span class="d g"></span>
+          <small>أول خطوة</small>
+        </div>
+        <div class="code-body" dir="ltr">
+          <p><b>01</b> <span class="tok-fn">print</span>("أهلًا يا عالم!")</p>
+          <p><b>02</b></p>
+          <p><b>03</b> <span class="tok-com"># البداية من هنا</span></p>
+          <p><b>04</b></p>
+        </div>
+        <div class="code-foot">أول سطر كود ليك</div>
+      </div>
+      <span class="tag tag--a">من الصفر</span>
+      <span class="tag tag--b">بالعربي ومجانًا</span>
+    </div>
+
+  </div>
+</section>
+
+<section class="stats-strip" aria-label="معلومات الأكاديمية">
+  <div class="wrap stats-grid">
+    <div class="stat"><strong id="stat-lessons">٢٤</strong><span>درس جاهز</span></div>
+    <div class="stat"><strong id="stat-tracks">٤</strong><span>مسارات متاحة</span></div>
+    <div class="stat"><strong>١٠٠٪</strong><span>شرح عربي بالكامل</span></div>
+    <div class="stat"><strong>مجانًا</strong><span>بالكامل، مفيش اشتراك</span></div>
+  </div>
+</section>
+
+<section class="lesson" id="opening">
+  <div class="wrap">
+    <div class="lesson-card">
+      <div class="lesson-info">
+        <span class="small-label">خليك جاهز</span>
+        <h2 id="cd-title">افتتاح الأكاديمية</h2>
+        <p id="cd-sub">الجمعة ١ يناير ٢٠٢٧، ١٢ بالليل. ساعتها الموقع بيفتح، وكل درس هيبقى له صفحة</p>
+      </div>
+      <div class="lesson-timer">
+        <span class="timer-label" id="timer-status">فاضل على افتتاح الأكاديمية</span>
+        <div class="count" id="countdown">
+          <span class="count-cell"><span class="count-num" id="cd-days">٠٠</span><span class="count-unit">يوم</span></span>
+          <span class="count-cell"><span class="count-num" id="cd-hours">٠٠</span><span class="count-unit">ساعة</span></span>
+          <span class="count-cell"><span class="count-num" id="cd-mins">٠٠</span><span class="count-unit">دقيقة</span></span>
+          <span class="count-cell"><span class="count-num" id="cd-secs">٠٠</span><span class="count-unit">ثانية</span></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="capsule">
+      <p class="capsule-line">كبسولة جديدة كل أحد وأربع</p>
+      <p class="capsule-note">أول كبسولة الأحد ٦ بالليل على يوتيوب، قبل الافتتاح</p>
+      <p class="capsule-note">يعني: الكبسولات بتبدأ الأحد ٦ بالليل على يوتيوب. الموقع نفسه بيفتح ١ يناير الساعة ١٢ بالليل، وكل درس فيه هيبقى له صفحة فيها الشرح المكتوب والتمرين.</p>
+      <p class="capsule-note">الكبسولة حاجة، والدرس اليومي حاجة تانية: الكبسولة فيديو على يوتيوب وفيسبوك وتيك توك، يوم الأحد والأربع، الساعة ٦ بالليل. الدرس اليومي على الموقع جوه الأكاديمية، ٦ أيام في الأسبوع، الساعة ٨ بالليل.</p>
+      <a class="cbtn cbtn--wa capture-btn" href="https://wa.me/201220730161?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%88%D9%84%20%D9%85%D8%A7%20%D8%A7%D9%84%D8%A3%D9%83%D8%A7%D8%AF%D9%8A%D9%85%D9%8A%D8%A9%20%D8%AA%D9%81%D8%AA%D8%AD" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.4"/>
+        </svg>
+        <span class="cbtn-text">
+          <span class="cbtn-title">عايزين نقولك أول ما نفتح؟</span>
+        </span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section about" id="about">
+  <div class="wrap about-grid">
+
+    <div class="about-copy">
+      <p class="eyebrow eyebrow--plain"><span class="rule" aria-hidden="true"></span>تعرف علينا</p>
+      <h2>إحنا مين، وعايزين إيه؟</h2>
+      <p class="lead">مو تك شركة متخصصة في البرمجة وتحليل البيانات، وبنبني أكاديمية عربية بتعلّم البرمجة مجانًا، من الصفر.</p>
+      <p class="body">اللي عايزينه إن أي حد يبدأ من المستوى اللي هو فيه، من موبايله، في ٣٠ دقيقة في اليوم، من غير اشتراك. وكل مسار بيخلص بمشروع كامل بتبنيه بإيدك.</p>
+      <div class="about-tags">
+        <span class="chip chip--mint">مجانًا</span>
+        <span class="chip chip--mint">بالعربي</span>
+        <span class="chip chip--mint">من الصفر</span>
+        
+        <span class="chip">من غير اشتراك</span>
+      </div>
+    </div>
+
+    <figure class="founder">
+      <div class="founder-frame">
+        <div class="founder-img">
+          <img src="founder.jpg" alt="محمد أحمد محمد كامل، مؤسس مو تك" width="900" height="1125" loading="lazy">
+          <span class="founder-sheen" aria-hidden="true"></span>
+        </div>
+      </div>
+      <figcaption>
+        <strong>محمد أحمد محمد كامل</strong>
+        <span>مؤسس مو تك</span>
+      </figcaption>
+    </figure>
+
+  </div>
+</section>
+
+<section class="section" id="tracks">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow eyebrow--plain"><span class="rule" aria-hidden="true"></span>اختار بدايتك</p>
+      <h2>مساراتك في البرمجة</h2>
+      <p class="sec-sub" id="tracks-sub">كل المسارات بتبدأ من الصفر. خد مسار واحد وامشي فيه لآخره، وآخر كل مسار مشروع كامل بتعمله بإيدك.</p>
+    </div>
+
+    <div class="tracks" id="tracks-grid"></div>
+
+    <a class="library-card" href="https://motechacademyeg.github.io/library.html" aria-label="المكتبة، كتب أكاديمية مو تك">
+      <span class="library-cover library-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4H10v16H5.5A1.5 1.5 0 0 1 4 18.5z"/><path d="M10 4h4.5A1.5 1.5 0 0 1 16 5.5v13a1.5 1.5 0 0 1-1.5 1.5H10z"/><path d="M17.2 5.3l2.4.6a1.4 1.4 0 0 1 1 1.7l-2.7 11a1.4 1.4 0 0 1-1.7 1l-1.9-.5"/></svg>
+      </span>
+      <span class="library-copy"><strong>المكتبة</strong><span id="library-line">كتب الأكاديمية: تقراها هنا أو تحمّلها</span></span>
+      <svg class="library-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8 16L16 8M16 8H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow eyebrow--plain"><span class="rule" aria-hidden="true"></span>الطريقة</p>
+      <h2>إزاي بنشتغل؟</h2>
+      <p class="sec-sub">مفيش محاضرات طويلة ولا كلام نظري. تلات حاجات بس، وبتتكرر كل يوم.</p>
+    </div>
+
+    <div class="steps">
+
+      <article class="step">
+        <span class="step-num" aria-hidden="true">١</span>
+        <span class="step-icon" aria-hidden="true">▶</span>
+        <h3>فيديو قصير</h3>
+        <p>الشرح كله في فيديو واحد، على قد اللي محتاجه في اليوم، من غير لف ودوران.</p>
+      </article>
+
+      <article class="step">
+        <span class="step-num" aria-hidden="true">٢</span>
+        <span class="step-icon" aria-hidden="true">&lt;/&gt;</span>
+        <h3>تكتب الكود بإيدك</h3>
+        <p>مش بتتفرج وخلاص. بتكتب كل سطر بإيدك، وتغلط، وتصلّح، وتفهم ليه.</p>
+      </article>
+
+      <article class="step">
+        <span class="step-num" aria-hidden="true">٣</span>
+        <span class="step-icon" aria-hidden="true">✓</span>
+        <h3>تمرين بيصحّح نفسه</h3>
+        <p>بتحل التمرين، والصفحة بتقولك صح ولا غلط في نفس اللحظة، وتوريك فين الغلطة.</p>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section class="section" id="links">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow eyebrow--plain"><span class="rule" aria-hidden="true"></span>خليك قريب مننا</p>
+      <h2>تابعنا على أي منصة</h2>
+      <p class="sec-sub">كل كبسولة جديدة بتنزل على التلات منصات في نفس الوقت. تابع اللي يريحك.</p>
+    </div>
+
+    <div class="links">
+
+      <a class="link-card" href="https://youtube.com/@motech.academy" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <rect x="2.2" y="5.6" width="19.6" height="12.8" rx="4" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M10.4 9.3l4.9 2.7-4.9 2.7z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-name">يوتيوب</span>
+          <span class="link-handle">youtube.com/@motech.academy</span>
+        </span>
+        <svg class="link-go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M8 16L16 8M16 8H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://tiktok.com/@motech_academy" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path fill="currentColor" d="M12.53.02C13.84 0 15.14.01 16.44 0c.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/>
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-name">تيك توك</span>
+          <span class="link-handle">tiktok.com/@motech_academy</span>
+        </span>
+        <svg class="link-go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M8 16L16 8M16 8H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://facebook.com/motechacademyeg" target="_blank" rel="noopener noreferrer">
+        <span class="link-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" focusable="false">
+            <path fill="currentColor" d="M14.6 21v-8.2h2.7l.4-3.2h-3.1V7.5c0-.9.25-1.55 1.58-1.55H17.9V3.1c-.34-.05-1.5-.14-2.85-.14-2.82 0-4.75 1.72-4.75 4.88v1.85H7.5v3.2h2.8V21z"/>
+          </svg>
+        </span>
+        <span class="link-body">
+          <span class="link-name">فيسبوك</span>
+          <span class="link-handle">facebook.com/motechacademyeg</span>
+        </span>
+        <svg class="link-go" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M8 16L16 8M16 8H9.5M16 8v6.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card">
+
+      <div class="contact-copy">
+        <p class="eyebrow eyebrow--plain"><span class="rule" aria-hidden="true"></span>تواصل معنا</p>
+        <h2>كلمنا في أي وقت</h2>
+        <p>سؤال عن الأكاديمية، أو محتاج مساعدة تبدأ، أو عايز تتكلم معانا في حاجة، ابعتلنا على طول.</p>
+      </div>
+
+      <div class="contact-actions">
+
+        <a class="cbtn cbtn--wa" href="https://wa.me/201220730161" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.05-.52-.099-.148-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.4"/>
+          </svg>
+          <span class="cbtn-text">
+            <span class="cbtn-title">واتساب الأكاديمية</span>
+            <span class="cbtn-sub mono" dir="ltr">+20 122 073 0161</span>
+          </span>
+        </a>
+
+        <a class="cbtn cbtn--mail" href="mailto:motechacademyeg@gmail.com">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <rect x="2.5" y="5" width="19" height="14" rx="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/>
+            <path d="M3.6 7.2l8.4 5.9 8.4-5.9" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="cbtn-text">
+            <span class="cbtn-title">إيميل</span>
+            <span class="cbtn-sub" dir="ltr">motechacademyeg@gmail.com</span>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p>أكاديمية مو تك · مجانًا، بالعربي، ومن الصفر.</p>
+    <div class="footer-links">
+      <a href="https://wa.me/201220730161">واتساب الأكاديمية: <span class="mono" dir="ltr">+20 122 073 0161</span></a>
+      <a class="f-mail" href="mailto:motechacademyeg@gmail.com">motechacademyeg@gmail.com</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var OPENING = new Date("2027-01-01T00:00:00+02:00").getTime();
+  var cells = {
+    days: document.getElementById("cd-days"),
+    hours: document.getElementById("cd-hours"),
+    mins: document.getElementById("cd-mins"),
+    secs: document.getElementById("cd-secs")
+  };
+  var status = document.getElementById("timer-status");
+  var title = document.getElementById("cd-title");
+  var sub = document.getElementById("cd-sub");
+  var count = document.getElementById("countdown");
+  var digits = "٠١٢٣٤٥٦٧٨٩";
+  var done = false;
+
+  function fmt(n) {
+    return String(n).padStart(2, "0").replace(/\d/g, function (d) { return digits[d]; });
+  }
+
+  function tick() {
+    var left = OPENING - Date.now();
+    if (left <= 0) {
+      if (!done) {
+        done = true;
+        title.textContent = "الأكاديمية مفتوحة";
+        sub.style.display = "none";
+        count.style.display = "none";
+        status.style.display = "none";
+      }
+      return;
+    }
+    cells.days.textContent = fmt(Math.floor(left / 86400000));
+    cells.hours.textContent = fmt(Math.floor(left / 3600000) % 24);
+    cells.mins.textContent = fmt(Math.floor(left / 60000) % 60);
+    cells.secs.textContent = fmt(Math.floor(left / 1000) % 60);
+  }
+
+  tick();
+  setInterval(tick, 1000);
+
+  var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var img = document.querySelector(".founder-img img");
+  var frame = document.querySelector(".founder");
+  var ticking = false;
+
+  function parallax() {
+    ticking = false;
+    if (!img || !frame) return;
+    var rect = frame.getBoundingClientRect();
+    var vh = window.innerHeight || 800;
+    var progress = (rect.top + rect.height / 2 - vh / 2) / vh;
+    var shift = Math.max(-14, Math.min(14, progress * -22));
+    img.style.setProperty("--py", shift.toFixed(2) + "px");
+  }
+
+  if (!reduce && img) {
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(parallax); }
+    }, { passive: true });
+    window.addEventListener("resize", parallax, { passive: true });
+    parallax();
+  }
+})();
+</script>
+
+<script defer src="../course.js?v=2026121249"></script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  "use strict";
+  if (!window.Course) return;
+  var open = window.Course.tracks.filter(function (t) { return window.Course.trackOpen(t.id); });
+  var lessons = open.reduce(function (n, t) { return n + window.Course.trackLessons(t.id); }, 0);
+  var lEl = document.getElementById("stat-lessons"), tEl = document.getElementById("stat-tracks");
+  var AR = "٠١٢٣٤٥٦٧٨٩";
+  function num(v) { return String(v).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  if (lEl) lEl.textContent = num(lessons);
+  if (tEl) tEl.textContent = num(open.length);
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  "use strict";
+  if (!window.Course) return;
+  var cards = Array.prototype.slice.call(document.querySelectorAll(".tracks .track"));
+  window.Course.tracks.forEach(function (track) {
+    var card = cards.filter(function (item) { return item.getAttribute("data-track-id") === track.id; })[0];
+    if (!card) return;
+    var available = window.Course.trackOpen(track.id) && window.Course.trackLessons(track.id) > 0;
+    var status = card.querySelector(".track-count");
+    if (available && card.tagName !== "A") {
+      var link = document.createElement("a");
+      link.className = card.className + " track-link";
+      link.setAttribute("data-track-id", track.id);
+      link.href = "https://motechacademyeg.github.io/track.html?next=lessons.html";
+      link.setAttribute("aria-label", "ابدأ مسار " + (card.querySelector("h3") ? card.querySelector("h3").textContent : ""));
+      while (card.firstChild) link.appendChild(card.firstChild);
+      card.replaceWith(link);
+      card = link;
+    } else if (!available && card.tagName === "A") {
+      var article = document.createElement("article");
+      article.className = card.className.replace(" track-link", "");
+      article.setAttribute("data-track-id", track.id);
+      while (card.firstChild) article.appendChild(card.firstChild);
+      card.replaceWith(article);
+      card = article;
+    }
+    if (status) {
+      status.textContent = available ? "متاح الآن" : "قريبًا";
+      status.classList.toggle("track-count--soon", !available);
+    }
+  });
+});
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  "use strict";
+  var grid = document.getElementById("tracks-grid");
+  if (!grid || !window.Course) return;
+var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 7 4.5 12 9 17"/><path d="M15 7l4.5 5-4.5 5"/></svg>', 'apps': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>', 'lang': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M7 9.5l2.5 2.5L7 14.5"/><path d="M12.5 15h4"/></svg>', 'data': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 20V10"/><path d="M10 20V4"/><path d="M16 20v-7"/><path d="M22 20H2"/></svg>', 'systems': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>', 'hardware': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg>', 'career': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="7.5" width="18" height="12" rx="2.5"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></svg>'}
+  var AR = "٠١٢٣٤٥٦٧٨٩";
+  function num(v) { return String(v).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
+  function esc(v) { return String(v == null ? "" : v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+  var sections = Course.sections || [{ id: "all", name: "" }];
+  var html = "", openTotal = 0;
+  sections.forEach(function (s) {
+    var items = Course.tracks.filter(function (t) { return (t.section || "all") === s.id; });
+    if (!items.length) return;
+    var live = items.filter(function (t) { return Course.trackOpen(t.id); }).length;
+    openTotal += live;
+    html += '<section class="acc" id="lsec-' + s.id + '">' +
+      '<h3 class="acc-h3"><button type="button" class="acc-h" aria-expanded="false" aria-controls="lacc-' + s.id + '" data-sec="' + s.id + '">' +
+      '<span class="acc-ic">' + (ICONS[s.id] || "") + '</span>' +
+      '<span class="acc-t"><span class="acc-n">' + esc(s.name) + '</span>' +
+      '<span class="acc-m">' + num(items.length) + ' مسار · ' + (live ? num(live) + ' شغال' : 'الافتتاح قريبًا') + '</span></span>' +
+      '<span class="acc-x" aria-hidden="true"></span></button></h3>' +
+      '<div class="acc-body" id="lacc-' + s.id + '" hidden><ul class="trk">';
+    items.forEach(function (t, i) {
+      var open = Course.trackOpen(t.id);
+      var badge = '<span class="tn" aria-hidden="true">' + num(i + 1 < 10 ? "0" + (i + 1) : String(i + 1)) + '</span>';
+      var body = badge + '<span><span class="nm">' + esc(t.name) + '</span><span class="bl">' + esc(t.blurb) + '</span></span>' +
+        '<span class="st' + (open ? "" : " soon") + '">' + (open ? "متاح الآن" : "قريبًا") + '</span>';
+      html += '<li>' + (open
+        ? '<a class="row is-open" href="https://motechacademyeg.github.io/wait.html">' + body + '</a>'
+        : '<div class="row" aria-disabled="true">' + body + '</div>') + '</li>';
+    });
+    html += '</ul></div></section>';
+  });
+  grid.innerHTML = html;
+
+  function setOpen(id, open) {
+    var sec = document.getElementById("lsec-" + id);
+    if (!sec) return;
+    sec.querySelector(".acc-h").setAttribute("aria-expanded", open ? "true" : "false");
+    sec.querySelector(".acc-body").hidden = !open;
+    sec.classList.toggle("is-open", open);
+  }
+  function closeAll() { grid.querySelectorAll(".acc").forEach(function (s) { setOpen(s.id.replace("lsec-", ""), false); }); }
+  grid.addEventListener("click", function (e) {
+    var h = e.target.closest(".acc-h");
+    if (!h) return;
+    var id = h.getAttribute("data-sec");
+    var was = document.getElementById("lsec-" + id).classList.contains("is-open");
+    closeAll();
+    if (!was) setOpen(id, true);
+  });
+
+  var sub = document.getElementById("tracks-sub");
+  if (sub) sub.textContent = num(Course.tracks.length) + " مسار في " + num(sections.length) + " أقسام، كلهم بيبدأوا من الصفر: " + num(openTotal) + " شغالين دلوقتي، و" + num(Course.tracks.length - openTotal) + " لسه ما نزلوش. دوس على القسم تشوف مساراته.";
+});
+</script>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  fetch("../books.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+    var ready = d.books.filter(function (b) { return b.status === "ready"; }).length;
+    var soon = d.books.length - ready;
+    var el = document.getElementById("library-line");
+    if (!el) return;
+    var n = function (v) { return String(v).replace(/[0-9]/g, function (x) { return "٠١٢٣٤٥٦٧٨٩"[+x]; }); };
+    el.textContent = n(ready) + (ready === 1 ? " كتاب متاح للتحميل" : " كتب متاحة للتحميل") + (soon ? " · " + n(soon) + " في الطريق" : "");
+  }).catch(function () {});
+});
+document.addEventListener("error", function (e) {
+  var t = e.target;
+  if (t && t.tagName === "IMG") { t.style.display = "none"; if (t.parentNode) t.parentNode.classList.add("img-failed"); }
+}, true);
+</script>
+<script>
+/* أرقام الموقع كلها عربي-هندي في النص الظاهر، وأرقام الكود تفضل لاتيني */
+(function () {
+  var AR = "٠١٢٣٤٥٦٧٨٩";
+  var SKIP = "script,style,code,pre,kbd,samp,textarea,input,select,option,.code,.mono,.editor,[contenteditable]";
+  function conv(t) {
+    return t.replace(/(^|[^\p{L}\p{N}_.\/\-])(\d+)(?![\p{N}])/gu, function (m, pre, run) { return pre + run; });
+  }
+  function digits(t) {
+    return t.replace(/(^|[^A-Za-z0-9_.\/\-])(\d+)(?!\d)(?!\.\d)(?!\.\p{L})/gu, function (m, pre, run) {
+      return pre + run.replace(/[0-9]/g, function (d) { return AR[+d]; });
+    });
+  }
+  function fixNode(node) {
+    var p = node.parentNode;
+    if (!p || !p.closest) return;
+    if (p.closest(SKIP)) return;
+    var v = node.nodeValue;
+    if (!v || !/[0-9]/.test(v)) return;
+    var nv = digits(v);
+    if (nv !== v) node.nodeValue = nv;
+  }
+  function walk(root) {
+    if (!root) return;
+    if (root.nodeType === 3) { fixNode(root); return; }
+    if (root.nodeType !== 1) return;
+    if (root.closest && root.closest(SKIP)) return;
+    var w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null);
+    var n, list = [];
+    while ((n = w.nextNode())) list.push(n);
+    list.forEach(fixNode);
+  }
+  function start() {
+    walk(document.body);
+    if (window.MutationObserver) {
+      new MutationObserver(function (muts) {
+        muts.forEach(function (m) {
+          if (m.type === "characterData") fixNode(m.target);
+          else Array.prototype.forEach.call(m.addedNodes, walk);
+        });
+      }).observe(document.body, { childList: true, subtree: true, characterData: true });
+    }
+  }
+  window.arDigits = digits;
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();
+</script>
+<script async src="https://gc.zgo.at/count.js" data-goatcounter="https://motechacademy.goatcounter.com/count"></script>
+<script>
+/* أحداث اللاندنج: ضغط الواتساب ومدة البقاء. مفيش كوكيز ومفيش بيانات شخصية،
+   والسكربت اللي فوق async فمش بيأخر الصفحة؛ ولو مش متحمّل الأحداث بتستنى
+   في طابور وتتبعت أول ما يجهز، ولو مجاش خالص الصفحة شغالة عادي. */
+(function () {
+  "use strict";
+  var queue = [], tries = 0;
+  function flush() {
+    if (!(window.goatcounter && window.goatcounter.count)) return false;
+    while (queue.length) {
+      try { window.goatcounter.count(queue.shift()); } catch (e) { queue.shift(); }
+    }
+    return true;
+  }
+  function send(path, title) {
+    queue.push({ path: path, title: title, event: true });
+    if (flush()) return;
+    var t = setInterval(function () {
+      tries++;
+      if (flush() || tries > 25) clearInterval(t);
+    }, 200);
+  }
+  /* ١ — أي ضغط على أي لينك واتساب في الصفحة */
+  document.addEventListener("click", function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href*="wa.me"]') : null;
+    if (!a) return;
+    send("whatsapp-click", "ضغط زرار واتساب");
+  }, true);
+  /* ٢ — مدة البقاء: ٣٠ ثانية / دقيقة / ٣ دقايق، وبنعدّها بس لو التاب مفتوح */
+  [[30, "30s", "فضل ٣٠ ثانية"], [60, "1m", "فضل دقيقة"], [180, "3m", "فضل ٣ دقايق"]].forEach(function (p) {
+    setTimeout(function () {
+      if (document.visibilityState === "hidden") return;
+      send("dwell/" + p[1], p[2]);
+    }, p[0] * 1000);
+  });
+})();
+</script>
+</body>
+</html>

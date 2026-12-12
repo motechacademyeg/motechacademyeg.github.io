@@ -1,0 +1,1135 @@
+{
+ "updated": "2026-12-12T11:08:00+02:00",
+ "base": "https://motech-books.motechacademyeg.workers.dev/",
+ "tracks": [
+  {
+   "id": "htmlcss",
+   "name": "HTML/CSS",
+   "latin": "HTML/CSS"
+  },
+  {
+   "id": "js",
+   "name": "جافاسكريبت",
+   "latin": "JavaScript"
+  },
+  {
+   "id": "typescript",
+   "name": "TypeScript",
+   "latin": "TypeScript"
+  },
+  {
+   "id": "php",
+   "name": "PHP",
+   "latin": "PHP"
+  },
+  {
+   "id": "flutter",
+   "name": "تطوير تطبيقات Flutter",
+   "latin": "Flutter"
+  },
+  {
+   "id": "kotlin",
+   "name": "Kotlin",
+   "latin": "Kotlin"
+  },
+  {
+   "id": "swift",
+   "name": "Swift",
+   "latin": "Swift"
+  },
+  {
+   "id": "gamedev",
+   "name": "تطوير الألعاب",
+   "latin": "Game Dev"
+  },
+  {
+   "id": "python",
+   "name": "بايثون",
+   "latin": "Python"
+  },
+  {
+   "id": "java",
+   "name": "جافا",
+   "latin": "Java"
+  },
+  {
+   "id": "cpp",
+   "name": "C++",
+   "latin": "C++"
+  },
+  {
+   "id": "csharp",
+   "name": "C#",
+   "latin": "C#"
+  },
+  {
+   "id": "go",
+   "name": "Go",
+   "latin": "Go"
+  },
+  {
+   "id": "rust",
+   "name": "Rust",
+   "latin": "Rust"
+  },
+  {
+   "id": "db",
+   "name": "قواعد البيانات",
+   "latin": "Databases"
+  },
+  {
+   "id": "analytics",
+   "name": "تحليل البيانات",
+   "latin": "Data Analysis"
+  },
+  {
+   "id": "bi",
+   "name": "ذكاء الأعمال",
+   "latin": "Business Intelligence"
+  },
+  {
+   "id": "datascience",
+   "name": "علم البيانات والذكاء الاصطناعي",
+   "latin": "Data Science & AI"
+  },
+  {
+   "id": "linux",
+   "name": "نظام Linux",
+   "latin": "Linux"
+  },
+  {
+   "id": "networks",
+   "name": "أساسيات الشبكات",
+   "latin": "Networks"
+  },
+  {
+   "id": "devops",
+   "name": "DevOps والسحابة",
+   "latin": "DevOps"
+  },
+  {
+   "id": "security",
+   "name": "أساسيات الأمن السيبراني",
+   "latin": "Security"
+  },
+  {
+   "id": "embedded",
+   "name": "الأنظمة المدمجة",
+   "latin": "Embedded"
+  },
+  {
+   "id": "robotics",
+   "name": "الروبوتات",
+   "latin": "Robotics"
+  },
+  {
+   "id": "drones",
+   "name": "الطائرات غير المأهولة (الدرونز)",
+   "latin": "Drones"
+  },
+  {
+   "id": "uiux",
+   "name": "تصميم الواجهات وتجربة المستخدم",
+   "latin": "UI/UX"
+  },
+  {
+   "id": "pm",
+   "name": "منهجيات وإطارات إدارة المشاريع التقنية",
+   "latin": "Project Management"
+  },
+  {
+   "id": "university",
+   "name": "الطالب الجامعي",
+   "latin": "University"
+  },
+  {
+   "id": "git",
+   "name": "جيت و GitHub",
+   "latin": "Git"
+  }
+ ],
+ "levels": [
+  {
+   "id": "beginner",
+   "name": "مبتدئ"
+  },
+  {
+   "id": "middle",
+   "name": "متوسط"
+  },
+  {
+   "id": "advanced",
+   "name": "متقدم"
+  }
+ ],
+ "books": [
+  {
+   "id": "htmlcss-beginner",
+   "track": "htmlcss",
+   "level": "beginner",
+   "title": "HTML وCSS للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تعمل صفحة ويب كاملة بنفسك: المحتوى بـ HTML، والشكل بـ CSS، وتظبطها على الموبايل.",
+   "pages": 121,
+   "chapters": 13,
+   "size": "٢٫٦ ميجا",
+   "cover": "htmlcss-cover.png",
+   "preview": [
+    "htmlcss-preview-01.webp",
+    "htmlcss-preview-02.webp",
+    "htmlcss-preview-03.webp",
+    "htmlcss-preview-04.webp",
+    "htmlcss-preview-05.webp",
+    "htmlcss-preview-06.webp",
+    "htmlcss-preview-07.webp",
+    "htmlcss-preview-08.webp",
+    "htmlcss-preview-09.webp",
+    "htmlcss-preview-10.webp"
+   ],
+   "file": "htmlcss-book.pdf"
+  },
+  {
+   "id": "htmlcss-intermediate",
+   "track": "htmlcss",
+   "level": "middle",
+   "title": "HTML وCSS للمستوى المتوسط",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تنظّم صفحة كاملة بنفسك: دلالية HTML، ونماذج، وGrid وFlex، وحركة، وتصميم متجاوب حقيقي، وتفتح أدوات المتصفح وتلاقي أي قاعدة CSS بتحكم في أي عنصر.",
+   "pages": 109,
+   "chapters": 13,
+   "size": "١٫٧ ميجا",
+   "cover": "htmlcss-intermediate-cover.png",
+   "preview": [
+    "htmlcss-intermediate-preview-01.webp",
+    "htmlcss-intermediate-preview-02.webp",
+    "htmlcss-intermediate-preview-03.webp",
+    "htmlcss-intermediate-preview-04.webp",
+    "htmlcss-intermediate-preview-05.webp",
+    "htmlcss-intermediate-preview-06.webp",
+    "htmlcss-intermediate-preview-07.webp",
+    "htmlcss-intermediate-preview-08.webp",
+    "htmlcss-intermediate-preview-09.webp",
+    "htmlcss-intermediate-preview-10.webp"
+   ],
+   "file": "htmlcss-intermediate-book.pdf"
+  },
+  {
+   "id": "python-beginner",
+   "track": "python",
+   "level": "beginner",
+   "title": "بايثون للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب برنامج بايثون كامل: متغيرات وشروط ودوال وقوائم وملفات، وتخلص مشروع صغير شغال.",
+   "pages": 118,
+   "chapters": 10,
+   "size": "٠٫٩ ميجا",
+   "cover": "python-cover.png",
+   "preview": [
+    "python-preview-01.webp",
+    "python-preview-02.webp",
+    "python-preview-03.webp",
+    "python-preview-04.webp",
+    "python-preview-05.webp",
+    "python-preview-06.webp",
+    "python-preview-07.webp",
+    "python-preview-08.webp",
+    "python-preview-09.webp",
+    "python-preview-10.webp"
+   ],
+   "file": "python-book.pdf"
+  },
+  {
+   "id": "python-intermediate",
+   "track": "python",
+   "level": "middle",
+   "title": "بايثون بعد الأساسيات",
+   "status": "ready",
+   "pages": 110,
+   "chapters": 13,
+   "size": "١٫٧ ميجا",
+   "cover": "python-intermediate-cover.png",
+   "file": "python-intermediate-book.pdf",
+   "preview": [
+    "python-intermediate-preview-01.webp",
+    "python-intermediate-preview-02.webp",
+    "python-intermediate-preview-03.webp",
+    "python-intermediate-preview-04.webp",
+    "python-intermediate-preview-05.webp",
+    "python-intermediate-preview-06.webp",
+    "python-intermediate-preview-07.webp",
+    "python-intermediate-preview-08.webp",
+    "python-intermediate-preview-09.webp",
+    "python-intermediate-preview-10.webp"
+   ],
+   "promise": "بعد الكتاب ده تنظّم مشروع بايثون كامل: وحدات و venv و pip، ودوال متقدمة و generators، وكلاسات ووراثة، وملفات pathlib و JSON و CSV، واختبارات، وتخلص مشروع نظام تذاكر شغال."
+  },
+  {
+   "id": "java-beginner",
+   "track": "java",
+   "level": "beginner",
+   "title": "جافا للمبتدئين",
+   "status": "ready",
+   "file": "java-book.pdf",
+   "promise": "بعد الكتاب ده تكتب برنامج جافا كامل: أنواع وميثودز وكلاسات وواجهات، وتقرا ملفات وتظبط الاستثناءات، وتخلص مشروع دفتر حسابات شغال.",
+   "pages": 64,
+   "chapters": 10,
+   "size": "٠٫٢ ميجا",
+   "cover": "java-cover.webp",
+   "preview": [
+    "java-preview-01.webp",
+    "java-preview-02.webp",
+    "java-preview-03.webp",
+    "java-preview-04.webp",
+    "java-preview-05.webp",
+    "java-preview-06.webp",
+    "java-preview-07.webp",
+    "java-preview-08.webp",
+    "java-preview-09.webp",
+    "java-preview-10.webp"
+   ]
+  },
+  {
+   "id": "js-beginner",
+   "track": "js",
+   "level": "beginner",
+   "title": "جافاسكريبت للمبتدئين",
+   "status": "ready",
+   "file": "js-book.pdf",
+   "promise": "بعد الكتاب ده تكتب برنامج جافاسكريبت كامل بإيدك: قيم وشروط ودوال ومصفوفات وكائنات، وتقرا ملفات وتتعامل مع الأخطاء، وتخلص مشروع دفتر مصاريف شغال.",
+   "pages": 124,
+   "chapters": 11,
+   "size": "٠٫٩ ميجا",
+   "cover": "js-cover.webp",
+   "preview": [
+    "js-preview-01.webp",
+    "js-preview-02.webp",
+    "js-preview-03.webp",
+    "js-preview-04.webp",
+    "js-preview-05.webp",
+    "js-preview-06.webp",
+    "js-preview-07.webp",
+    "js-preview-08.webp",
+    "js-preview-09.webp",
+    "js-preview-10.webp"
+   ]
+  },
+  {
+   "id": "pm-beginner",
+   "track": "pm",
+   "level": "beginner",
+   "title": "إدارة المشاريع للمبتدئين",
+   "status": "ready",
+   "file": "pm-book.pdf",
+   "pages": 49,
+   "chapters": 10,
+   "size": "١٫٠ ميجا",
+   "cover": "pm-cover.png",
+   "preview": [
+    "pm-preview-01.webp",
+    "pm-preview-02.webp",
+    "pm-preview-03.webp",
+    "pm-preview-04.webp",
+    "pm-preview-05.webp",
+    "pm-preview-06.webp",
+    "pm-preview-07.webp",
+    "pm-preview-08.webp",
+    "pm-preview-09.webp",
+    "pm-preview-10.webp"
+   ],
+   "promise": "بعد الكتاب ده تاخد فكرة مشروع، تقسّمها لمهام، تحط خطة بمواعيد واقعية، تتابع التقدم، وتتعامل مع التغيير والمخاطر، كله بملفات بسيطة."
+  },
+  {
+   "id": "uiux-beginner",
+   "track": "uiux",
+   "level": "beginner",
+   "title": "تصميم الواجهات وتجربة المستخدم",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تصمّم واجهة يستخدمها الناس بسهولة: ترتيب الشاشات، والتنقل، والتجربة من أول فكرة لحد نموذج ملموس.",
+   "pages": 60,
+   "chapters": 13,
+   "size": "١٫٠ ميجا",
+   "cover": "uiux-cover.png",
+   "preview": [
+    "uiux-preview-01.webp",
+    "uiux-preview-02.webp",
+    "uiux-preview-03.webp",
+    "uiux-preview-04.webp",
+    "uiux-preview-05.webp",
+    "uiux-preview-06.webp",
+    "uiux-preview-07.webp",
+    "uiux-preview-08.webp",
+    "uiux-preview-09.webp",
+    "uiux-preview-10.webp"
+   ],
+   "file": "uiux-book.pdf"
+  },
+  {
+   "id": "cpp-beginner",
+   "track": "cpp",
+   "level": "beginner",
+   "title": "C++ للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب برنامج C++ كامل: أنواع ومتغيرات وشروط وحلقات ودوال ومصفوفات، وتفهم الذاكرة والمؤشرات.",
+   "pages": 98,
+   "chapters": 10,
+   "size": "١٫٧ ميجا",
+   "cover": "cpp-cover.webp",
+   "file": "cpp-book.pdf",
+   "preview": [
+    "cpp-preview-01.webp",
+    "cpp-preview-02.webp",
+    "cpp-preview-03.webp",
+    "cpp-preview-04.webp",
+    "cpp-preview-05.webp",
+    "cpp-preview-06.webp",
+    "cpp-preview-07.webp",
+    "cpp-preview-08.webp",
+    "cpp-preview-09.webp",
+    "cpp-preview-10.webp"
+   ]
+  },
+  {
+   "id": "csharp-beginner",
+   "track": "csharp",
+   "level": "beginner",
+   "title": "C# للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب برنامج C# كامل: متغيرات وأنواع وشروط وحلقات ودوال ومصفوفات وكائنات، وتقرا ملفات وتظبط الأخطاء، وتخلص مشروع صغير شغال.",
+   "pages": 60,
+   "chapters": 10,
+   "size": "٠٫٧ ميجا",
+   "cover": "csharp-cover.webp",
+   "file": "csharp-book.pdf",
+   "preview": [
+    "csharp-preview-01.webp",
+    "csharp-preview-02.webp",
+    "csharp-preview-03.webp",
+    "csharp-preview-04.webp",
+    "csharp-preview-05.webp",
+    "csharp-preview-06.webp",
+    "csharp-preview-07.webp",
+    "csharp-preview-08.webp",
+    "csharp-preview-09.webp",
+    "csharp-preview-10.webp"
+   ]
+  },
+  {
+   "id": "php-beginner",
+   "track": "php",
+   "level": "beginner",
+   "title": "PHP للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تجهّز بيئة PHP على جهازك، وتكتب متغيرات وشروط وحلقات ومصفوفات ودوال، وتستقبل بيانات نماذج، وتشتغل بجلسات وملفات وقاعدة بيانات بـPDO، وتعمل تطبيق تسجيل ودخول وقائمة شغال.",
+   "pages": 122,
+   "chapters": 13,
+   "size": "١٫٤ ميجا",
+   "cover": "php-cover.png",
+   "preview": [
+    "php-preview-01.webp",
+    "php-preview-02.webp",
+    "php-preview-03.webp",
+    "php-preview-04.webp",
+    "php-preview-05.webp",
+    "php-preview-06.webp",
+    "php-preview-07.webp",
+    "php-preview-08.webp",
+    "php-preview-09.webp",
+    "php-preview-10.webp"
+   ],
+   "file": "php-book.pdf"
+  },
+  {
+   "id": "linux-beginner",
+   "track": "linux",
+   "level": "beginner",
+   "title": "لينكس من الصفر",
+   "status": "ready",
+   "file": "linux-book.pdf",
+   "promise": "بعد الكتاب ده تشتغل على سيرفر لينكس بثقة: ملفات وصلاحيات وبحث وعمليات وحزم ومستخدمين وشبكة وخدمات وسكربتات، وتخلص مشروع صغير شغال.",
+   "pages": 86,
+   "chapters": 13,
+   "size": "١٫٥ ميجا",
+   "cover": "linux-cover.png",
+   "preview": [
+    "linux-preview-01.webp",
+    "linux-preview-02.webp",
+    "linux-preview-03.webp",
+    "linux-preview-04.webp",
+    "linux-preview-05.webp",
+    "linux-preview-06.webp",
+    "linux-preview-07.webp",
+    "linux-preview-08.webp",
+    "linux-preview-09.webp",
+    "linux-preview-10.webp"
+   ]
+  },
+  {
+   "id": "flutter-beginner",
+   "track": "flutter",
+   "level": "beginner",
+   "title": "فلاتر للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تعمل تطبيق موبايل بواجهة واحدة تشتغل على أندرويد وآيفون.",
+   "file": "flutter-book.pdf",
+   "pages": 55,
+   "chapters": 10,
+   "size": "٠٫٧ ميجا",
+   "cover": "flutter-cover.png",
+   "preview": [
+    "flutter-preview-01.webp",
+    "flutter-preview-02.webp",
+    "flutter-preview-03.webp",
+    "flutter-preview-04.webp",
+    "flutter-preview-05.webp",
+    "flutter-preview-06.webp",
+    "flutter-preview-07.webp",
+    "flutter-preview-08.webp",
+    "flutter-preview-09.webp",
+    "flutter-preview-10.webp"
+   ]
+  },
+  {
+   "id": "db-beginner",
+   "track": "db",
+   "level": "beginner",
+   "title": "قواعد البيانات و SQL للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تصمّم قاعدة بيانات وتكتب استعلامات تجيب اللي عايزه من غير لف ودوران.",
+   "pages": 111,
+   "chapters": 10,
+   "size": "٠٫٩ ميجا",
+   "cover": "database-cover.png",
+   "preview": [
+    "database-preview-01.webp",
+    "database-preview-02.webp",
+    "database-preview-03.webp",
+    "database-preview-04.webp",
+    "database-preview-05.webp",
+    "database-preview-06.webp",
+    "database-preview-07.webp",
+    "database-preview-08.webp",
+    "database-preview-09.webp",
+    "database-preview-10.webp"
+   ],
+   "file": "database-book.pdf"
+  },
+  {
+   "id": "analytics-beginner",
+   "track": "analytics",
+   "level": "beginner",
+   "title": "تحليل البيانات ببايثون للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تنضّف بيانات وتطلع منها أرقام وتقرير تفهم منه الحكاية.",
+   "pages": 97,
+   "chapters": 10,
+   "size": "٠٫٧ ميجا",
+   "preview": [
+    "analytics-preview-01.webp",
+    "analytics-preview-02.webp",
+    "analytics-preview-03.webp",
+    "analytics-preview-04.webp",
+    "analytics-preview-05.webp",
+    "analytics-preview-06.webp",
+    "analytics-preview-07.webp",
+    "analytics-preview-08.webp",
+    "analytics-preview-09.webp",
+    "analytics-preview-10.webp"
+   ],
+   "cover": "analytics-cover.png",
+   "file": "analytics-book.pdf"
+  },
+  {
+   "id": "bi-beginner",
+   "track": "bi",
+   "level": "beginner",
+   "title": "ذكاء الأعمال للمبتدئين",
+   "status": "ready",
+   "file": "bi-book.pdf",
+   "promise": "بعد الكتاب ده تحوّل أرقام الشغل لتقارير ولوحات متابعة يتاخد بيها قرار.",
+   "pages": 92,
+   "chapters": 10,
+   "size": "٠٫٩ ميجا",
+   "cover": "bi-cover.png",
+   "preview": [
+    "bi-preview-01.webp",
+    "bi-preview-02.webp",
+    "bi-preview-03.webp",
+    "bi-preview-04.webp",
+    "bi-preview-05.webp",
+    "bi-preview-06.webp",
+    "bi-preview-07.webp",
+    "bi-preview-08.webp",
+    "bi-preview-09.webp",
+    "bi-preview-10.webp"
+   ]
+  },
+  {
+   "id": "gamedev-beginner",
+   "track": "gamedev",
+   "level": "beginner",
+   "title": "تطوير الألعاب بـ Godot",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تعمل لعبة كاملة بـGodot من الصفر: مشاهد ونودز، وحركة وتصادم، وأنيميشن وصوت، وواجهة، وبناء مستوى، وتصدّرها وتنشرها.",
+   "pages": 69,
+   "chapters": 12,
+   "size": "٠٫٣ ميجا",
+   "cover": "gamedev-cover.png",
+   "preview": [
+    "gamedev-preview-01.webp",
+    "gamedev-preview-02.webp",
+    "gamedev-preview-03.webp",
+    "gamedev-preview-04.webp",
+    "gamedev-preview-05.webp",
+    "gamedev-preview-06.webp",
+    "gamedev-preview-07.webp",
+    "gamedev-preview-08.webp",
+    "gamedev-preview-09.webp",
+    "gamedev-preview-10.webp"
+   ],
+   "file": "gamedev-book.pdf"
+  },
+  {
+   "id": "security-beginner",
+   "track": "security",
+   "level": "beginner",
+   "title": "الأمن السيبراني من الصفر",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تفهم أشهر طرق الاختراق وتحمي بيها جهازك وحساباتك.",
+   "pages": 83,
+   "chapters": 13,
+   "size": "١٫٢ ميجا",
+   "cover": "security-cover.png",
+   "preview": [
+    "security-preview-01.webp",
+    "security-preview-02.webp",
+    "security-preview-03.webp",
+    "security-preview-04.webp",
+    "security-preview-05.webp",
+    "security-preview-06.webp",
+    "security-preview-07.webp",
+    "security-preview-08.webp",
+    "security-preview-09.webp",
+    "security-preview-10.webp"
+   ],
+   "file": "cybersecurity-book.pdf"
+  },
+  {
+   "id": "datascience-beginner",
+   "track": "datascience",
+   "level": "beginner",
+   "title": "علم البيانات والذكاء الاصطناعي للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تشتغل على بيانات حقيقية ببايثون: قوائم وجداول numpy و pandas، وتنضيف وتجميع، وترسم، وتعمل أول موديل تصنيف.",
+   "pages": 96,
+   "chapters": 10,
+   "size": "١٫١ ميجا",
+   "cover": "datascience-cover.png",
+   "preview": [
+    "datascience-preview-01.webp",
+    "datascience-preview-02.webp",
+    "datascience-preview-03.webp",
+    "datascience-preview-04.webp",
+    "datascience-preview-05.webp",
+    "datascience-preview-06.webp",
+    "datascience-preview-07.webp",
+    "datascience-preview-08.webp",
+    "datascience-preview-09.webp",
+    "datascience-preview-10.webp"
+   ],
+   "file": "datascience-book.pdf"
+  },
+  {
+   "id": "robotics-beginner",
+   "track": "robotics",
+   "level": "beginner",
+   "title": "الروبوتات للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تفهم إزاي الروبوت بيحس ويتحرك، وتكتب أول كود بتحكم في أردوينو، وتخلّص مشروع روبوت تتبع خط شغال.",
+   "pages": 139,
+   "chapters": 14,
+   "size": "١٫٣ ميجا",
+   "cover": "robotics-cover.png",
+   "preview": [
+    "robotics-preview-01.webp",
+    "robotics-preview-02.webp",
+    "robotics-preview-03.webp",
+    "robotics-preview-04.webp",
+    "robotics-preview-05.webp",
+    "robotics-preview-06.webp",
+    "robotics-preview-07.webp",
+    "robotics-preview-08.webp",
+    "robotics-preview-09.webp",
+    "robotics-preview-10.webp"
+   ],
+   "file": "robotics-book.pdf"
+  },
+  {
+   "id": "drones-beginner",
+   "track": "drones",
+   "level": "beginner",
+   "title": "الدرونز من الصفر",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تفهم أجزاء الدرون وأساسيات الطيران والتحكم فيه.",
+   "pages": 93,
+   "chapters": 14,
+   "size": "١٫٠ ميجا",
+   "cover": "drone-cover.png",
+   "file": "drone-book.pdf",
+   "preview": [
+    "drone-preview-01.webp",
+    "drone-preview-02.webp",
+    "drone-preview-03.webp",
+    "drone-preview-04.webp",
+    "drone-preview-05.webp",
+    "drone-preview-06.webp",
+    "drone-preview-07.webp",
+    "drone-preview-08.webp",
+    "drone-preview-09.webp",
+    "drone-preview-10.webp"
+   ]
+  },
+  {
+   "id": "typescript-beginner",
+   "track": "typescript",
+   "level": "beginner",
+   "title": "TypeScript من الصفر",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب TypeScript من الصفر: أنواع ونصوص وأرقام، وشروط وحلقات، ومصفوفات ودوال، وكائنات واتحادات، وكلاسات، وتخلص مشروع مدير مهام في الطرفية شغال.",
+   "pages": 96,
+   "chapters": 11,
+   "size": "٠٫٣ ميجا",
+   "cover": "typescript-cover.png",
+   "preview": [
+    "typescript-preview-01.webp",
+    "typescript-preview-02.webp",
+    "typescript-preview-03.webp",
+    "typescript-preview-04.webp",
+    "typescript-preview-05.webp",
+    "typescript-preview-06.webp",
+    "typescript-preview-07.webp",
+    "typescript-preview-08.webp",
+    "typescript-preview-09.webp",
+    "typescript-preview-10.webp"
+   ],
+   "file": "typescript-book.pdf"
+  },
+  {
+   "id": "go-beginner",
+   "track": "go",
+   "level": "beginner",
+   "title": "Go للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب برامج Go من الصفر: أنواع ودوال وdefer، وslices وmaps، وستراكتس وواجهات وأخطاء، وملفات وJSON، وgoroutines وchannels، وتختبر كودك.",
+   "pages": 119,
+   "chapters": 11,
+   "size": "٠٫٩ ميجا",
+   "cover": "go-cover.png",
+   "preview": [
+    "go-preview-01.webp",
+    "go-preview-02.webp",
+    "go-preview-03.webp",
+    "go-preview-04.webp",
+    "go-preview-05.webp",
+    "go-preview-06.webp",
+    "go-preview-07.webp",
+    "go-preview-08.webp",
+    "go-preview-09.webp",
+    "go-preview-10.webp"
+   ],
+   "file": "go-book.pdf"
+  },
+  {
+   "id": "rust-beginner",
+   "track": "rust",
+   "level": "beginner",
+   "title": "Rust من الصفر",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب برامج Rust آمنة: ملكية واستعارة، وستراكت وإنام وmatch، وحاويات، ومعالجة أخطاء، وتخلص مشروع مكتبة صغيرة شغال.",
+   "pages": 96,
+   "chapters": 11,
+   "size": "١٫٢ ميجا",
+   "cover": "rust-cover.png",
+   "file": "rust-beginner-book.pdf",
+   "preview": [
+    "rust-preview-01.webp",
+    "rust-preview-02.webp",
+    "rust-preview-03.webp",
+    "rust-preview-04.webp",
+    "rust-preview-05.webp",
+    "rust-preview-06.webp",
+    "rust-preview-07.webp",
+    "rust-preview-08.webp",
+    "rust-preview-09.webp",
+    "rust-preview-10.webp"
+   ]
+  },
+  {
+   "id": "kotlin-beginner",
+   "track": "kotlin",
+   "level": "beginner",
+   "title": "كوتلن للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تعمل تطبيق أندرويد بـKotlin من الصفر.",
+   "file": "kotlin-book.pdf",
+   "pages": 53,
+   "chapters": 10,
+   "size": "٠٫٨ ميجا",
+   "cover": "kotlin-cover.png",
+   "preview": [
+    "kotlin-preview-01.webp",
+    "kotlin-preview-02.webp",
+    "kotlin-preview-03.webp",
+    "kotlin-preview-04.webp",
+    "kotlin-preview-05.webp",
+    "kotlin-preview-06.webp",
+    "kotlin-preview-07.webp",
+    "kotlin-preview-08.webp",
+    "kotlin-preview-09.webp",
+    "kotlin-preview-10.webp"
+   ]
+  },
+  {
+   "id": "swift-beginner",
+   "track": "swift",
+   "level": "beginner",
+   "title": "Swift & iOS للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب Swift من الأساسيات للـclosures والأخطاء، وتفهم إزاي تطبيق iOS بيشتغل من جوه، وتعمل تطبيق SwiftUI كامل بمشروعه.",
+   "pages": 120,
+   "chapters": 14,
+   "size": "١٫٣ ميجا",
+   "cover": "swift-cover.png",
+   "preview": [
+    "swift-preview-01.webp",
+    "swift-preview-02.webp",
+    "swift-preview-03.webp",
+    "swift-preview-04.webp",
+    "swift-preview-05.webp",
+    "swift-preview-06.webp",
+    "swift-preview-07.webp",
+    "swift-preview-08.webp",
+    "swift-preview-09.webp",
+    "swift-preview-10.webp"
+   ],
+   "file": "swift-book.pdf"
+  },
+  {
+   "id": "networks-beginner",
+   "track": "networks",
+   "level": "beginner",
+   "title": "أساسيات الشبكات",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تفهم الشبكة عمليًا: OSI وTCP/IP، وعناوين IP والـsubnetting، والسويتش والراوتر، وDNS وDHCP، والمنافذ، والواي فاي، والحماية، وتشخّص بأدوات حقيقية، وتظبط شبكة مكتب صغير.",
+   "pages": 93,
+   "chapters": 13,
+   "size": "١٫٤ ميجا",
+   "cover": "networks-cover.png",
+   "preview": [
+    "networks-preview-01.webp",
+    "networks-preview-02.webp",
+    "networks-preview-03.webp",
+    "networks-preview-04.webp",
+    "networks-preview-05.webp",
+    "networks-preview-06.webp",
+    "networks-preview-07.webp",
+    "networks-preview-08.webp",
+    "networks-preview-09.webp",
+    "networks-preview-10.webp"
+   ],
+   "file": "networks-book.pdf"
+  },
+  {
+   "id": "devops-beginner",
+   "track": "devops",
+   "level": "beginner",
+   "title": "DevOps والسحابة",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تشغّل تطبيق على السحابة وتنظّم النشر والتحديث.",
+   "pages": 62,
+   "chapters": 12,
+   "size": "١٫٠ ميجا",
+   "cover": "devops-cover.png",
+   "preview": [
+    "devops-preview-01.webp",
+    "devops-preview-02.webp",
+    "devops-preview-03.webp",
+    "devops-preview-04.webp",
+    "devops-preview-05.webp",
+    "devops-preview-06.webp",
+    "devops-preview-07.webp",
+    "devops-preview-08.webp",
+    "devops-preview-09.webp",
+    "devops-preview-10.webp"
+   ],
+   "file": "devops-book.pdf"
+  },
+  {
+   "id": "embedded-beginner",
+   "track": "embedded",
+   "level": "beginner",
+   "title": "الأنظمة المدمجة للمبتدئين",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تفهم إزاي الجهاز الصغير بيقرا ويطلّع إشارات، وتشتغل على GPIO والـADC والـPWM والـUART وI2C، وتستخدم المقاطعات والمهام، وتخلّص مشروع نظام ري ذكي شغال.",
+   "pages": 109,
+   "chapters": 16,
+   "size": "٢٫٠ ميجا",
+   "cover": "embedded-cover.png",
+   "file": "embedded-book.pdf",
+   "preview": [
+    "embedded-preview-01.webp",
+    "embedded-preview-02.webp",
+    "embedded-preview-03.webp",
+    "embedded-preview-04.webp",
+    "embedded-preview-05.webp",
+    "embedded-preview-06.webp",
+    "embedded-preview-07.webp",
+    "embedded-preview-08.webp",
+    "embedded-preview-09.webp",
+    "embedded-preview-10.webp"
+   ]
+  },
+  {
+   "id": "university-beginner",
+   "track": "university",
+   "level": "beginner",
+   "title": "الطالب الجامعي",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تظبط يومك ومذاكرتك من أول الترم، وتتعامل مع الدكاترة والامتحانات والمشاريع من غير لخبطة، وتطلع من الكلية وإنت عارف خطوتك الجاية.",
+   "pages": 67,
+   "chapters": 12,
+   "size": "١٫٣ ميجا",
+   "cover": "university-cover.png",
+   "preview": [
+    "university-preview-01.webp",
+    "university-preview-02.webp",
+    "university-preview-03.webp",
+    "university-preview-04.webp",
+    "university-preview-05.webp",
+    "university-preview-06.webp",
+    "university-preview-07.webp",
+    "university-preview-08.webp",
+    "university-preview-09.webp",
+    "university-preview-10.webp"
+   ],
+   "file": "student-track-book.pdf"
+  },
+  {
+   "id": "git-beginner",
+   "track": "git",
+   "level": "beginner",
+   "title": "جيت من الصفر",
+   "status": "ready",
+   "file": "git-book.pdf",
+   "pages": 79,
+   "chapters": 8,
+   "size": "٠٫٧ ميجا",
+   "cover": "git-cover-v2.png",
+   "preview": [
+    "git-preview-01.webp",
+    "git-preview-02.webp",
+    "git-preview-03.webp",
+    "git-preview-04.webp",
+    "git-preview-05.webp",
+    "git-preview-06.webp",
+    "git-preview-07.webp",
+    "git-preview-08.webp",
+    "git-preview-09.webp",
+    "git-preview-10.webp"
+   ],
+   "promise": "بعد الكتاب ده تعمل مستودع وتتابع كل تغيير في شغلك، وتشتغل على فرع لوحدك، وتدمج الفروع وتصلّح التعارضات، وترفع مشروعك على مستودع بعيد (remote)."
+  },
+  {
+   "id": "java-intermediate",
+   "track": "java",
+   "level": "middle",
+   "title": "جافا بعد الأساسيات",
+   "status": "ready",
+   "file": "java-intermediate-book.pdf",
+   "pages": 123,
+   "chapters": 11,
+   "size": "٠٫٣ ميجا",
+   "cover": "java-intermediate-cover.png",
+   "preview": [
+    "java-intermediate-preview-01.webp",
+    "java-intermediate-preview-02.webp",
+    "java-intermediate-preview-03.webp",
+    "java-intermediate-preview-04.webp",
+    "java-intermediate-preview-05.webp",
+    "java-intermediate-preview-06.webp",
+    "java-intermediate-preview-07.webp",
+    "java-intermediate-preview-08.webp",
+    "java-intermediate-preview-09.webp",
+    "java-intermediate-preview-10.webp"
+   ],
+   "promise": "بعد الكتاب ده تكتب كود جافا منظّم: وراثة وواجهات، ومجموعات List وSet وMap، وأنواع عامة، وستريمز وlambda، وتتعامل مع الاستثناءات والملفات، وتخلص مشروع نظام مكتبة شغال."
+  },
+  {
+   "id": "cpp-intermediate",
+   "track": "cpp",
+   "level": "middle",
+   "title": "C++ للمستوى المتوسط",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب C++ بمستوى أعلى: دوال متقدمة وقوالب، وإدارة ذاكرة ومؤشرات ذكية، وكلاسات ووراثة وتعدد أشكال، وحاويات STL، وتخلص مشروع نظام مكتبة شغال.",
+   "pages": 118,
+   "chapters": 10,
+   "size": "٠٫٨ ميجا",
+   "cover": "cpp-intermediate-cover.png",
+   "file": "cpp-intermediate-book.pdf",
+   "preview": [
+    "cpp-intermediate-preview-01.webp",
+    "cpp-intermediate-preview-02.webp",
+    "cpp-intermediate-preview-03.webp",
+    "cpp-intermediate-preview-04.webp",
+    "cpp-intermediate-preview-05.webp",
+    "cpp-intermediate-preview-06.webp",
+    "cpp-intermediate-preview-07.webp",
+    "cpp-intermediate-preview-08.webp",
+    "cpp-intermediate-preview-09.webp",
+    "cpp-intermediate-preview-10.webp"
+   ]
+  },
+  {
+   "id": "js-intermediate",
+   "track": "js",
+   "level": "middle",
+   "title": "جافاسكريبت للمستوى المتوسط",
+   "status": "ready",
+   "file": "js-intermediate-book.pdf",
+   "pages": 117,
+   "chapters": 12,
+   "size": "٠٫٩ ميجا",
+   "cover": "js-intermediate-cover.png",
+   "preview": [
+    "js-intermediate-preview-01.webp",
+    "js-intermediate-preview-02.webp",
+    "js-intermediate-preview-03.webp",
+    "js-intermediate-preview-04.webp",
+    "js-intermediate-preview-05.webp",
+    "js-intermediate-preview-06.webp",
+    "js-intermediate-preview-07.webp",
+    "js-intermediate-preview-08.webp",
+    "js-intermediate-preview-09.webp",
+    "js-intermediate-preview-10.webp"
+   ],
+   "promise": "بعد الكتاب ده تكتب جافاسكريبت بجد: closures ودوال بتاخد دوال، ومصفوفات وكائنات متقدمة، وMap وSet وJSON، وكلاسات وthis، وasync/await، وتختبر كودك وتخلص مشروع كامل شغال."
+  },
+  {
+   "id": "csharp-intermediate",
+   "track": "csharp",
+   "level": "middle",
+   "title": "C# للمستوى المتوسط",
+   "status": "ready",
+   "pages": 94,
+   "chapters": 13,
+   "size": "١٫١ ميجا",
+   "cover": "csharp-intermediate-cover.png",
+   "file": "csharp-intermediate-book.pdf",
+   "preview": [
+    "csharp-intermediate-preview-01.webp",
+    "csharp-intermediate-preview-02.webp",
+    "csharp-intermediate-preview-03.webp",
+    "csharp-intermediate-preview-04.webp",
+    "csharp-intermediate-preview-05.webp",
+    "csharp-intermediate-preview-06.webp",
+    "csharp-intermediate-preview-07.webp",
+    "csharp-intermediate-preview-08.webp",
+    "csharp-intermediate-preview-09.webp",
+    "csharp-intermediate-preview-10.webp"
+   ],
+   "promise": "بعد الكتاب ده تكتب C# بمستوى أعلى: خصائص وتغليف ووراثة وواجهات، وenums وstructs وrecords، ومجموعات وGenerics وLINQ، وأحداث وشغل غير متزامن، وتخلص مشروع مكتبة صغيرة شغال."
+  }
+ ],
+ "guides": [
+  {
+   "id": "site-in-a-day",
+   "type": "guide",
+   "badge": "دليل مجاني",
+   "title": "موقعك الأول في يوم",
+   "pages": 45,
+   "size": "١٫٧ ميجا",
+   "promise": "من ملف فاضي لموقع شغال على النت، خطوة خطوة.",
+   "cover": "guide-cover.webp",
+   "file": "site-in-a-day.pdf",
+   "preview": [
+    "guide-preview-01.webp",
+    "guide-preview-02.webp",
+    "guide-preview-03.webp",
+    "guide-preview-04.webp",
+    "guide-preview-05.webp"
+   ]
+  }
+ ],
+ "sections": [
+  {
+   "id": "web",
+   "name": "تطوير الويب",
+   "tracks": [
+    "htmlcss",
+    "js",
+    "typescript",
+    "php"
+   ]
+  },
+  {
+   "id": "apps",
+   "name": "تطوير التطبيقات والألعاب",
+   "tracks": [
+    "flutter",
+    "kotlin",
+    "swift",
+    "gamedev"
+   ]
+  },
+  {
+   "id": "langs",
+   "name": "لغات وأساسيات البرمجة",
+   "tracks": [
+    "python",
+    "java",
+    "cpp",
+    "csharp",
+    "go",
+    "rust"
+   ]
+  },
+  {
+   "id": "data",
+   "name": "البيانات والذكاء الاصطناعي",
+   "tracks": [
+    "db",
+    "analytics",
+    "bi",
+    "datascience"
+   ]
+  },
+  {
+   "id": "systems",
+   "name": "الأنظمة والشبكات والأمن",
+   "tracks": [
+    "linux",
+    "networks",
+    "devops",
+    "security"
+   ]
+  },
+  {
+   "id": "hardware",
+   "name": "الأجهزة والروبوتات",
+   "tracks": [
+    "embedded",
+    "robotics",
+    "drones"
+   ]
+  },
+  {
+   "id": "career",
+   "name": "المهارات المهنية",
+   "tracks": [
+    "uiux",
+    "pm",
+    "git",
+    "university"
+   ]
+  }
+ ]
+}
