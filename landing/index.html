@@ -174,7 +174,7 @@ img{max-width:100%;height:auto}
 <section class="stats-strip" aria-label="معلومات الأكاديمية">
   <div class="wrap stats-grid">
     <div class="stat"><strong id="stat-books">٣٥</strong><span>كتاب متاح للتحميل</span></div>
-    <div class="stat"><strong id="stat-tracks">٨</strong><span>مسار بيفتح ١ يناير</span></div>
+    <div class="stat"><strong id="stat-tracks">٨</strong><span>مسارات بتفتح ١ يناير</span></div>
     <div class="stat"><strong>٧</strong><span>أقسام برمجة</span></div>
     <div class="stat"><strong>مجانًا</strong><span>بالكامل، مفيش اشتراك</span></div>
   </div>
@@ -537,6 +537,15 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
   var AR = "٠١٢٣٤٥٦٧٨٩";
   function num(v) { return String(v).replace(/[0-9]/g, function (d) { return AR[+d]; }); }
   function esc(v) { return String(v == null ? "" : v).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/"/g, "&quot;"); }
+  /* جمع عربي صح: ١ مفرد، ٢ مثنى، ٣–١٠ جمع، ١١+ مفرد */
+  function pl(n, one, two, few, many) {
+    n = Math.abs(Number(n) || 0);
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (n >= 3 && n <= 10) return few;
+    return many;
+  }
+
   var sections = Course.sections || [{ id: "all", name: "" }];
   var html = "", openTotal = 0;
   sections.forEach(function (s) {
@@ -548,7 +557,7 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
       '<h3 class="acc-h3"><button type="button" class="acc-h" aria-expanded="false" aria-controls="lacc-' + s.id + '" data-sec="' + s.id + '">' +
       '<span class="acc-ic">' + (ICONS[s.id] || "") + '</span>' +
       '<span class="acc-t"><span class="acc-n">' + esc(s.name) + '</span>' +
-      '<span class="acc-m">' + num(items.length) + ' مسار · ' + (live ? num(live) + ' بيفتح ١ يناير' : 'لسه بيتكتب') + '</span></span>' +
+      '<span class="acc-m">' + num(items.length) + ' ' + pl(items.length, "مسار", "مسارين", "مسارات", "مسار") + ' · ' + (live ? num(live) + ' بيفتح ١ يناير' : 'لسه بيتكتب') + '</span></span>' +
       '<span class="acc-x" aria-hidden="true"></span></button></h3>' +
       '<div class="acc-body" id="lacc-' + s.id + '" hidden><ul class="trk">';
     items.forEach(function (t, i) {
@@ -582,7 +591,10 @@ var ICONS = {'web': '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" 
   });
 
   var sub = document.getElementById("tracks-sub");
-  if (sub) sub.textContent = num(Course.tracks.length) + " مسار في " + num(sections.length) + " أقسام، كلهم بيبدأوا من الصفر: " + num(openTotal) + " محتواهم اتكتب وبيفتحوا ١ يناير، و" + num(Course.tracks.length - openTotal) + " لسه بيتكتبوا. دوس على القسم تشوف مساراته.";
+  var rest = Course.tracks.length - openTotal;
+  if (sub) sub.textContent = num(Course.tracks.length) + " " + pl(Course.tracks.length, "مسار", "مسارين", "مسارات", "مسار") +
+    " في " + num(sections.length) + " " + pl(sections.length, "قسم", "قسمين", "أقسام", "قسم") +
+    "، كلهم بيبدأوا من الصفر: " + num(openTotal) + " محتواهم اتكتب وبيفتحوا ١ يناير، و" + num(rest) + " لسه بيتكتبوا. دوس على القسم تشوف مساراته.";
 });
 </script>
 <script>
@@ -592,10 +604,18 @@ document.addEventListener("DOMContentLoaded", function () {
     var soon = d.books.length - ready;
     var el = document.getElementById("library-line");
     var n = function (v) { return String(v).replace(/[0-9]/g, function (x) { return "٠١٢٣٤٥٦٧٨٩"[+x]; }); };
+    function pl(k, one, two, few, many) {
+      k = Math.abs(Number(k) || 0);
+      if (k === 1) return one;
+      if (k === 2) return two;
+      if (k >= 3 && k <= 10) return few;
+      return many;
+    }
     var bEl = document.getElementById("stat-books");
     if (bEl && ready) bEl.textContent = n(ready);
     if (!el) return;
-    el.textContent = n(ready) + (ready === 1 ? " كتاب متاح للتحميل" : " كتب متاحة للتحميل") + (soon ? " · " + n(soon) + " في الطريق" : "");
+    el.textContent = n(ready) + " " + pl(ready, "كتاب متاح للتحميل", "كتابين متاحين للتحميل", "كتب متاحة للتحميل", "كتاب متاح للتحميل") +
+      (soon ? " · " + n(soon) + " " + pl(soon, "كتاب في الطريق", "كتابين في الطريق", "كتب في الطريق", "كتاب في الطريق") : "");
   }).catch(function () {});
 });
 document.addEventListener("error", function (e) {

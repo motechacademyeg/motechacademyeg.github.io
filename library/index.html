@@ -6,7 +6,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>المكتبة · أكاديمية مو تك</title>
 <link rel="canonical" href="https://motechacademyeg.github.io/library/">
-<meta name="description" content="كتب أكاديمية مو تك: اقرا أول ١٠ صفحات في المتصفح، ونزّل الكتاب كامل. بالعربي، ومجانًا، ومن غير تسجيل.">
+<meta name="description" content="كتب أكاديمية مو تك: اقرأ أول ١٠ صفحات في المتصفح، ونزّل الكتاب كامل. بالعربي، ومجانًا، ومن غير تسجيل.">
 <meta name="theme-color" content="#080A09">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../kufi-arabic.woff2" as="font" type="font/woff2" crossorigin>
@@ -267,7 +267,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
 <main id="main">
   <div class="wrap hero">
     <h1>المكتبة</h1>
-    <p class="lede">كتب الأكاديمية. اقرا أول صفحات من أي كتاب هنا في المتصفح من غير ما تنزّل حاجة، ولو عجبك نزّله كامل واقراه بعدين.</p>
+    <p class="lede">كتب الأكاديمية. اقرأ أول صفحات من أي كتاب هنا في المتصفح من غير ما تنزّل حاجة، ولو عجبك نزّله كامل واقراه بعدين.</p>
     <p class="lib-count" id="lib-count" aria-live="polite"></p>
     <p class="lib-count lib-sub">الكتب الجديدة بتنزل بالتدريج.</p>
   </div>
@@ -355,6 +355,15 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
   function num(n) {
     return String(n).replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; });
   }
+  /* جمع عربي صح: ١ مفرد، ٢ مثنى، ٣–١٠ جمع، ١١+ مفرد */
+  function pl(n, one, two, few, many) {
+    n = Math.abs(Number(n) || 0);
+    if (n === 1) return one;
+    if (n === 2) return two;
+    if (n >= 3 && n <= 10) return few;
+    return many;
+  }
+
   /* الاسم اللاتيني بيتقفل في bdi عشان C++ ما يطلعش ++C في سطر عربي */
   function latin(s) {
     return /[\u0600-\u06FF]/.test(s) ? esc(s) : '<bdi dir="ltr">' + esc(s) + "</bdi>";
@@ -484,8 +493,8 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     if (!el || !data.books) return;
     var ready = data.books.filter(function (b) { return b.status === "ready"; }).length;
     var soon = data.books.length - ready;
-    var out = "<b>" + num(ready) + "</b> " + (ready === 1 ? "كتاب متاح" : "كتب متاحة") + " للتحميل";
-    if (soon > 0) out += " · <b>" + num(soon) + "</b> " + (soon === 1 ? "كتاب في الطريق" : "كتب في الطريق");
+    var out = "<b>" + num(ready) + "</b> " + pl(ready, "كتاب متاح", "كتابين متاحين", "كتب متاحة", "كتاب متاح") + " للتحميل";
+    if (soon > 0) out += " · <b>" + num(soon) + "</b> " + pl(soon, "كتاب في الطريق", "كتابين في الطريق", "كتب في الطريق", "كتاب في الطريق");
     el.innerHTML = out;
   }
 
@@ -523,8 +532,8 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
       return '<button class="sec-card" type="button" data-section="' + esc(s.id) + '"' +
         ' aria-pressed="' + (state.section === s.id ? "true" : "false") + '">' +
         '<span class="n">' + esc(s.name) + "</span>" +
-        '<span class="m">' + num(s.tracks.length) + " مسار" +
-        (ready ? " · <b>" + num(ready) + " متاح</b>" : "") + "</span></button>";
+        '<span class="m">' + num(s.tracks.length) + " " + pl(s.tracks.length, "مسار", "مسارين", "مسارات", "مسار") +
+        (ready ? " · <b>" + num(ready) + " " + pl(ready, "كتاب", "كتابين", "كتب", "كتاب") + "</b>" : "") + "</span></button>";
     }).join("");
     box.querySelectorAll("[data-section]").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -617,8 +626,8 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
         '<p class="p">' + esc(b.promise || b.note || "الكتاب في الطريق.") + "</p>" +
         "</div></article>";
     }
-    var pages = b.pages ? num(b.pages) + " صفحة" : "";
-    var chapters = b.chapters ? num(b.chapters) + " فصل" : "";
+    var pages = b.pages ? num(b.pages) + " " + pl(b.pages, "صفحة", "صفحتين", "صفحات", "صفحة") : "";
+    var chapters = b.chapters ? num(b.chapters) + " " + pl(b.chapters, "فصل", "فصلين", "فصول", "فصل") : "";
     return '<article class="bcard">' +
       (b.cover ? '<img class="cov" src="' + esc(url(b.cover)) + '" alt="غلاف ' + esc(b.title) + '" loading="lazy" width="92" height="123">'
                : '<span class="cov" aria-hidden="true">' + latin(t.latin) + "</span>") +
@@ -631,7 +640,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
       "</div>" +
       '<p class="p">' + esc(b.promise) + "</p>" +
       '<div class="acts">' +
-      '<button class="btn btn-primary btn-sm" type="button" data-preview="' + esc(b.id) + '">اقرا أول ١٠ صفحات</button>' +
+      '<button class="btn btn-primary btn-sm" type="button" data-preview="' + esc(b.id) + '">اقرأ أول ١٠ صفحات</button>' +
       '<button class="btn btn-ghost btn-sm" type="button" data-dl="' + esc(b.file) + '" data-book="' + esc(b.id) + '">نزّل الكتاب</button>' +
       "</div></div></article>";
   }
@@ -645,12 +654,12 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
       (g.badge ? '<span class="badge">' + esc(g.badge) + '</span>' : "") +
       "<h3>" + esc(g.title) + "</h3>" +
       '<div class="meta">' +
-      (g.pages ? "<span>" + num(g.pages) + " صفحة</span>" : "") +
+      (g.pages ? "<span>" + num(g.pages) + " " + pl(g.pages, "صفحة", "صفحتين", "صفحات", "صفحة") + "</span>" : "") +
       (g.size ? "<span>" + esc(g.size) + "</span>" : "") +
       "</div>" +
       '<p class="p">' + esc(g.promise) + "</p>" +
       '<div class="acts">' +
-      '<button class="btn btn-primary btn-sm" type="button" data-preview="' + esc(g.id) + '">اقرا أول ' + num(n) + ' صفحات</button>' +
+      '<button class="btn btn-primary btn-sm" type="button" data-preview="' + esc(g.id) + '">اقرأ أول ' + num(n) + ' ' + pl(n, "صفحة", "صفحتين", "صفحات", "صفحة") + '</button>' +
       '<button class="btn btn-ghost btn-sm" type="button" data-dl="' + esc(g.file) + '" data-book="' + esc(g.id) + '">نزّل الدليل</button>' +
       "</div></div></article>";
   }
@@ -709,7 +718,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     if (rest.length) groups.push({ name: "كتب تانية", rows: rest });
     box.innerHTML =
       '<h2 class="soon-h">قريبًا</h2>' +
-      '<p class="soon-sub">' + num(soon.length) + " كتاب بيتكتبوا دلوقتي، وبينزلوا واحد ورا التاني بعد المراجعة.</p>" +
+      '<p class="soon-sub">' + num(soon.length) + " " + pl(soon.length, "كتاب بيتكتب دلوقتي، وبينزل واحد ورا التاني بعد المراجعة.", "كتابين بيتكتبوا دلوقتي، وبينزلوا واحد ورا التاني بعد المراجعة.", "كتب بتتكتب دلوقتي، وبتنزل واحدة ورا التانية بعد المراجعة.", "كتاب بيتكتب دلوقتي، وبينزل واحد ورا التاني بعد المراجعة.") + "</p>" +
       groups.map(function (g) {
         return '<div class="soon-group"><p class="soon-gname">' + esc(g.name) + "</p>" +
           '<div class="soon-rows">' +
@@ -781,7 +790,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     var bottom = document.getElementById("sheet-bottom");
     bottom.innerHTML =
       '<button class="btn btn-primary" type="button" data-sheet-dl="' + esc(b.file) + '" data-book="' + esc(b.id) + '">نزّل ' + (b.type === "guide" ? "الدليل" : "الكتاب") + ' كامل</button>' +
-      '<p class="s">الباقي ' + num(b.pages - (b.preview || []).length) + " صفحة من " + num(b.pages) + " · " + esc(b.size || "") + "</p>";
+      '<p class="s">الباقي ' + num(b.pages - (b.preview || []).length) + " " + pl(b.pages - (b.preview || []).length, "صفحة", "صفحتين", "صفحات", "صفحة") + " من " + num(b.pages) + " · " + esc(b.size || "") + "</p>";
     bottom.querySelector("[data-sheet-dl]").addEventListener("click", function (e) {
       askThenDownload(e.currentTarget.getAttribute("data-sheet-dl"), e.currentTarget.getAttribute("data-book"));
     });
