@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- متولّد من library.src.html بـ scripts/build-library.mjs — متعدّلش الملف ده بالإيد -->
 <html lang="ar" dir="rtl">
 <head>
 <script>/* بوابة ما قبل الإطلاق */if(!/^\/(wait|library|terms|privacy)(\/|$)/.test(location.pathname))location.replace("/wait/");</script>
@@ -757,7 +758,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     var sheet = document.getElementById("sheet");
     document.getElementById("sheet-title").textContent = b.title;
     document.getElementById("sheet-sub").textContent =
-      "أول " + num((b.preview || []).length) + " صفحات من أصل " + num(b.pages);
+      "أول " + num((b.preview || []).length) + " " + pl((b.preview || []).length, "صفحة", "صفحتين", "صفحات", "صفحة") + " من أصل " + num(b.pages);
     var body = document.getElementById("sheet-body");
     body.innerHTML = (b.preview || []).map(function (src, i) {
       return '<img src="' + esc(url(src)) + '" alt="صفحة ' + num(i + 1) + ' من ' + esc(b.title) + '"' +
