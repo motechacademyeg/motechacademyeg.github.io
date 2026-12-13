@@ -526,7 +526,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     var ready = data.books.filter(function (b) { return b.status === "ready"; }).length;
     if (!ready) {
       /* مكتبة فاضية عن قصد: كل الكتب تحت المراجعة. الرسالة تقول الحقيقة بهدوء */
-      el.innerHTML = "مفيش كتب متاحة دلوقتي. كل الكتب بتتراجع من أول وجديد، وهترجع واحدة واحدة أول ما تخلص المراجعة.";
+      el.innerHTML = "مفيش كتب متاحة دلوقتي.";
       return;
     }
     var out = "<b>" + num(ready) + "</b> " + pl(ready, "كتاب متاح", "كتابين متاحين", "كتب متاحة", "كتاب متاح") + " للتحميل";
@@ -537,7 +537,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
   function hideFiltersIfEmpty() {
     var none = !(data.books || []).length && !(data.guides || []).length;
     if (!none) return false;
-    ["sections", "tracks", "levels", "q"].forEach(function (id) {
+    ["sections", "tracks", "levels", "q", "note", "lib-updated"].forEach(function (id) {
       var el = document.getElementById(id);
       if (el) el.style.display = "none";
     });
