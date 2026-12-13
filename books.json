@@ -361,7 +361,8 @@
     "uiux-preview-09.webp",
     "uiux-preview-10.webp"
    ],
-   "file": "uiux-book.pdf"
+   "file": "uiux-book.pdf",
+   "hidden": true
   },
   {
    "id": "cpp-beginner",
