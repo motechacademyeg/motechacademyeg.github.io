@@ -187,7 +187,7 @@
     "htmlcss-beginner-preview-10.webp"
    ],
    "file": "htmlcss-beginner-book.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "htmlcss-intermediate",
@@ -292,7 +292,7 @@
     "java-preview-09.webp",
     "java-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "js-beginner",
@@ -318,7 +318,7 @@
     "js-beginner-preview-09.webp",
     "js-beginner-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "pm-beginner",
@@ -1080,7 +1080,7 @@
     "java-intermediate-preview-10.webp"
    ],
    "promise": "تكتب كلاسات بكائنات ووراثة، وتغلّف البيانات، وتجمّع في مجموعات، وتحمي البرنامج بالاستثناءات.",
-   "hidden": true,
+   "hidden": false,
    "noExtras": "الكود بيكتب sales.csv/library.csv بنفسه (Files.writeString)."
   },
   {
@@ -1517,7 +1517,7 @@
     "java-advanced-preview-09.webp",
     "java-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "java-advanced-project.zip",
@@ -1576,7 +1576,7 @@
     "cpp-advanced-preview-09.webp",
     "cpp-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "cpp-advanced-project.zip",
