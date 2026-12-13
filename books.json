@@ -187,7 +187,7 @@
     "htmlcss-beginner-preview-10.webp"
    ],
    "file": "htmlcss-beginner-book.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "htmlcss-intermediate",
@@ -420,7 +420,7 @@
     "cpp-beginner-preview-09.webp",
     "cpp-beginner-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "csharp-beginner",
@@ -1326,7 +1326,7 @@
     "typescript-intermediate-preview-09.webp",
     "typescript-intermediate-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "typescript-intermediate-project.zip",
@@ -1642,7 +1642,7 @@
     "ts-advanced-preview-09.webp",
     "ts-advanced-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   }
  ],
  "guides": [
