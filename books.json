@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:43:18+02:00",
+ "updated": "2026-12-13T14:57:28+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1161,25 +1161,6 @@
     "csharp-intermediate-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تكتب C# بمستوى أعلى: خصائص وتغليف ووراثة وواجهات، وenums وstructs وrecords، ومجموعات وGenerics وLINQ، وأحداث وشغل غير متزامن، وتخلص مشروع مكتبة صغيرة شغال.",
-   "hidden": true
-  },
-  {
-   "id": "test-batch-book",
-   "track": "rust",
-   "level": "middle",
-   "title": "كتاب تجربة الدفعة",
-   "status": "ready",
-   "promise": "كتاب تجريبي للتأكد إن مسار الدفعة شغال من أوله لآخره.",
-   "pages": 96,
-   "chapters": 4,
-   "size": "١٫٢ ميجا",
-   "cover": "test-batch-book-cover.webp",
-   "file": "test-batch-book.pdf",
-   "preview": [
-    "test-batch-preview-01.webp",
-    "test-batch-preview-02.webp",
-    "test-batch-preview-03.webp"
-   ],
    "hidden": true
   }
  ],
