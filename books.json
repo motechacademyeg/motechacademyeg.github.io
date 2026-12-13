@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:53:25+02:00",
+ "updated": "2026-12-13T17:56:05+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -247,10 +247,10 @@
    "level": "middle",
    "title": "بايثون بعد الأساسيات",
    "status": "ready",
-   "pages": 110,
-   "chapters": 13,
-   "size": "٢٫١ ميجا",
-   "cover": "python-intermediate-cover.png",
+   "pages": 65,
+   "chapters": 8,
+   "size": "١٫١ ميجا",
+   "cover": "python-intermediate-cover.webp",
    "file": "python-intermediate-book.pdf",
    "preview": [
     "python-intermediate-preview-01.webp",
@@ -264,7 +264,7 @@
     "python-intermediate-preview-09.webp",
     "python-intermediate-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تنظّم مشروع بايثون كامل: وحدات و venv و pip، ودوال متقدمة و generators، وكلاسات ووراثة، وملفات pathlib و JSON و CSV، واختبارات، وتخلص مشروع نظام تذاكر شغال.",
+   "promise": "تقرا وتكتب ملفات، وتخزّن في قواميس، وتمسك الأخطاء، وتنظّم برنامجك في كلاسات، وتختبره قبل ما تسلّمه.",
    "hidden": true,
    "noExtras": "أسماء الملفات جوه أمثلة كود؛ الكتاب بيكتب الملف بنفسه (open(..., \"w\"))."
   },
@@ -276,9 +276,9 @@
    "status": "ready",
    "file": "java-book.pdf",
    "promise": "تكتب برنامج جافا كامل بيشتغل، وتخزن بياناتك في متغيرات، وتاخد قرارات بشروط، وتلف على البيانات بحلقات ودوال ومصفوفات.",
-   "pages": 65,
+   "pages": 67,
    "chapters": 11,
-   "size": "١٫٢ ميجا",
+   "size": "١٫٣ ميجا",
    "cover": "java-beginner-cover.webp",
    "preview": [
     "java-preview-01.webp",
@@ -1591,6 +1591,32 @@
      "size": "٢ كيلو"
     }
    ]
+  },
+  {
+   "id": "php-advanced",
+   "track": "php",
+   "level": "advanced",
+   "title": "PHP للمستوى المتقدم",
+   "status": "ready",
+   "promise": "تحوّل كودك المنظّم لتطبيق كامل: طبقات متركّبة ببعضها، وAPI بيرد على طلبات، وأمان على كل مدخل، وأداء مقيس قبل ما تتحسّن.",
+   "pages": 67,
+   "chapters": 11,
+   "size": "١٫٢ ميجا",
+   "cover": "php-advanced-cover.webp",
+   "file": "php-advanced-book.pdf",
+   "preview": [
+    "php-advanced-preview-01.webp",
+    "php-advanced-preview-02.webp",
+    "php-advanced-preview-03.webp",
+    "php-advanced-preview-04.webp",
+    "php-advanced-preview-05.webp",
+    "php-advanced-preview-06.webp",
+    "php-advanced-preview-07.webp",
+    "php-advanced-preview-08.webp",
+    "php-advanced-preview-09.webp",
+    "php-advanced-preview-10.webp"
+   ],
+   "hidden": true
   }
  ],
  "guides": [
