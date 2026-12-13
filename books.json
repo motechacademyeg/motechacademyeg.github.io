@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:53:25+02:00",
+ "updated": "2026-12-13T14:57:28+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -322,7 +322,7 @@
    "file": "pm-book.pdf",
    "pages": 49,
    "chapters": 10,
-   "size": "١٫١ ميجا",
+   "size": "١٫٠ ميجا",
    "cover": "pm-cover.png",
    "preview": [
     "pm-preview-01.webp",
@@ -337,7 +337,7 @@
     "pm-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تاخد فكرة مشروع، تقسّمها لمهام، تحط خطة بمواعيد واقعية، تتابع التقدم، وتتعامل مع التغيير والمخاطر، كله بملفات بسيطة.",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "uiux-beginner",
