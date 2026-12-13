@@ -328,7 +328,7 @@ h1,h2,h3{
   font-weight:600;
   white-space:nowrap;
 }
-.tag--a{top:0;inset-inline-end:4px}
+.tag--a{top:-16px;inset-inline-end:4px}
 .tag--b{bottom:0;inset-inline-start:4px}
 
 /* ---------- lesson band ---------- */
