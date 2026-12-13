@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:28:49+02:00",
+ "updated": "2026-12-13T18:34:20+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -534,7 +534,7 @@
    "level": "beginner",
    "title": "قواعد البيانات و SQL للمبتدئين",
    "status": "ready",
-   "promise": "ترشّح صفوف، وترتّبها، وتجمّعها، وتربط جدولين بمفتاح.",
+   "promise": "ترشّح صفوف، وترتّبها، وتجمّعها، وتربط تلات جداول بمفتاح.",
    "pages": 60,
    "chapters": 5,
    "size": "١٫٣ ميجا",
