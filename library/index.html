@@ -524,8 +524,24 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     var el = document.getElementById("lib-count");
     if (!el || !data.books) return;
     var ready = data.books.filter(function (b) { return b.status === "ready"; }).length;
+    if (!ready) {
+      /* مكتبة فاضية عن قصد: كل الكتب تحت المراجعة. الرسالة تقول الحقيقة بهدوء */
+      el.innerHTML = "مفيش كتب متاحة دلوقتي. كل الكتب بتتراجع من أول وجديد، وهترجع واحدة واحدة أول ما تخلص المراجعة.";
+      return;
+    }
     var out = "<b>" + num(ready) + "</b> " + pl(ready, "كتاب متاح", "كتابين متاحين", "كتب متاحة", "كتاب متاح") + " للتحميل";
     el.innerHTML = out;
+  }
+
+  /* لما مفيش ولا كتاب ظاهر: نشيل أدوات الفلترة والبحث بدل ما نسيبها فاضية */
+  function hideFiltersIfEmpty() {
+    var none = !(data.books || []).length && !(data.guides || []).length;
+    if (!none) return false;
+    ["sections", "tracks", "levels", "q"].forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.style.display = "none";
+    });
+    return true;
   }
 
   function renderUpdated() {
@@ -727,6 +743,10 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     var box = document.getElementById("books");
     var list = visibleBooks();
     var q = (state.q || "").trim();
+    if (!(data.books || []).length) {
+      box.innerHTML = '<div class="empty">الكتب بتتراجع حاليًا. هترجع هنا واحدة واحدة أول ما تخلص المراجعة.</div>';
+      return;
+    }
     if (!list.length) {
       box.innerHTML = '<div class="empty">' +
         (q
@@ -800,6 +820,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
   function start() {
     renderCount();
     renderUpdated();
+    hideFiltersIfEmpty();
     renderFeatured();
     renderSections();
     initSearch();
