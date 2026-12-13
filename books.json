@@ -187,7 +187,7 @@
     "htmlcss-beginner-preview-10.webp"
    ],
    "file": "htmlcss-beginner-book.pdf",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "htmlcss-intermediate",
@@ -292,7 +292,7 @@
     "java-preview-09.webp",
     "java-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "js-beginner",
@@ -871,7 +871,7 @@
     "rust-beginner-preview-09.webp",
     "rust-beginner-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "kotlin-beginner",
@@ -1141,7 +1141,7 @@
     "js-intermediate-preview-10.webp"
    ],
    "promise": "تكتب دوال بترجّع قيم، وتحوّل وتختار في المصفوفات، وتجمّع البيانات في كائنات بـreduce، وتطلّع تقرير مصاريف كامل مرتّب.",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "data/tasks.json بيتولد من أداة الـCLI اللي الطالب بيكتبها."
   },
   {
@@ -1326,7 +1326,7 @@
     "typescript-intermediate-preview-09.webp",
     "typescript-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "typescript-intermediate-project.zip",
@@ -1668,7 +1668,7 @@
     "htmlcss-advanced-preview-09.webp",
     "htmlcss-advanced-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   }
  ],
  "guides": [
