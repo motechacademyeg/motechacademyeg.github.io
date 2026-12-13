@@ -397,7 +397,7 @@
    "promise": "بعد الكتاب ده تكتب برنامج C# كامل: متغيرات وأنواع وشروط وحلقات ودوال ومصفوفات وكائنات، وتقرا ملفات وتظبط الأخطاء، وتخلص مشروع صغير شغال.",
    "pages": 60,
    "chapters": 10,
-   "size": "٤٫٦ ميجا",
+   "size": "٤٫٥ ميجا",
    "cover": "csharp-cover.webp",
    "file": "csharp-book.pdf",
    "preview": [
@@ -411,7 +411,8 @@
     "csharp-preview-08.webp",
     "csharp-preview-09.webp",
     "csharp-preview-10.webp"
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "php-beginner",
@@ -498,7 +499,7 @@
    "promise": "بعد الكتاب ده تصمّم قاعدة بيانات وتكتب استعلامات تجيب اللي عايزه من غير لف ودوران.",
    "pages": 111,
    "chapters": 10,
-   "size": "١٫٤ ميجا",
+   "size": "١٫١ ميجا",
    "cover": "database-cover.png",
    "preview": [
     "database-preview-01.webp",
