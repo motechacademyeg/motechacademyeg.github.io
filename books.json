@@ -239,7 +239,7 @@
     "python-preview-10.webp"
    ],
    "file": "python-book.pdf",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "python-intermediate",
@@ -292,7 +292,7 @@
     "java-preview-09.webp",
     "java-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "js-beginner",
@@ -472,7 +472,7 @@
     "php-preview-10.webp"
    ],
    "file": "php-book.pdf",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "الكود بيعمل mkdir و new PDO اللي بيcreate القاعدة، و products.csv بيتكتب بـfopen(...,\"w\")."
   },
   {
@@ -552,7 +552,7 @@
     "database-preview-10.webp"
    ],
    "file": "database-book.pdf",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
   },
   {
@@ -819,7 +819,7 @@
     "typescript-preview-10.webp"
    ],
    "file": "typescript-book.pdf",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "go-beginner",
@@ -845,7 +845,7 @@
     "go-preview-10.webp"
    ],
    "file": "go-book.pdf",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "rust-beginner",
@@ -871,7 +871,7 @@
     "rust-beginner-preview-09.webp",
     "rust-beginner-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "kotlin-beginner",
@@ -1319,7 +1319,7 @@
     "typescript-intermediate-preview-09.webp",
     "typescript-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "typescript-intermediate-project.zip",
@@ -1352,7 +1352,7 @@
     "php-intermediate-preview-09.webp",
     "php-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "php-intermediate-project.zip",
@@ -1517,7 +1517,7 @@
     "java-advanced-preview-09.webp",
     "java-advanced-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   }
  ],
  "guides": [
