@@ -188,7 +188,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
   /* عدّاد المكتبة من books.json */
   fetch("../books.json", { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
-    var ready = d.books.filter(function (b) { return b.status === "ready"; }).length;
+    var ready = d.books.filter(function (b) { return b.status === "ready" && !b.hidden; }).length;
     document.getElementById("lib-line").textContent =
       ar(ready) + " " + pl(ready, "كتاب متاح للتحميل", "كتابين متاحين للتحميل", "كتب متاحة للتحميل", "كتاب متاح للتحميل");
   }).catch(function () {});
