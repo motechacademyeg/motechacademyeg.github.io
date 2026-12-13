@@ -1220,7 +1220,7 @@
     "db-intermediate-preview-09.webp",
     "db-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "db-intermediate-project.zip",
@@ -1253,7 +1253,7 @@
     "db-advanced-preview-09.webp",
     "db-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "db-advanced-project.zip",
@@ -1286,7 +1286,7 @@
     "js-advanced-preview-09.webp",
     "js-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "js-advanced-project.zip",
@@ -1319,7 +1319,7 @@
     "typescript-intermediate-preview-09.webp",
     "typescript-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "typescript-intermediate-project.zip",
