@@ -1228,6 +1228,72 @@
      "size": "٦ كيلو"
     }
    ]
+  },
+  {
+   "id": "db-advanced",
+   "track": "db",
+   "level": "advanced",
+   "title": "قواعد البيانات — المستوى المتقدم",
+   "status": "ready",
+   "promise": "تشغّل قاعدة بيانات تحت حمل حقيقي: مخطط بيترحّل من غير خسارة بيانات، وفهارس مبنية على خطة التنفيذ، ومعاملات ونسخ احتياطي تعرف تتعامل معاها.",
+   "pages": 60,
+   "chapters": 12,
+   "size": "١٫٢ ميجا",
+   "cover": "db-advanced-cover.webp",
+   "file": "db-advanced-book.pdf",
+   "preview": [
+    "db-advanced-preview-01.webp",
+    "db-advanced-preview-02.webp",
+    "db-advanced-preview-03.webp",
+    "db-advanced-preview-04.webp",
+    "db-advanced-preview-05.webp",
+    "db-advanced-preview-06.webp",
+    "db-advanced-preview-07.webp",
+    "db-advanced-preview-08.webp",
+    "db-advanced-preview-09.webp",
+    "db-advanced-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "db-advanced-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/db-advanced/db-advanced-project.zip",
+     "size": "٣٥ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "js-advanced",
+   "track": "js",
+   "level": "advanced",
+   "title": "JavaScript للمستوى المتقدم",
+   "status": "ready",
+   "promise": "تكتب كود غير متزامن تعرف فيه مين بينفّذ إمتى، وتختبره بأدوات Node نفسها، وتفكّك الـevent loop بدل ما تحفظه.",
+   "pages": 65,
+   "chapters": 12,
+   "size": "١٫١ ميجا",
+   "cover": "js-advanced-cover.webp",
+   "file": "js-advanced-book.pdf",
+   "preview": [
+    "js-advanced-preview-01.webp",
+    "js-advanced-preview-02.webp",
+    "js-advanced-preview-03.webp",
+    "js-advanced-preview-04.webp",
+    "js-advanced-preview-05.webp",
+    "js-advanced-preview-06.webp",
+    "js-advanced-preview-07.webp",
+    "js-advanced-preview-08.webp",
+    "js-advanced-preview-09.webp",
+    "js-advanced-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "js-advanced-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/js-advanced/js-advanced-project.zip",
+     "size": "٨ كيلو"
+    }
+   ]
   }
  ],
  "guides": [
