@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:58:48+02:00",
+ "updated": "2026-12-13T18:02:12+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -224,7 +224,7 @@
    "promise": "تقرأ مدخلات، وتقرر بشروط، وتكرر على قوائم، وتكتب دوال بترجّع قيمة.",
    "pages": 60,
    "chapters": 7,
-   "size": "١٫٢ ميجا",
+   "size": "١٫٣ ميجا",
    "cover": "python-beginner-cover.webp",
    "preview": [
     "python-preview-01.webp",
@@ -247,9 +247,9 @@
    "level": "middle",
    "title": "بايثون بعد الأساسيات",
    "status": "ready",
-   "pages": 65,
+   "pages": 68,
    "chapters": 8,
-   "size": "١٫١ ميجا",
+   "size": "١٫٢ ميجا",
    "cover": "python-intermediate-cover.webp",
    "file": "python-intermediate-book.pdf",
    "preview": [
@@ -1342,7 +1342,7 @@
    "title": "PHP بعد الأساسيات",
    "status": "ready",
    "promise": "تكتب كود PHP مقسّم لأصناف وطبقات، وتتكلم مع قاعدة بيانات بأمان، وترفض المدخلات الغلط باستثناءات، وتختبره قبل ما تسلّمه.",
-   "pages": 72,
+   "pages": 73,
    "chapters": 11,
    "size": "١٫٣ ميجا",
    "cover": "php-intermediate-cover.webp",
