@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:47:28+02:00",
+ "updated": "2026-12-13T17:50:58+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -428,23 +428,23 @@
    "level": "beginner",
    "title": "سي شارب للمبتدئين",
    "status": "ready",
-   "promise": "بعد الكتاب ده تكتب برنامج C# كامل: متغيرات وأنواع وشروط وحلقات ودوال ومصفوفات وكائنات، وتقرا ملفات وتظبط الأخطاء، وتخلص مشروع صغير شغال.",
-   "pages": 61,
-   "chapters": 10,
-   "size": "٠٫٨ ميجا",
-   "cover": "csharp-cover.webp",
-   "file": "csharp-book.pdf",
+   "promise": "تكتب برنامجك الأول، وتقرا مدخلات من المستخدم، وتفكّر بالشروط، وتلف بالحلقات، وتكتب دوالك، وتشتغل بالمصفوفات والقوائم.",
+   "pages": 62,
+   "chapters": 12,
+   "size": "١٫١ ميجا",
+   "cover": "csharp-beginner-cover.webp",
+   "file": "csharp-beginner-book.pdf",
    "preview": [
-    "csharp-preview-01.webp",
-    "csharp-preview-02.webp",
-    "csharp-preview-03.webp",
-    "csharp-preview-04.webp",
-    "csharp-preview-05.webp",
-    "csharp-preview-06.webp",
-    "csharp-preview-07.webp",
-    "csharp-preview-08.webp",
-    "csharp-preview-09.webp",
-    "csharp-preview-10.webp"
+    "csharp-beginner-preview-01.webp",
+    "csharp-beginner-preview-02.webp",
+    "csharp-beginner-preview-03.webp",
+    "csharp-beginner-preview-04.webp",
+    "csharp-beginner-preview-05.webp",
+    "csharp-beginner-preview-06.webp",
+    "csharp-beginner-preview-07.webp",
+    "csharp-beginner-preview-08.webp",
+    "csharp-beginner-preview-09.webp",
+    "csharp-beginner-preview-10.webp"
    ],
    "hidden": true
   },
@@ -1117,10 +1117,10 @@
    "title": "جافاسكريبت للمستوى المتوسط",
    "status": "ready",
    "file": "js-intermediate-book.pdf",
-   "pages": 117,
-   "chapters": 12,
-   "size": "١٫٣ ميجا",
-   "cover": "js-intermediate-cover.png",
+   "pages": 69,
+   "chapters": 13,
+   "size": "١٫٤ ميجا",
+   "cover": "js-intermediate-cover.webp",
    "preview": [
     "js-intermediate-preview-01.webp",
     "js-intermediate-preview-02.webp",
@@ -1133,7 +1133,7 @@
     "js-intermediate-preview-09.webp",
     "js-intermediate-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تكتب جافاسكريبت بجد: closures ودوال بتاخد دوال، ومصفوفات وكائنات متقدمة، وMap وSet وJSON، وكلاسات وthis، وasync/await، وتختبر كودك وتخلص مشروع كامل شغال.",
+   "promise": "تكتب دوال بترجّع قيم، وتحوّل وتختار في المصفوفات، وتجمّع البيانات في كائنات بـreduce، وتطلّع تقرير مصاريف كامل مرتّب.",
    "hidden": true,
    "noExtras": "data/tasks.json بيتولد من أداة الـCLI اللي الطالب بيكتبها."
   },
