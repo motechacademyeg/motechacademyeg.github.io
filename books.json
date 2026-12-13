@@ -1294,6 +1294,138 @@
      "size": "٨ كيلو"
     }
    ]
+  },
+  {
+   "id": "typescript-intermediate",
+   "track": "typescript",
+   "level": "middle",
+   "title": "TypeScript للمستوى المتوسط",
+   "status": "ready",
+   "promise": "تحوّل مشروع TypeScript لإعداد صارم، وتنمذج الأخطاء في الأنواع بدل الاستثناءات، وتثبت بالاختبارات إن الأنواع ما بتكدبش.",
+   "pages": 96,
+   "chapters": 12,
+   "size": "١٫٤ ميجا",
+   "cover": "typescript-intermediate-cover.webp",
+   "file": "typescript-intermediate-book.pdf",
+   "preview": [
+    "typescript-intermediate-preview-01.webp",
+    "typescript-intermediate-preview-02.webp",
+    "typescript-intermediate-preview-03.webp",
+    "typescript-intermediate-preview-04.webp",
+    "typescript-intermediate-preview-05.webp",
+    "typescript-intermediate-preview-06.webp",
+    "typescript-intermediate-preview-07.webp",
+    "typescript-intermediate-preview-08.webp",
+    "typescript-intermediate-preview-09.webp",
+    "typescript-intermediate-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "typescript-intermediate-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/typescript-intermediate/typescript-intermediate-project.zip",
+     "size": "١٠ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "php-intermediate",
+   "track": "php",
+   "level": "middle",
+   "title": "PHP بعد الأساسيات",
+   "status": "ready",
+   "promise": "تكتب كود PHP مقسّم لأصناف وطبقات، وتتكلم مع قاعدة بيانات بأمان، وترفض المدخلات الغلط باستثناءات، وتختبره قبل ما تسلّمه.",
+   "pages": 65,
+   "chapters": 11,
+   "size": "١٫٢ ميجا",
+   "cover": "php-intermediate-cover.webp",
+   "file": "php-intermediate-book.pdf",
+   "preview": [
+    "php-intermediate-preview-01.webp",
+    "php-intermediate-preview-02.webp",
+    "php-intermediate-preview-03.webp",
+    "php-intermediate-preview-04.webp",
+    "php-intermediate-preview-05.webp",
+    "php-intermediate-preview-06.webp",
+    "php-intermediate-preview-07.webp",
+    "php-intermediate-preview-08.webp",
+    "php-intermediate-preview-09.webp",
+    "php-intermediate-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "php-intermediate-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/php-intermediate/php-intermediate-project.zip",
+     "size": "٦ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "python-advanced",
+   "track": "python",
+   "level": "advanced",
+   "title": "بايثون المستوى المتقدم",
+   "status": "ready",
+   "promise": "تكتب ديكوريتور ومولّد ومدير سياق بإيدك، وتشغّل شغل غير متزامن، وتختبر مشروعك وتقيس أداءه، وتحزّمه وتنشره.",
+   "pages": 77,
+   "chapters": 13,
+   "size": "١٫٤ ميجا",
+   "cover": "python-advanced-cover.webp",
+   "file": "python-advanced-book.pdf",
+   "preview": [
+    "python-advanced-preview-01.webp",
+    "python-advanced-preview-02.webp",
+    "python-advanced-preview-03.webp",
+    "python-advanced-preview-04.webp",
+    "python-advanced-preview-05.webp",
+    "python-advanced-preview-06.webp",
+    "python-advanced-preview-07.webp",
+    "python-advanced-preview-08.webp",
+    "python-advanced-preview-09.webp",
+    "python-advanced-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "python-advanced-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/python-advanced/python-advanced-project.zip",
+     "size": "٦ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "go-intermediate",
+   "track": "go",
+   "level": "middle",
+   "title": "Go · المستوى المتوسط",
+   "status": "ready",
+   "promise": "تكتب أنواعك الخاصة وواجهات صغيرة، وتغلّف الأخطاء وتفحصها بالسلسلة، وتقسّم برنامجك على حزم واختبارات، وتشغّل شغل متزامن في مشروع كامل من ملفات حقيقية.",
+   "pages": 75,
+   "chapters": 11,
+   "size": "١٫٣ ميجا",
+   "cover": "go-intermediate-cover.webp",
+   "file": "go-intermediate-book.pdf",
+   "preview": [
+    "go-intermediate-preview-01.webp",
+    "go-intermediate-preview-02.webp",
+    "go-intermediate-preview-03.webp",
+    "go-intermediate-preview-04.webp",
+    "go-intermediate-preview-05.webp",
+    "go-intermediate-preview-06.webp",
+    "go-intermediate-preview-07.webp",
+    "go-intermediate-preview-08.webp",
+    "go-intermediate-preview-09.webp",
+    "go-intermediate-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "go-intermediate-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/go-intermediate/go-intermediate-project.zip",
+     "size": "٣ كيلو"
+    }
+   ]
   }
  ],
  "guides": [
