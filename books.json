@@ -599,7 +599,7 @@
    "promise": "بعد الكتاب ده تفهم أشهر طرق الاختراق وتحمي بيها جهازك وحساباتك.",
    "pages": 83,
    "chapters": 13,
-   "size": "١٫٢ ميجا",
+   "size": "١٫٤ ميجا",
    "cover": "security-cover.png",
    "preview": [
     "security-preview-01.webp",
@@ -613,8 +613,7 @@
     "security-preview-09.webp",
     "security-preview-10.webp"
    ],
-   "file": "cybersecurity-book.pdf",
-   "hidden": true
+   "file": "cybersecurity-book.pdf"
   },
   {
    "id": "datascience-beginner",
