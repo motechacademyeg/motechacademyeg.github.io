@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:10:16+02:00",
+ "updated": "2026-12-13T17:13:47+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1200,9 +1200,9 @@
    "id": "db-intermediate",
    "track": "db",
    "level": "middle",
-   "title": "قواعد البيانات للمستوى المتوسط",
+   "title": "قواعد البيانات — المستوى المتوسط",
    "status": "ready",
-   "promise": "تصمّم قاعدة بيانات وتكتب استعلامات تربط وتجمّع وتفلتر وتحمي نفسها من الحقن، من غير ما تسحب البيانات كلها للبرنامج.",
+   "promise": "تصمّم قاعدة بيانات، وتكتب استعلامات تربط وتجمّع، وتحميها من الحقن.",
    "pages": 64,
    "chapters": 12,
    "size": "١٫٢ ميجا",
@@ -1225,7 +1225,7 @@
     {
      "label": "db-intermediate-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/db-intermediate/db-intermediate-project.zip",
-     "size": "٦ كيلو"
+     "size": "٥ كيلو"
     }
    ]
   },
@@ -1258,7 +1258,7 @@
     {
      "label": "db-advanced-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/db-advanced/db-advanced-project.zip",
-     "size": "٣٥ كيلو"
+     "size": "٣٤ كيلو"
     }
    ]
   },
@@ -1266,9 +1266,9 @@
    "id": "js-advanced",
    "track": "js",
    "level": "advanced",
-   "title": "جافاسكريبت للمستوى المتقدم",
+   "title": "JavaScript — المستوى المتقدم",
    "status": "ready",
-   "promise": "تكتب كود غير متزامن تعرف فيه مين بينفّذ إمتى، وتختبره بأدوات Node نفسها، وتفكّك الـevent loop بدل ما تحفظه.",
+   "promise": "تكتب كود غير متزامن تعرف مين بينفّذ إمتى، وتختبره بأدوات Node نفسها.",
    "pages": 65,
    "chapters": 12,
    "size": "١٫١ ميجا",
@@ -1291,7 +1291,7 @@
     {
      "label": "js-advanced-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/js-advanced/js-advanced-project.zip",
-     "size": "٨ كيلو"
+     "size": "٦ كيلو"
     }
    ]
   },
