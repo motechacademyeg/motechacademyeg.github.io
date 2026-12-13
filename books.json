@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:40:39+02:00",
+ "updated": "2026-12-13T17:43:35+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -167,26 +167,26 @@
    "id": "htmlcss-beginner",
    "track": "htmlcss",
    "level": "beginner",
-   "title": "HTML وCSS للمبتدئين",
+   "title": "HTML و CSS للمبتدئين",
    "status": "ready",
-   "promise": "بعد الكتاب ده تعمل صفحة ويب كاملة بنفسك: المحتوى بـ HTML، والشكل بـ CSS، وتظبطها على الموبايل.",
-   "pages": 121,
-   "chapters": 13,
-   "size": "٢٫٦ ميجا",
-   "cover": "htmlcss-cover.png",
+   "promise": "تبني صفحة كاملة بعنوانها وصورها وقوايمها، وتظبط ألوانها وخطوطها بـ CSS، وترتّب صناديقها بمسافات وحدود، وتصفّ عناصرها جنب بعض بـ Flexbox.",
+   "pages": 61,
+   "chapters": 11,
+   "size": "١٫٩ ميجا",
+   "cover": "htmlcss-beginner-cover.webp",
    "preview": [
-    "htmlcss-preview-01.webp",
-    "htmlcss-preview-02.webp",
-    "htmlcss-preview-03.webp",
-    "htmlcss-preview-04.webp",
-    "htmlcss-preview-05.webp",
-    "htmlcss-preview-06.webp",
-    "htmlcss-preview-07.webp",
-    "htmlcss-preview-08.webp",
-    "htmlcss-preview-09.webp",
-    "htmlcss-preview-10.webp"
+    "htmlcss-beginner-preview-01.webp",
+    "htmlcss-beginner-preview-02.webp",
+    "htmlcss-beginner-preview-03.webp",
+    "htmlcss-beginner-preview-04.webp",
+    "htmlcss-beginner-preview-05.webp",
+    "htmlcss-beginner-preview-06.webp",
+    "htmlcss-beginner-preview-07.webp",
+    "htmlcss-beginner-preview-08.webp",
+    "htmlcss-beginner-preview-09.webp",
+    "htmlcss-beginner-preview-10.webp"
    ],
-   "file": "htmlcss-book.pdf",
+   "file": "htmlcss-beginner-book.pdf",
    "hidden": true
   },
   {
