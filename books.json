@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:55:00+02:00",
+ "updated": "2026-12-13T14:41:03+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -246,7 +246,7 @@
    "status": "ready",
    "pages": 110,
    "chapters": 13,
-   "size": "١٫٧ ميجا",
+   "size": "٢٫١ ميجا",
    "cover": "python-intermediate-cover.png",
    "file": "python-intermediate-book.pdf",
    "preview": [
@@ -298,7 +298,7 @@
    "promise": "بعد الكتاب ده تكتب برنامج جافاسكريبت كامل بإيدك: قيم وشروط ودوال ومصفوفات وكائنات، وتقرا ملفات وتتعامل مع الأخطاء، وتخلص مشروع دفتر مصاريف شغال.",
    "pages": 124,
    "chapters": 11,
-   "size": "٠٫٩ ميجا",
+   "size": "١٫٠ ميجا",
    "cover": "js-cover.webp",
    "preview": [
     "js-preview-01.webp",
@@ -422,7 +422,7 @@
    "promise": "بعد الكتاب ده تجهّز بيئة PHP على جهازك، وتكتب متغيرات وشروط وحلقات ومصفوفات ودوال، وتستقبل بيانات نماذج، وتشتغل بجلسات وملفات وقاعدة بيانات بـPDO، وتعمل تطبيق تسجيل ودخول وقائمة شغال.",
    "pages": 130,
    "chapters": 13,
-   "size": "١٫٤ ميجا",
+   "size": "١٫٧ ميجا",
    "cover": "php-cover.png",
    "preview": [
     "php-preview-01.webp",
@@ -701,7 +701,7 @@
    "promise": "بعد الكتاب ده تكتب TypeScript من الصفر: أنواع ونصوص وأرقام، وشروط وحلقات، ومصفوفات ودوال، وكائنات واتحادات، وكلاسات، وتخلص مشروع مدير مهام في الطرفية شغال.",
    "pages": 96,
    "chapters": 11,
-   "size": "٠٫٣ ميجا",
+   "size": "٠٫٦ ميجا",
    "cover": "typescript-cover.png",
    "preview": [
     "typescript-preview-01.webp",
@@ -726,7 +726,7 @@
    "promise": "بعد الكتاب ده تكتب برامج Go من الصفر: أنواع ودوال وdefer، وslices وmaps، وستراكتس وواجهات وأخطاء، وملفات وJSON، وgoroutines وchannels، وتختبر كودك.",
    "pages": 119,
    "chapters": 11,
-   "size": "٠٫٩ ميجا",
+   "size": "١٫١ ميجا",
    "cover": "go-cover.png",
    "preview": [
     "go-preview-01.webp",
@@ -878,7 +878,7 @@
    "promise": "بعد الكتاب ده تفهم إزاي الجهاز الصغير بيقرا ويطلّع إشارات، وتشتغل على GPIO والـADC والـPWM والـUART وI2C، وتستخدم المقاطعات والمهام، وتخلّص مشروع نظام ري ذكي شغال.",
    "pages": 109,
    "chapters": 16,
-   "size": "٢٫٠ ميجا",
+   "size": "١٫٩ ميجا",
    "cover": "embedded-cover.png",
    "file": "embedded-book.pdf",
    "preview": [
@@ -1007,7 +1007,7 @@
    "file": "js-intermediate-book.pdf",
    "pages": 117,
    "chapters": 12,
-   "size": "٠٫٩ ميجا",
+   "size": "١٫٣ ميجا",
    "cover": "js-intermediate-cover.png",
    "preview": [
     "js-intermediate-preview-01.webp",
@@ -1031,7 +1031,7 @@
    "status": "ready",
    "pages": 94,
    "chapters": 13,
-   "size": "١٫١ ميجا",
+   "size": "١٫٠ ميجا",
    "cover": "csharp-intermediate-cover.png",
    "file": "csharp-intermediate-book.pdf",
    "preview": [
