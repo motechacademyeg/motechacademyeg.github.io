@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:19:26+02:00",
+ "updated": "2026-12-13T18:24:54+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -196,9 +196,9 @@
    "title": "HTML وCSS للمستوى المتوسط",
    "status": "ready",
    "promise": "بعد الكتاب ده تنظّم صفحة كاملة بنفسك: دلالية HTML، ونماذج، وGrid وFlex، وحركة، وتصميم متجاوب حقيقي، وتفتح أدوات المتصفح وتلاقي أي قاعدة CSS بتحكم في أي عنصر.",
-   "pages": 65,
+   "pages": 75,
    "chapters": 7,
-   "size": "١٫٤ ميجا",
+   "size": "٢٫١ ميجا",
    "cover": "htmlcss-intermediate-cover.webp",
    "preview": [
     "htmlcss-intermediate-preview-01.webp",
