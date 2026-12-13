@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:57:28+02:00",
+ "updated": "2026-12-13T16:46:22+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1162,6 +1162,39 @@
    ],
    "promise": "بعد الكتاب ده تكتب C# بمستوى أعلى: خصائص وتغليف ووراثة وواجهات، وenums وstructs وrecords، ومجموعات وGenerics وLINQ، وأحداث وشغل غير متزامن، وتخلص مشروع مكتبة صغيرة شغال.",
    "hidden": true
+  },
+  {
+   "id": "rust-advanced",
+   "track": "rust",
+   "level": "advanced",
+   "title": "راست للمستوى المتقدم",
+   "status": "ready",
+   "promise": "بعد الكتاب ده تكتب مكتبة راست كاملة لوحدك: دوال عامة بتشتغل على أي نوع، ومشاركة بيانات بين خيوط من غير سباقات، وخدمة async، واختبارات وأرقام أداء مقاسة قبل التحسين.",
+   "pages": 70,
+   "chapters": 11,
+   "size": "١٫٣ ميجا",
+   "cover": "rust-advanced-cover.webp",
+   "file": "rust-advanced-book.pdf",
+   "preview": [
+    "rust-advanced-preview-01.webp",
+    "rust-advanced-preview-02.webp",
+    "rust-advanced-preview-03.webp",
+    "rust-advanced-preview-04.webp",
+    "rust-advanced-preview-05.webp",
+    "rust-advanced-preview-06.webp",
+    "rust-advanced-preview-07.webp",
+    "rust-advanced-preview-08.webp",
+    "rust-advanced-preview-09.webp",
+    "rust-advanced-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "rust-advanced-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/rust-advanced/rust-advanced-project.zip",
+     "size": "2 كيلو"
+    }
+   ]
   }
  ],
  "guides": [
