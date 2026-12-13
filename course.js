@@ -13,23 +13,23 @@ window.COURSE = {
      "id": "hu1",
      "label": "واحد",
      "title": "أساسيات الصفحة",
-     "note": "تلات دروس: أول صفحة، النص والصور والقوايم، والروابط.",
-     "can": "تعمل صفحة فيها نص وصور وقوايم وروابط، وتظبطها على الموبايل.",
+     "note": "تلات دروس: أول صفحة، النص والصور والقوائم، والروابط.",
+     "can": "تعمل صفحة فيها نص وصور وقوائم وروابط، وتظبطها على الموبايل.",
      "lessons": [
       {
        "n": 1,
        "id": "html-1",
        "title": "أول صفحة في حياتك",
-       "href": "html-1.html",
+       "href": "/html/1/",
        "gate": null,
        "ex": {
         "id": "h1e1",
-        "href": "html-1.html#exercise"
+        "href": "/html/1/#exercise"
        },
        "more": [
         {
          "id": "h1e2",
-         "href": "html-1.html#exercise"
+         "href": "/html/1/#exercise"
         }
        ],
        "lang": "html",
@@ -38,12 +38,12 @@ window.COURSE = {
       {
        "n": 2,
        "id": "html-2",
-       "title": "النص والصور والقوايم",
-       "href": "html-2.html",
+       "title": "النص والصور والقوائم",
+       "href": "/html/2/",
        "gate": null,
        "ex": {
         "id": "h2e1",
-        "href": "html-2.html#exercise"
+        "href": "/html/2/#exercise"
        },
        "lang": "html",
        "track": "html"
@@ -52,11 +52,11 @@ window.COURSE = {
        "n": 3,
        "id": "html-3",
        "title": "الروابط والأقسام",
-       "href": "html-3.html",
+       "href": "/html/3/",
        "gate": null,
        "ex": {
         "id": "h3e1",
-        "href": "html-3.html#exercise"
+        "href": "/html/3/#exercise"
        },
        "lang": "html",
        "track": "html"
@@ -74,11 +74,11 @@ window.COURSE = {
        "n": 4,
        "id": "html-4",
        "title": "أول CSS: اللون والخط",
-       "href": "html-4.html",
+       "href": "/html/4/",
        "gate": null,
        "ex": {
         "id": "h4e1",
-        "href": "html-4.html#exercise"
+        "href": "/html/4/#exercise"
        },
        "lang": "html",
        "track": "html"
@@ -87,11 +87,11 @@ window.COURSE = {
        "n": 5,
        "id": "html-5",
        "title": "الصناديق: مسافات وحدود",
-       "href": "html-5.html",
+       "href": "/html/5/",
        "gate": null,
        "ex": {
         "id": "h5e1",
-        "href": "html-5.html#exercise"
+        "href": "/html/5/#exercise"
        },
        "lang": "html",
        "track": "html"
@@ -99,17 +99,17 @@ window.COURSE = {
       {
        "n": 6,
        "id": "html-6",
-       "title": "Flexbox وأول سطر جافاسكريبت",
-       "href": "html-6.html",
+       "title": "Flexbox: رص العناصر",
+       "href": "/html/6/",
        "gate": null,
        "ex": {
         "id": "h6e1",
-        "href": "html-6.html#exercise"
+        "href": "/html/6/#exercise"
        },
        "more": [
         {
          "id": "h6e2",
-         "href": "html-6.html#exercise"
+         "href": "/html/6/#exercise"
         }
        ],
        "lang": "html",
@@ -122,190 +122,308 @@ window.COURSE = {
    "section": "web"
   },
   {
- "id": "js",
- "name": "جافاسكريبت",
- "lang": "javascript",
- "label": "JavaScript",
- "available": true,
- "blurb": "اللغة اللي شغالة جوه كل متصفح. أي موقع بتفتحه فيه جافاسكريبت، وهي بتشتغل من غير أي تنزيل.",
- "use": "مواقع وتطبيقات ويب، وواجهات تفاعلية",
- "units": [
-  {
-   "id": "jsu1",
-   "label": "واحد",
-   "title": "أساسيات جافاسكريبت",
-   "note": "تلات دروس: الطباعة والمتغيرات والقرارات.",
-   "can": "تكتب برنامج بيطبع ويخزّن قيم ويقرر.",
-   "lessons": [
+   "id": "js",
+   "name": "جافاسكريبت",
+   "lang": "javascript",
+   "label": "JavaScript",
+   "available": true,
+   "blurb": "اللغة اللي شغالة جوه كل متصفح. أي موقع بتفتحه فيه جافاسكريبت، وهي بتشتغل من غير أي تنزيل.",
+   "use": "مواقع وتطبيقات ويب، وواجهات تفاعلية",
+   "units": [
     {
-     "n": 1,
-     "id": "jsl-1",
-     "title": "أول سطر: console.log والمتغيرات",
-     "href": "jsl-1.html",
-     "gate": null,
-     "ex": {
-      "id": "js201e1",
-      "href": "jsl-1.html#exercise"
-     },
-     "lang": "javascript",
-     "track": "js"
+     "id": "jsu1",
+     "label": "واحد",
+     "title": "أساسيات جافاسكريبت",
+     "note": "تلات دروس: الطباعة والمتغيرات والقرارات.",
+     "can": "تكتب برنامج بيطبع ويخزّن قيم ويقرر.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "jsl-1",
+       "title": "أول سطر و console.log",
+       "href": "/js/1/",
+       "gate": null,
+       "ex": {
+        "id": "js201e1",
+        "href": "/js/1/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 2,
+       "id": "jsl-2",
+       "title": "المتغيرات والمدخل",
+       "href": "/js/2/",
+       "gate": null,
+       "ex": {
+        "id": "js202e1",
+        "href": "/js/2/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 3,
+       "id": "jsl-3",
+       "title": "الشروط: if/else",
+       "href": "/js/3/",
+       "gate": null,
+       "ex": {
+        "id": "js203e1",
+        "href": "/js/3/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      }
+     ]
     },
     {
-     "n": 2,
-     "id": "jsl-2",
-     "title": "الأرقام: Number والحساب",
-     "href": "jsl-2.html",
-     "gate": null,
-     "ex": {
-      "id": "js202e1",
-      "href": "jsl-2.html#exercise"
-     },
-     "lang": "javascript",
-     "track": "js"
+     "id": "jsu2",
+     "label": "تاني",
+     "title": "الدوال والمصفوفات",
+     "note": "تلات دروس: الحلقات والمصفوفات والدوال.",
+     "can": "تكتب حلقة ومصفوفة ودالة بترجّع قيمة.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "jsl-4",
+       "title": "الحلقات: for/while",
+       "href": "/js/4/",
+       "gate": null,
+       "ex": {
+        "id": "js204e1",
+        "href": "/js/4/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 5,
+       "id": "jsl-5",
+       "title": "الدوال",
+       "href": "/js/5/",
+       "gate": null,
+       "ex": {
+        "id": "js205e1",
+        "href": "/js/5/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 6,
+       "id": "jsl-6",
+       "title": "المصفوفات",
+       "href": "/js/6/",
+       "gate": null,
+       "ex": {
+        "id": "js206e1",
+        "href": "/js/6/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      }
+     ]
     },
     {
-     "n": 3,
-     "id": "jsl-3",
-     "title": "القرارات: if/else",
-     "href": "jsl-3.html",
-     "gate": null,
-     "ex": {
-      "id": "js203e1",
-      "href": "jsl-3.html#exercise"
-     },
-     "lang": "javascript",
-     "track": "js"
+     "id": "jsu3",
+     "label": "تالت",
+     "title": "القوائم والدوال المتقدمة",
+     "note": "تلات دروس: القوائم، والتحويل والاختيار، والتجميع.",
+     "can": "بتضيف وتشيل من مصفوفة، وبتحوّل وتختار وتجمع بعناصرها.",
+     "lessons": [
+      {
+       "n": 7,
+       "id": "jsl-7",
+       "title": "القوائم: الإضافة والحذف واللف عليها",
+       "href": "/js/7/",
+       "gate": null,
+       "ex": {
+        "id": "js207e1",
+        "href": "/js/7/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 8,
+       "id": "jsl-8",
+       "title": "التحويل والاختيار في المصفوفة",
+       "href": "/js/8/",
+       "gate": null,
+       "ex": {
+        "id": "js208e1",
+        "href": "/js/8/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 9,
+       "id": "jsl-9",
+       "title": "التجميع بقيمة واحدة (reduce)",
+       "href": "/js/9/",
+       "gate": null,
+       "ex": {
+        "id": "js209e1",
+        "href": "/js/9/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      }
+     ]
+    },
+    {
+     "id": "jsu4",
+     "label": "رابع",
+     "title": "الكائنات والترتيب",
+     "note": "تلات دروس: الكائنات، والترتيب والبحث، وتنظيم البرنامج.",
+     "can": "بتشتغل بكائنات وخصائص، وترتّب وتدوّر، وتقسّم البرنامج لدوال.",
+     "lessons": [
+      {
+       "n": 10,
+       "id": "jsl-10",
+       "title": "الكائنات: خصائص وقيم",
+       "href": "/js/10/",
+       "gate": null,
+       "ex": {
+        "id": "js2010e1",
+        "href": "/js/10/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 11,
+       "id": "jsl-11",
+       "title": "الترتيب والبحث في المصفوفة",
+       "href": "/js/11/",
+       "gate": null,
+       "ex": {
+        "id": "js2011e1",
+        "href": "/js/11/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      },
+      {
+       "n": 12,
+       "id": "jsl-12",
+       "title": "تنظيم البرنامج بأكتر من دالة",
+       "href": "/js/12/",
+       "gate": null,
+       "ex": {
+        "id": "js2012e1",
+        "href": "/js/12/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      }
+     ]
+    },
+    {
+     "id": "jsu5",
+     "label": "خامس",
+     "title": "المشروع النهائي",
+     "note": "درس واحد: مشروع المسار خطوة بخطوة.",
+     "can": "بتبني برنامج كامل من غير ما حد يملي عليك سطر بسطر.",
+     "lessons": [
+      {
+       "n": 13,
+       "id": "jsl-13",
+       "title": "مشروع المسار: دفتر مصاريف",
+       "href": "/js/13/",
+       "gate": null,
+       "ex": {
+        "id": "js2013e1",
+        "href": "/js/13/#exercise"
+       },
+       "lang": "javascript",
+       "track": "js"
+      }
+     ]
     }
-   ]
+   ],
+   "group": "lang",
+   "section": "web"
   },
-  {
-   "id": "jsu2",
-   "label": "تاني",
-   "title": "الدوال والمصفوفات",
-   "note": "تلات دروس: الحلقات والمصفوفات والدوال.",
-   "can": "تكتب حلقة ومصفوفة ودالة بترجّع قيمة.",
-   "lessons": [
-    {
-     "n": 4,
-     "id": "jsl-4",
-     "title": "التكرار: for والعداد",
-     "href": "jsl-4.html",
-     "gate": null,
-     "ex": {
-      "id": "js204e1",
-      "href": "jsl-4.html#exercise"
-     },
-     "lang": "javascript",
-     "track": "js"
-    },
-    {
-     "n": 5,
-     "id": "jsl-5",
-     "title": "المصفوفات: push واللف عليها",
-     "href": "jsl-5.html",
-     "gate": null,
-     "ex": {
-      "id": "js205e1",
-      "href": "jsl-5.html#exercise"
-     },
-     "lang": "javascript",
-     "track": "js"
-    },
-    {
-     "n": 6,
-     "id": "jsl-6",
-     "title": "الدوال وزرار بيغيّر الصفحة",
-     "href": "jsl-6.html",
-     "gate": null,
-     "ex": {
-      "id": "js206e1",
-      "href": "jsl-6.html#exercise"
-     },
-     "lang": "javascript",
-     "track": "js"
-    }
-   ]
-  }
- ],
- "group": "lang",
- "section": "web"
-},
   {
    "id": "ts",
    "name": "TypeScript",
    "lang": "ts",
    "label": "TS",
-   "available": false,
+   "available": true,
    "blurb": "جافاسكريبت بس بأمان أكتر: أنواع بتمسك الغلط قبل ما تشغّل. بعد ما تخلص جافاسكريبت، مش قبلها.",
    "use": "واجهات، مشاريع كبيرة",
    "units": [
-   {
-    "id": "tsu1",
-    "label": "واحد",
-    "title": "أساسيات TypeScript",
-    "note": "تلات دروس: الأنواع والطباعة، قراءة المدخل، والشروط.",
-    "can": "تكتب متغيرات بأنواع، وتطبع، وتقرأ مدخل، وتقرر بـif.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "ts-1",
-      "title": "الأنواع و console.log",
-      "href": "ts-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "ts-2",
-      "title": "الأنواع وقراءة المدخل",
-      "href": "ts-2.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 3,
-      "id": "ts-3",
-      "title": "الشروط: if/else",
-      "href": "ts-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "tsu2",
-    "label": "تاني",
-    "title": "الحلقات والدوال والمصفوفات",
-    "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
-    "can": "تلف على البيانات بحلقة، وتكتب دوال بأنواع، وتشتغل بمصفوفات.",
-    "lessons": [
-     {
-      "n": 4,
-      "id": "ts-4",
-      "title": "الحلقات: for/while",
-      "href": "ts-4.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 5,
-      "id": "ts-5",
-      "title": "الدوال",
-      "href": "ts-5.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 6,
-      "id": "ts-6",
-      "title": "المصفوفات",
-      "href": "ts-6.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "tsu1",
+     "label": "واحد",
+     "title": "أساسيات TypeScript",
+     "note": "تلات دروس: الأنواع والطباعة، قراءة المدخل، والشروط.",
+     "can": "تكتب متغيرات بأنواع، وتطبع، وتقرأ مدخل، وتقرر بـif.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "ts-1",
+       "title": "الأنواع و console.log",
+       "href": "/ts/1/",
+       "gate": null,
+       "ex": {"id": "ts1e1", "href": "/ts/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "ts-2",
+       "title": "الأنواع وقراءة المدخل",
+       "href": "/ts/2/",
+       "gate": null,
+       "ex": {"id": "ts2e1", "href": "/ts/2/#exercise"}
+      },
+      {
+       "n": 3,
+       "id": "ts-3",
+       "title": "الشروط: if/else",
+       "href": "/ts/3/",
+       "gate": null,
+       "ex": {"id": "ts3e1", "href": "/ts/3/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "tsu2",
+     "label": "تاني",
+     "title": "الحلقات والدوال والمصفوفات",
+     "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
+     "can": "تلف على البيانات بحلقة، وتكتب دوال بأنواع، وتشتغل بمصفوفات.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "ts-4",
+       "title": "الحلقات: for/while",
+       "href": "/ts/4/",
+       "gate": null,
+       "ex": {"id": "ts4e1", "href": "/ts/4/#exercise"}
+      },
+      {
+       "n": 5,
+       "id": "ts-5",
+       "title": "الدوال",
+       "href": "/ts/5/",
+       "gate": null,
+       "ex": {"id": "ts5e1", "href": "/ts/5/#exercise"}
+      },
+      {
+       "n": 6,
+       "id": "ts-6",
+       "title": "المصفوفات",
+       "href": "/ts/6/",
+       "gate": null,
+       "ex": {"id": "ts6e1", "href": "/ts/6/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "TypeScript بعد جافاسكريبت",
    "group": "lang",
    "cond": "بعد ما تخلص جافاسكريبت، مش قبلها.",
@@ -320,73 +438,73 @@ window.COURSE = {
    "blurb": "اللغة اللي مبني عليها نص الويب القديم، وLaravel بترتب الشغل في مشروع كامل.",
    "use": "مواقع ومنصات، لوحات تحكم",
    "units": [
-   {
-    "id": "phpu1",
-    "label": "واحد",
-    "title": "أساسيات PHP/Laravel",
-    "note": "تلات دروس: أول سطر و echo، المتغيرات والأنواع، والشروط.",
-    "can": "تكتب صفحة PHP بتطبع وتخزّن قيم وتقرر بـif.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "php-1",
-      "title": "أول سطر و echo",
-      "href": "php-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "php-2",
-      "title": "المتغيرات والأنواع",
-      "href": "php-2.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 3,
-      "id": "php-3",
-      "title": "الشروط: if/else",
-      "href": "php-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "phpu2",
-    "label": "تاني",
-    "title": "الحلقات والدوال والمصفوفات",
-    "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
-    "can": "تلف على مصفوفة بحلقة، وتكتب دالة بترجّع قيمة، وتتعامل مع المدخلات.",
-    "lessons": [
-     {
-      "n": 4,
-      "id": "php-4",
-      "title": "الحلقات: for/while",
-      "href": "php-4.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 5,
-      "id": "php-5",
-      "title": "الدوال",
-      "href": "php-5.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 6,
-      "id": "php-6",
-      "title": "المصفوفات",
-      "href": "php-6.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "phpu1",
+     "label": "واحد",
+     "title": "أساسيات PHP/Laravel",
+     "note": "تلات دروس: أول سطر و echo، المتغيرات والأنواع، والشروط.",
+     "can": "تكتب صفحة PHP بتطبع وتخزّن قيم وتقرر بـif.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "php-1",
+       "title": "أول سطر و echo",
+       "href": "/php/1/",
+       "gate": null,
+       "ex": {"id": "php1e1", "href": "/php/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "php-2",
+       "title": "المتغيرات والأنواع",
+       "href": "/php/2/",
+       "gate": null,
+       "ex": {"id": "php2e1", "href": "/php/2/#exercise"}
+      },
+      {
+       "n": 3,
+       "id": "php-3",
+       "title": "الشروط: if/else",
+       "href": "/php/3/",
+       "gate": null,
+       "ex": {"id": "php3e1", "href": "/php/3/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "phpu2",
+     "label": "تاني",
+     "title": "الحلقات والدوال والمصفوفات",
+     "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
+     "can": "تلف على مصفوفة بحلقة، وتكتب دالة بترجّع قيمة، وتتعامل مع المدخلات.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "php-4",
+       "title": "الحلقات: for/while",
+       "href": "/php/4/",
+       "gate": null,
+       "ex": {"id": "php4e1", "href": "/php/4/#exercise"}
+      },
+      {
+       "n": 5,
+       "id": "php-5",
+       "title": "الدوال",
+       "href": "/php/5/",
+       "gate": null,
+       "ex": {"id": "php5e1", "href": "/php/5/#exercise"}
+      },
+      {
+       "n": 6,
+       "id": "php-6",
+       "title": "المصفوفات",
+       "href": "/php/6/",
+       "gate": null,
+       "ex": {"id": "php6e1", "href": "/php/6/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "PHP/Laravel من الصفر",
    "group": "lang",
    "section": "web"
@@ -437,114 +555,114 @@ window.COURSE = {
    "section": "apps"
   },
   {
- "id": "python",
- "name": "بايثون",
- "lang": "python",
- "label": "Python",
- "available": true,
- "blurb": "أسهل بداية، وأشهر لغة في تحليل البيانات والذكاء الاصطناعي والأدوات اللي بتشتغل في السيرفر.",
- "use": "بيانات، ذكاء اصطناعي، أدوات وأتمتة",
- "units": [
-  {
-   "id": "pu1",
-   "label": "واحد",
-   "title": "أساسيات بايثون",
-   "note": "تلات دروس: الطباعة والمدخل والقرارات.",
-   "can": "تكتب برنامج بيطبع وياخد مدخلات ويقرر.",
-   "lessons": [
+   "id": "python",
+   "name": "بايثون",
+   "lang": "python",
+   "label": "Python",
+   "available": true,
+   "blurb": "أسهل بداية، وأشهر لغة في تحليل البيانات والذكاء الاصطناعي والأدوات اللي بتشتغل في السيرفر.",
+   "use": "بيانات، ذكاء اصطناعي، أدوات وأتمتة",
+   "units": [
     {
-     "n": 1,
-     "id": "py-1",
-     "title": "أول سطر كود والطباعة",
-     "href": "py-1.html",
-     "gate": null,
-     "ex": {
-      "id": "py101e1",
-      "href": "py-1.html#exercise"
-     },
-     "lang": "python",
-     "track": "python"
+     "id": "pu1",
+     "label": "واحد",
+     "title": "أساسيات بايثون",
+     "note": "تلات دروس: الطباعة والمدخل والقرارات.",
+     "can": "تكتب برنامج بيطبع وياخد مدخلات ويقرر.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "py-1",
+       "title": "أول سطر كود والطباعة",
+       "href": "/py/1/",
+       "gate": null,
+       "ex": {
+        "id": "py101e1",
+        "href": "/py/1/#exercise"
+       },
+       "lang": "python",
+       "track": "python"
+      },
+      {
+       "n": 2,
+       "id": "py-2",
+       "title": "المدخلات والحساب",
+       "href": "/py/2/",
+       "gate": null,
+       "ex": {
+        "id": "py102e1",
+        "href": "/py/2/#exercise"
+       },
+       "lang": "python",
+       "track": "python"
+      },
+      {
+       "n": 3,
+       "id": "py-3",
+       "title": "الشروط: if/else",
+       "href": "/py/3/",
+       "gate": null,
+       "ex": {
+        "id": "py103e1",
+        "href": "/py/3/#exercise"
+       },
+       "lang": "python",
+       "track": "python"
+      }
+     ]
     },
     {
-     "n": 2,
-     "id": "py-2",
-     "title": "input والأرقام: آلة حاسبة صغيرة",
-     "href": "py-2.html",
-     "gate": null,
-     "ex": {
-      "id": "py102e1",
-      "href": "py-2.html#exercise"
-     },
-     "lang": "python",
-     "track": "python"
-    },
-    {
-     "n": 3,
-     "id": "py-3",
-     "title": "القرارات: if/elif/else",
-     "href": "py-3.html",
-     "gate": null,
-     "ex": {
-      "id": "py103e1",
-      "href": "py-3.html#exercise"
-     },
-     "lang": "python",
-     "track": "python"
+     "id": "pu2",
+     "label": "تاني",
+     "title": "التكرار والقوائم والدوال",
+     "note": "تلات دروس: الحلقات والقوائم والدوال.",
+     "can": "تكتب حلقة وقايمة ودالة بترجّع قيمة.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "py-4",
+       "title": "الحلقات: for/while",
+       "href": "/py/4/",
+       "gate": null,
+       "ex": {
+        "id": "py104e1",
+        "href": "/py/4/#exercise"
+       },
+       "lang": "python",
+       "track": "python"
+      },
+      {
+       "n": 5,
+       "id": "py-5",
+       "title": "الدوال",
+       "href": "/py/5/",
+       "gate": null,
+       "ex": {
+        "id": "py105e1",
+        "href": "/py/5/#exercise"
+       },
+       "lang": "python",
+       "track": "python"
+      },
+      {
+       "n": 6,
+       "id": "py-6",
+       "title": "القوائم",
+       "href": "/py/6/",
+       "gate": null,
+       "ex": {
+        "id": "py106e1",
+        "href": "/py/6/#exercise"
+       },
+       "lang": "python",
+       "track": "python"
+      }
+     ]
     }
-   ]
+   ],
+   "group": "lang",
+   "section": "lang"
   },
-  {
-   "id": "pu2",
-   "label": "تاني",
-   "title": "التكرار والقوايم والدوال",
-   "note": "تلات دروس: الحلقات والقوايم والدوال.",
-   "can": "تكتب حلقة وقايمة ودالة بترجّع قيمة.",
-   "lessons": [
-    {
-     "n": 4,
-     "id": "py-4",
-     "title": "التكرار: for/range",
-     "href": "py-4.html",
-     "gate": null,
-     "ex": {
-      "id": "py104e1",
-      "href": "py-4.html#exercise"
-     },
-     "lang": "python",
-     "track": "python"
-    },
-    {
-     "n": 5,
-     "id": "py-5",
-     "title": "القوايم: list",
-     "href": "py-5.html",
-     "gate": null,
-     "ex": {
-      "id": "py105e1",
-      "href": "py-5.html#exercise"
-     },
-     "lang": "python",
-     "track": "python"
-    },
-    {
-     "n": 6,
-     "id": "py-6",
-     "title": "الدوال: def/return",
-     "href": "py-6.html",
-     "gate": null,
-     "ex": {
-      "id": "py106e1",
-      "href": "py-6.html#exercise"
-     },
-     "lang": "python",
-     "track": "python"
-    }
-   ]
-  }
- ],
- "group": "lang",
- "section": "lang"
-},
   {
    "id": "java",
    "name": "جافا",
@@ -564,17 +682,17 @@ window.COURSE = {
       {
        "n": 1,
        "id": "java-1",
-       "title": "أول برنامج: class/main/println",
-       "href": "java-1.html",
+       "title": "أول برنامج وطريقة قراءة الكود",
+       "href": "/java/1/",
        "gate": null,
        "ex": {
         "id": "java1e1",
-        "href": "java-1.html#exercise"
+        "href": "/java/1/#exercise"
        },
        "more": [
         {
          "id": "java1e2",
-         "href": "java-1.html#exercise"
+         "href": "/java/1/#exercise"
         }
        ],
        "lang": "java",
@@ -583,12 +701,12 @@ window.COURSE = {
       {
        "n": 2,
        "id": "java-2",
-       "title": "الأنواع: int/double/String",
-       "href": "java-2.html",
+       "title": "المتغيرات وقراءة المدخلات",
+       "href": "/java/2/",
        "gate": null,
        "ex": {
         "id": "java2e1",
-        "href": "java-2.html#exercise"
+        "href": "/java/2/#exercise"
        },
        "lang": "java",
        "track": "java"
@@ -596,12 +714,12 @@ window.COURSE = {
       {
        "n": 3,
        "id": "java-3",
-       "title": "الحساب: / و % والقسمة الصحيحة",
-       "href": "java-3.html",
+       "title": "الشروط: if/else",
+       "href": "/java/3/",
        "gate": null,
        "ex": {
         "id": "java3e1",
-        "href": "java-3.html#exercise"
+        "href": "/java/3/#exercise"
        },
        "lang": "java",
        "track": "java"
@@ -618,12 +736,12 @@ window.COURSE = {
       {
        "n": 4,
        "id": "java-4",
-       "title": "القرارات: if/else/switch",
-       "href": "java-4.html",
+       "title": "الحلقات: for/while",
+       "href": "/java/4/",
        "gate": null,
        "ex": {
         "id": "java4e1",
-        "href": "java-4.html#exercise"
+        "href": "/java/4/#exercise"
        },
        "lang": "java",
        "track": "java"
@@ -631,12 +749,12 @@ window.COURSE = {
       {
        "n": 5,
        "id": "java-5",
-       "title": "التكرار: for/while",
-       "href": "java-5.html",
+       "title": "الدوال",
+       "href": "/java/5/",
        "gate": null,
        "ex": {
         "id": "java5e1",
-        "href": "java-5.html#exercise"
+        "href": "/java/5/#exercise"
        },
        "lang": "java",
        "track": "java"
@@ -644,12 +762,12 @@ window.COURSE = {
       {
        "n": 6,
        "id": "java-6",
-       "title": "الدوال static والمصفوفة الأولى",
-       "href": "java-6.html",
+       "title": "المصفوفات",
+       "href": "/java/6/",
        "gate": null,
        "ex": {
         "id": "java6e1",
-        "href": "java-6.html#exercise"
+        "href": "/java/6/#exercise"
        },
        "lang": "java",
        "track": "java"
@@ -669,73 +787,73 @@ window.COURSE = {
    "blurb": "لغة الألعاب والبرامج اللي بتحتاج سرعة عالية.",
    "use": "ألعاب، أنظمة تشغيل، برامج سريعة",
    "units": [
-   {
-    "id": "cppu1",
-    "label": "واحد",
-    "title": "أساسيات سي++",
-    "note": "تلات دروس: أول برنامج، المتغيرات والمدخل، والشروط.",
-    "can": "تكتب برنامج C++ بيطبع، وياخد مدخل، ويقرر بـif.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "cpp-1",
-      "title": "أول برنامج و cout",
-      "href": "cpp-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "cpp-2",
-      "title": "المتغيرات والمدخل",
-      "href": "cpp-2.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 3,
-      "id": "cpp-3",
-      "title": "الشروط: if/else",
-      "href": "cpp-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "cppu2",
-    "label": "تاني",
-    "title": "الحلقات والدوال والمصفوفات",
-    "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
-    "can": "تلف على بيانات بحلقة، وتكتب دالة، وتشتغل بمصفوفة.",
-    "lessons": [
-     {
-      "n": 4,
-      "id": "cpp-4",
-      "title": "الحلقات: for/while",
-      "href": "cpp-4.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 5,
-      "id": "cpp-5",
-      "title": "الدوال",
-      "href": "cpp-5.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 6,
-      "id": "cpp-6",
-      "title": "المصفوفات و vector",
-      "href": "cpp-6.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "cppu1",
+     "label": "واحد",
+     "title": "أساسيات سي++",
+     "note": "تلات دروس: أول برنامج، المتغيرات والمدخل، والشروط.",
+     "can": "تكتب برنامج C++ بيطبع، وياخد مدخل، ويقرر بـif.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "cpp-1",
+       "title": "أول برنامج و cout",
+       "href": "/cpp/1/",
+       "gate": null,
+       "ex": {"id": "cpp1e1", "href": "/cpp/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "cpp-2",
+       "title": "المتغيرات وقراءة المدخلات",
+       "href": "/cpp/2/",
+       "gate": null,
+       "ex": {"id": "cpp2e1", "href": "/cpp/2/#exercise"}
+      },
+      {
+       "n": 3,
+       "id": "cpp-3",
+       "title": "الشروط: if/else",
+       "href": "/cpp/3/",
+       "gate": null,
+       "ex": {"id": "cpp3e1", "href": "/cpp/3/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "cppu2",
+     "label": "تاني",
+     "title": "الحلقات والدوال والمصفوفات",
+     "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
+     "can": "تلف على بيانات بحلقة، وتكتب دالة، وتشتغل بمصفوفة.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "cpp-4",
+       "title": "الحلقات: for/while",
+       "href": "/cpp/4/",
+       "gate": null,
+       "ex": {"id": "cpp4e1", "href": "/cpp/4/#exercise"}
+      },
+      {
+       "n": 5,
+       "id": "cpp-5",
+       "title": "الدوال",
+       "href": "/cpp/5/",
+       "gate": null,
+       "ex": {"id": "cpp5e1", "href": "/cpp/5/#exercise"}
+      },
+      {
+       "n": 6,
+       "id": "cpp-6",
+       "title": "المصفوفات و vector",
+       "href": "/cpp/6/",
+       "gate": null,
+       "ex": {"id": "cpp6e1", "href": "/cpp/6/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "C++ من الصفر",
    "group": "lang",
    "section": "lang"
@@ -749,73 +867,73 @@ window.COURSE = {
    "blurb": "لغة مايكروسوفت، مشهورة في تطبيقات ويندوز والألعاب بـUnity.",
    "use": "ويندوز، ألعاب Unity، أنظمة الشركات",
    "units": [
-   {
-    "id": "csu1",
-    "label": "واحد",
-    "title": "أساسيات سي شارب",
-    "note": "تلات دروس: نقطة البداية، المتغيرات والمدخل، والشروط.",
-    "can": "تكتب برنامج C# بيطبع، وياخد مدخل، ويقرر بـif.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "cs-1",
-      "title": "أول برنامج و Console.WriteLine",
-      "href": "cs-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "cs-2",
-      "title": "المتغيرات والمدخل",
-      "href": "cs-2.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 3,
-      "id": "cs-3",
-      "title": "الشروط: if/else",
-      "href": "cs-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "csu2",
-    "label": "تاني",
-    "title": "الحلقات والدوال والمصفوفات",
-    "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
-    "can": "تلف على بيانات بحلقة، وتكتب دالة، وتشتغل بمصفوفة.",
-    "lessons": [
-     {
-      "n": 4,
-      "id": "cs-4",
-      "title": "الحلقات: for/while",
-      "href": "cs-4.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 5,
-      "id": "cs-5",
-      "title": "الدوال",
-      "href": "cs-5.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 6,
-      "id": "cs-6",
-      "title": "المصفوفات",
-      "href": "cs-6.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "csu1",
+     "label": "واحد",
+     "title": "أساسيات سي شارب",
+     "note": "تلات دروس: نقطة البداية، المتغيرات والمدخل، والشروط.",
+     "can": "تكتب برنامج C# بيطبع، وياخد مدخل، ويقرر بـif.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "cs-1",
+       "title": "أول برنامج و Console.WriteLine",
+       "href": "/cs/1/",
+       "gate": null,
+       "ex": {"id": "cs1e1", "href": "/cs/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "cs-2",
+       "title": "المتغيرات وقراءة المدخلات",
+       "href": "/cs/2/",
+       "gate": null,
+       "ex": {"id": "cs2e1", "href": "/cs/2/#exercise"}
+      },
+      {
+       "n": 3,
+       "id": "cs-3",
+       "title": "الشروط: if/else",
+       "href": "/cs/3/",
+       "gate": null,
+       "ex": {"id": "cs3e1", "href": "/cs/3/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "csu2",
+     "label": "تاني",
+     "title": "الحلقات والدوال والمصفوفات",
+     "note": "تلات دروس: الحلقات، الدوال، والمصفوفات.",
+     "can": "تلف على بيانات بحلقة، وتكتب دالة، وتشتغل بمصفوفة.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "cs-4",
+       "title": "الحلقات: for/while",
+       "href": "/cs/4/",
+       "gate": null,
+       "ex": {"id": "cs4e1", "href": "/cs/4/#exercise"}
+      },
+      {
+       "n": 5,
+       "id": "cs-5",
+       "title": "الدوال",
+       "href": "/cs/5/",
+       "gate": null,
+       "ex": {"id": "cs5e1", "href": "/cs/5/#exercise"}
+      },
+      {
+       "n": 6,
+       "id": "cs-6",
+       "title": "المصفوفات",
+       "href": "/cs/6/",
+       "gate": null,
+       "ex": {"id": "cs6e1", "href": "/cs/6/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "C# من الصفر",
    "group": "lang",
    "section": "lang"
@@ -825,77 +943,77 @@ window.COURSE = {
    "name": "Go",
    "lang": "go",
    "label": "Go",
-   "available": false,
+   "available": true,
    "blurb": "لغة سريعة وبسيطة، بيستخدمها السيرفرات الكبيرة.",
    "use": "سيرفرات، أدوات سطر أوامر",
    "units": [
-   {
-    "id": "gou1",
-    "label": "واحد",
-    "title": "أساسيات Go",
-    "note": "تلات دروس: أول برنامج، المتغيرات، والشروط.",
-    "can": "تكتب برنامج Go بيطبع ويخزّن قيم ويقرر.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "go-1",
-      "title": "أول برنامج و fmt.Println",
-      "href": "go-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "go-2",
-      "title": "المتغيرات والأنواع",
-      "href": "go-2.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 3,
-      "id": "go-3",
-      "title": "الشروط: if/else",
-      "href": "go-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "gou2",
-    "label": "تاني",
-    "title": "الحلقات والدوال والمصفوفات",
-    "note": "تلات دروس: الحلقات، الدوال، والمصفوفات والشرائح.",
-    "can": "تلف على بيانات، وتكتب دالة بترجع قيمة، وتشتغل بشرائح.",
-    "lessons": [
-     {
-      "n": 4,
-      "id": "go-4",
-      "title": "الحلقات: for",
-      "href": "go-4.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 5,
-      "id": "go-5",
-      "title": "الدوال",
-      "href": "go-5.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 6,
-      "id": "go-6",
-      "title": "الشرائح (slices)",
-      "href": "go-6.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "gou1",
+     "label": "واحد",
+     "title": "أساسيات Go",
+     "note": "تلات دروس: أول برنامج، المتغيرات، والشروط.",
+     "can": "تكتب برنامج Go بيطبع ويخزّن قيم ويقرر.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "go-1",
+       "title": "أول برنامج و fmt.Println",
+       "href": "/go/1/",
+       "gate": null,
+       "ex": {"id": "go1e1", "href": "/go/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "go-2",
+       "title": "المتغيرات والأنواع",
+       "href": "/go/2/",
+       "gate": null,
+       "ex": {"id": "go2e1", "href": "/go/2/#exercise"}
+      },
+      {
+       "n": 3,
+       "id": "go-3",
+       "title": "الشروط: if/else",
+       "href": "/go/3/",
+       "gate": null,
+       "ex": {"id": "go3e1", "href": "/go/3/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "gou2",
+     "label": "تاني",
+     "title": "الحلقات والدوال والمصفوفات",
+     "note": "تلات دروس: الحلقات، الدوال، والمصفوفات والشرائح.",
+     "can": "تلف على بيانات، وتكتب دالة بترجع قيمة، وتشتغل بشرائح.",
+     "lessons": [
+      {
+       "n": 4,
+       "id": "go-4",
+       "title": "الحلقات: for",
+       "href": "/go/4/",
+       "gate": null,
+       "ex": {"id": "go4e1", "href": "/go/4/#exercise"}
+      },
+      {
+       "n": 5,
+       "id": "go-5",
+       "title": "الدوال",
+       "href": "/go/5/",
+       "gate": null,
+       "ex": {"id": "go5e1", "href": "/go/5/#exercise"}
+      },
+      {
+       "n": 6,
+       "id": "go-6",
+       "title": "الشرائح (slices)",
+       "href": "/go/6/",
+       "gate": null,
+       "ex": {"id": "go6e1", "href": "/go/6/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "Go من الصفر",
    "group": "lang",
    "section": "lang"
@@ -905,61 +1023,61 @@ window.COURSE = {
    "name": "Rust",
    "lang": "rust",
    "label": "Rust",
-   "available": false,
+   "available": true,
    "blurb": "سرعة C بأمان في الذاكرة، ومطلوبة في الشغل اللي بيعتمد على الأداء.",
    "use": "أنظمة، أدوات، ويب أسيمبلي",
    "units": [
-   {
-    "id": "rustu1",
-    "label": "واحد",
-    "title": "أساسيات Rust",
-    "note": "درسين: الطباعة والمدخل، والمتغيرات والأرقام.",
-    "can": "تطبع، وتقرا مدخل، وتشتغل بمتغيرات وأرقام.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "rust-1",
-      "title": "قراءة المدخل وطباعته",
-      "href": "rust-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "rust-2",
-      "title": "المتغيرات والأرقام العشرية",
-      "href": "rust-2.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "rustu2",
-    "label": "تاني",
-    "title": "الشروط والحلقات",
-    "note": "درسين: الشروط، والحلقات.",
-    "can": "تقرر بـif وتلف بـfor وwhile.",
-    "lessons": [
-     {
-      "n": 3,
-      "id": "rust-3",
-      "title": "الشروط",
-      "href": "rust-3.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 4,
-      "id": "rust-4",
-      "title": "الحلقات",
-      "href": "rust-4.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "rustu1",
+     "label": "واحد",
+     "title": "أساسيات Rust",
+     "note": "درسين: الطباعة والمدخل، والمتغيرات والأرقام.",
+     "can": "تطبع، وتقرا مدخل، وتشتغل بمتغيرات وأرقام.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "rust-1",
+       "title": "قراءة المدخل وطباعته",
+       "href": "/rust/1/",
+       "gate": null,
+       "ex": {"id": "rust1e1", "href": "/rust/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "rust-2",
+       "title": "المتغيرات والأرقام العشرية",
+       "href": "/rust/2/",
+       "gate": null,
+       "ex": {"id": "rust2e1", "href": "/rust/2/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "rustu2",
+     "label": "تاني",
+     "title": "الشروط والحلقات",
+     "note": "درسين: الشروط، والحلقات.",
+     "can": "تقرر بـif وتلف بـfor وwhile.",
+     "lessons": [
+      {
+       "n": 3,
+       "id": "rust-3",
+       "title": "الشروط",
+       "href": "/rust/3/",
+       "gate": null,
+       "ex": {"id": "rust3e1", "href": "/rust/3/#exercise"}
+      },
+      {
+       "n": 4,
+       "id": "rust-4",
+       "title": "الحلقات",
+       "href": "/rust/4/",
+       "gate": null,
+       "ex": {"id": "rust4e1", "href": "/rust/4/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "Rust من الصفر",
    "group": "lang",
    "section": "lang"
@@ -973,57 +1091,57 @@ window.COURSE = {
    "blurb": "تتعلم تخزّن البيانات وتجيبها بسرعة، وتصمّم جدول مش بيكسر بعد شهر.",
    "use": "تخزين بيانات، تقارير، أنظمة",
    "units": [
-   {
-    "id": "dbu1",
-    "label": "واحد",
-    "title": "أساسيات قواعد البيانات",
-    "note": "درسين: أول SELECT، والترتيب والحد.",
-    "can": "تكتب SELECT، وترشّح صفوف، وترتّبها، وتحدد عددها.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "db-1",
-      "title": "أول SELECT على جدول",
-      "href": "db-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "db-2",
-      "title": "الترتيب والحد",
-      "href": "db-2.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "dbu2",
-    "label": "تاني",
-    "title": "التجميع والربط",
-    "note": "درسين: التجميع، والربط بين جدولين.",
-    "can": "تجمّع بيانات وتحسب لكل مجموعة، وتربط جدولين بمفتاح.",
-    "lessons": [
-     {
-      "n": 3,
-      "id": "db-3",
-      "title": "التجميع",
-      "href": "db-3.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 4,
-      "id": "db-4",
-      "title": "الربط بين جدولين",
-      "href": "db-4.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "dbu1",
+     "label": "واحد",
+     "title": "أساسيات قواعد البيانات",
+     "note": "درسين: أول SELECT، والترتيب والحد.",
+     "can": "تكتب SELECT، وترشّح صفوف، وترتّبها، وتحدد عددها.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "db-1",
+       "title": "أول SELECT على جدول",
+       "href": "/db/1/",
+       "gate": null,
+       "ex": {"id": "db1e1", "href": "/db/1/#exercise"}
+      },
+      {
+       "n": 2,
+       "id": "db-2",
+       "title": "ترتيب النتائج وتحديد عددها",
+       "href": "/db/2/",
+       "gate": null,
+       "ex": {"id": "db2e1", "href": "/db/2/#exercise"}
+      }
+     ]
+    },
+    {
+     "id": "dbu2",
+     "label": "تاني",
+     "title": "التجميع والربط",
+     "note": "درسين: التجميع، والربط بين جدولين.",
+     "can": "تجمّع بيانات وتحسب لكل مجموعة، وتربط جدولين بمفتاح.",
+     "lessons": [
+      {
+       "n": 3,
+       "id": "db-3",
+       "title": "التجميع",
+       "href": "/db/3/",
+       "gate": null,
+       "ex": {"id": "db3e1", "href": "/db/3/#exercise"}
+      },
+      {
+       "n": 4,
+       "id": "db-4",
+       "title": "الربط بين جدولين",
+       "href": "/db/4/",
+       "gate": null,
+       "ex": {"id": "db4e1", "href": "/db/4/#exercise"}
+      }
+     ]
+    }
+   ],
    "page": "قواعد البيانات من الصفر",
    "group": "field",
    "section": "data"
@@ -1070,57 +1188,57 @@ window.COURSE = {
    "blurb": "هتشتغل على السيرفر بإيدك: الملفات، الصلاحيات، والأوامر اللي بتستخدم كل يوم.",
    "use": "سيرفرات، أدوات، تشغيل أنظمة",
    "units": [
-   {
-    "id": "linuxu1",
-    "label": "واحد",
-    "title": "أساسيات لينكس",
-    "note": "درسين: الملفات والمجلدات، والتنقل بينها.",
-    "can": "تتنقل بين المجلدات، وتعمل ملف وتشيله، وتقرا محتواه بأوامر لينكس.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "linux-1",
-      "title": "الملفات والمجلدات",
-      "href": "linux-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "linux-2",
-      "title": "الصلاحيات والمستخدمين",
-      "href": "linux-2.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "linuxu2",
-    "label": "تاني",
-    "title": "البحث والعمليات والحزم",
-    "note": "درسين: البحث والقراءة، والعمليات والحزم.",
-    "can": "تدوّر في الملفات وتقراها، وتتعامل مع العمليات وتثبّت حزمة.",
-    "lessons": [
-     {
-      "n": 3,
-      "id": "linux-3",
-      "title": "البحث والقراءة",
-      "href": "linux-3.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 4,
-      "id": "linux-4",
-      "title": "العمليات والحزم",
-      "href": "linux-4.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "linuxu1",
+     "label": "واحد",
+     "title": "أساسيات لينكس",
+     "note": "درسين: الملفات والمجلدات، والتنقل بينها.",
+     "can": "تتنقل بين المجلدات، وتعمل ملف وتشيله، وتقرا محتواه بأوامر لينكس.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "linux-1",
+       "title": "الملفات والمجلدات",
+       "href": "/linux/1/",
+       "gate": null,
+       "ex": null
+      },
+      {
+       "n": 2,
+       "id": "linux-2",
+       "title": "الصلاحيات والمستخدمين",
+       "href": "/linux/2/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    },
+    {
+     "id": "linuxu2",
+     "label": "تاني",
+     "title": "البحث والعمليات والحزم",
+     "note": "درسين: البحث والقراءة، والعمليات والحزم.",
+     "can": "تدوّر في الملفات وتقراها، وتتعامل مع العمليات وتثبّت حزمة.",
+     "lessons": [
+      {
+       "n": 3,
+       "id": "linux-3",
+       "title": "البحث والقراءة",
+       "href": "/linux/3/",
+       "gate": null,
+       "ex": null
+      },
+      {
+       "n": 4,
+       "id": "linux-4",
+       "title": "العمليات والحزم",
+       "href": "/linux/4/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    }
+   ],
    "page": "لينكس من الصفر",
    "group": "field",
    "section": "systems"
@@ -1134,24 +1252,24 @@ window.COURSE = {
    "blurb": "إزاي البيانات بتمشي من جهاز لجهاز، وإزاي تشخّص مشكلة شبكة.",
    "use": "شبكات، دعم فني، أمن",
    "units": [
-   {
-    "id": "netu1",
-    "label": "واحد",
-    "title": "الرحلة والعناوين",
-    "note": "من «الرحلة في سطور» لحد «طبقات المشكلة».",
-    "can": "تتبع الطلب من جهازك للسيرفر، وتقرا عنوان IP والمنفذ.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "net-1",
-      "title": "إزاي البيانات بتمشي من جهاز لجهاز",
-      "href": "net-1.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "netu1",
+     "label": "واحد",
+     "title": "الرحلة والعناوين",
+     "note": "من «الرحلة في سطور» لحد «طبقات المشكلة».",
+     "can": "تتبع الطلب من جهازك للسيرفر، وتقرا عنوان IP والمنفذ.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "net-1",
+       "title": "إزاي البيانات بتمشي من جهاز لجهاز",
+       "href": "/net/1/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    }
+   ],
    "page": "الشبكات عمليًا",
    "group": "field",
    "section": "systems"
@@ -1176,49 +1294,49 @@ window.COURSE = {
    "blurb": "تفهم الهجوم قبل ما تدافع: الشبكات، الثغرات، وحماية حسابك.",
    "use": "حماية أنظمة، مراجعة أمان",
    "units": [
-   {
-    "id": "secu1",
-    "label": "واحد",
-    "title": "الأساسيات",
-    "note": "درسين: الأمن قرارات، والحسابات وكلمات السر.",
-    "can": "تفرّق بين القرار الآمن والخطير، وتظبط كلمة سر قوية.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "sec-1",
-      "title": "مين بيحاول يخترقك وليه",
-      "href": "sec-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "sec-2",
-      "title": "كلمات السر والحسابات",
-      "href": "sec-2.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "secu2",
-    "label": "تاني",
-    "title": "التحديث والنسخة الاحتياطية",
-    "note": "درس واحد: التحديث والنسخة الاحتياطية، واختباره.",
-    "can": "تحدّث وتعمل نسخة احتياطية وتتأكد إنها بترجّع.",
-    "lessons": [
-     {
-      "n": 3,
-      "id": "sec-3",
-      "title": "التصيّد والهندسة الاجتماعية",
-      "href": "sec-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "secu1",
+     "label": "واحد",
+     "title": "الأساسيات",
+     "note": "درسين: الأمن قرارات، والحسابات وكلمات السر.",
+     "can": "تفرّق بين القرار الآمن والخطير، وتظبط كلمة سر قوية.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "sec-1",
+       "title": "مين بيحاول يخترقك وليه",
+       "href": "/sec/1/",
+       "gate": null,
+       "ex": null
+      },
+      {
+       "n": 2,
+       "id": "sec-2",
+       "title": "كلمات السر والحسابات",
+       "href": "/sec/2/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    },
+    {
+     "id": "secu2",
+     "label": "تاني",
+     "title": "التحديث والنسخة الاحتياطية",
+     "note": "درس واحد: التحديث والنسخة الاحتياطية، واختباره.",
+     "can": "تحدّث وتعمل نسخة احتياطية وتتأكد إنها بترجّع.",
+     "lessons": [
+      {
+       "n": 3,
+       "id": "sec-3",
+       "title": "التصيّد والهندسة الاجتماعية",
+       "href": "/sec/3/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    }
+   ],
    "page": "أساسيات الأمن من الصفر",
    "group": "field",
    "section": "systems"
@@ -1287,49 +1405,49 @@ window.COURSE = {
    "blurb": "تحفظ شغلك وتشتغل مع فريق من غير ما تضيع نسخة: فروع، مراجعة، ونشر على GitHub.",
    "use": "حفظ نسخ الكود، شغل الفرق، النشر",
    "units": [
-   {
-    "id": "gitu1",
-    "label": "واحد",
-    "title": "أساسيات جيت و GitHub",
-    "note": "درسين: أول مستودع وأول كوميت، والفروع.",
-    "can": "تعمل مستودع وأول كوميت، وتفتح فرع وتدمجه.",
-    "lessons": [
-     {
-      "n": 1,
-      "id": "git-1",
-      "title": "أول مستودع وأول كوميت",
-      "href": "git-1.html",
-      "gate": null,
-      "ex": null
-     },
-     {
-      "n": 2,
-      "id": "git-2",
-      "title": "الفروع: تجرب من غير ما تخرب",
-      "href": "git-2.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   },
-   {
-    "id": "gitu2",
-    "label": "تاني",
-    "title": "GitHub والشغل مع فريق",
-    "note": "درس واحد: GitHub والتعاون، واختباره.",
-    "can": "تشتغل على مستودع مشترك من غير ما تكسر شغل حد.",
-    "lessons": [
-     {
-      "n": 3,
-      "id": "git-3",
-      "title": "GitHub: الشغل مع فريق",
-      "href": "git-3.html",
-      "gate": null,
-      "ex": null
-     }
-    ]
-   }
-],
+    {
+     "id": "gitu1",
+     "label": "واحد",
+     "title": "أساسيات جيت و GitHub",
+     "note": "درسين: أول مستودع وأول كوميت، والفروع.",
+     "can": "تعمل مستودع وأول كوميت، وتفتح فرع وتدمجه.",
+     "lessons": [
+      {
+       "n": 1,
+       "id": "git-1",
+       "title": "أول مستودع وأول كوميت",
+       "href": "/git/1/",
+       "gate": null,
+       "ex": null
+      },
+      {
+       "n": 2,
+       "id": "git-2",
+       "title": "الفروع: تجرب من غير ما تخرب",
+       "href": "/git/2/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    },
+    {
+     "id": "gitu2",
+     "label": "تاني",
+     "title": "GitHub والشغل مع فريق",
+     "note": "درس واحد: GitHub والتعاون، واختباره.",
+     "can": "تشتغل على مستودع مشترك من غير ما تكسر شغل حد.",
+     "lessons": [
+      {
+       "n": 3,
+       "id": "git-3",
+       "title": "GitHub: الشغل مع فريق",
+       "href": "/git/3/",
+       "gate": null,
+       "ex": null
+      }
+     ]
+    }
+   ],
    "section": "career",
    "page": "جيت و GitHub من الصفر"
   },
@@ -1383,7 +1501,7 @@ window.COURSE = {
 
   var C = global.COURSE;
   /* ميتا الاختبارات مولّدة من البنوك — العدد والنسبة من المصدر، مش مكتوبين بالإيد */
-  var QUIZ_META = {"rustu0": {"draw": 10, "pass": 0.85, "title": ""}, "rustu1": {"draw": 10, "pass": 0.85, "title": ""}, "dbu0": {"draw": 10, "pass": 0.85, "title": ""}, "dbu1": {"draw": 10, "pass": 0.85, "title": ""}, "cppu0": {"draw": 10, "pass": 0.85, "title": ""}, "cppu1": {"draw": 10, "pass": 0.85, "title": ""}, "csu0": {"draw": 10, "pass": 0.85, "title": ""}, "csu1": {"draw": 10, "pass": 0.85, "title": ""}, "gitu0": {"draw": 10, "pass": 0.85, "title": ""}, "gitu1": {"draw": 10, "pass": 0.85, "title": ""}, "gou0": {"draw": 10, "pass": 0.85, "title": ""}, "gou1": {"draw": 10, "pass": 0.85, "title": ""}, "htmlu0": {"draw": 10, "pass": 0.85, "title": ""}, "htmlu1": {"draw": 10, "pass": 0.85, "title": ""}, "javau0": {"draw": 10, "pass": 0.85, "title": ""}, "javau1": {"draw": 10, "pass": 0.85, "title": ""}, "jsu0": {"draw": 20, "pass": 0.85, "title": ""}, "linuxu0": {"draw": 10, "pass": 0.85, "title": ""}, "linuxu1": {"draw": 10, "pass": 0.85, "title": ""}, "netu0": {"draw": 20, "pass": 0.85, "title": ""}, "secu0": {"draw": 10, "pass": 0.85, "title": ""}, "secu1": {"draw": 10, "pass": 0.85, "title": ""}, "phpu0": {"draw": 10, "pass": 0.85, "title": ""}, "phpu1": {"draw": 10, "pass": 0.85, "title": ""}, "u0": {"draw": 20, "pass": 0.85, "title": ""}, "tsu0": {"draw": 10, "pass": 0.85, "title": ""}, "tsu1": {"draw": 10, "pass": 0.85, "title": ""}, "u1": {"draw": 20, "pass": 0.85, "title": ""}, "u2": {"draw": 20, "pass": 0.85, "title": ""}, "jsu1": {"draw": 20, "pass": 0.85, "title": ""}};
+  var QUIZ_META = {"rustu0":{"draw":10,"pass":0.85,"title":""},"rustu1":{"draw":10,"pass":0.85,"title":""},"dbu0":{"draw":10,"pass":0.85,"title":""},"dbu1":{"draw":10,"pass":0.85,"title":""},"cppu0":{"draw":10,"pass":0.85,"title":""},"cppu1":{"draw":10,"pass":0.85,"title":""},"csu0":{"draw":10,"pass":0.85,"title":""},"csu1":{"draw":10,"pass":0.85,"title":""},"gitu0":{"draw":10,"pass":0.85,"title":""},"gitu1":{"draw":10,"pass":0.85,"title":""},"gou0":{"draw":10,"pass":0.85,"title":""},"gou1":{"draw":10,"pass":0.85,"title":""},"htmlu0":{"draw":10,"pass":0.85,"title":""},"htmlu1":{"draw":10,"pass":0.85,"title":""},"javau0":{"draw":10,"pass":0.85,"title":""},"javau1":{"draw":10,"pass":0.85,"title":""},"jsu0":{"draw":20,"pass":0.85,"title":""},"linuxu0":{"draw":10,"pass":0.85,"title":""},"linuxu1":{"draw":10,"pass":0.85,"title":""},"netu0":{"draw":20,"pass":0.85,"title":""},"secu0":{"draw":10,"pass":0.85,"title":""},"secu1":{"draw":10,"pass":0.85,"title":""},"phpu0":{"draw":10,"pass":0.85,"title":""},"phpu1":{"draw":10,"pass":0.85,"title":""},"u0":{"draw":20,"pass":0.85,"title":""},"tsu0":{"draw":10,"pass":0.85,"title":""},"tsu1":{"draw":10,"pass":0.85,"title":""},"u1":{"draw":20,"pass":0.85,"title":""},"u2":{"draw":20,"pass":0.85,"title":""},"jsu1":{"draw":20,"pass":0.85,"title":""},"jsu2":{"draw":10,"pass":0.85,"title":""},"jsu3":{"draw":10,"pass":0.85,"title":""}};
 
 
   var TRACK_KEY = "kod-track-v1";
@@ -1407,6 +1525,27 @@ window.COURSE = {
   }
 
   function track(id) { return trackById(id || trackId()) || C.tracks[0]; }
+
+  /* مسار الصفحة الحالية: بنعرفه من ملف الدرس نفسه (/jsl-3.html أو /js/3/)،
+     مش من آخر مسار اختاره المتعلم — عشان شيب الدرس يوري مساره الصح. */
+  function trackForPath(path) {
+    var p = String(path || (global.location && global.location.pathname) || "");
+    var m = /([a-z]+-\d+)\.html$/.exec(p);
+    var key = m ? m[1] : null;
+    if (!key) {
+      var q = /\/([a-z]+)\/(\d+)\/?$/.exec(p);
+      if (q) key = q[1] + "-" + q[2];
+    }
+    if (!key) return null;
+    for (var i = 0; i < C.tracks.length; i++) {
+      var us = C.tracks[i].units || [];
+      for (var j = 0; j < us.length; j++) {
+        var ls = us[j].lessons || [];
+        for (var k = 0; k < ls.length; k++) if (ls[k].id === key) return C.tracks[i];
+      }
+    }
+    return null;
+  }
 
   function setTrack(id) {
     if (!trackById(id)) return false;
@@ -1441,7 +1580,7 @@ window.COURSE = {
         if (u.quiz) return;
         var id = pre + i, m = QUIZ_META[id];
         if (!m || !m.draw) return;
-        u.quiz = { id: id, title: m.title || ("اختبار الوحدة " + (i + 1)), href: "quiz.html?t=" + t.id + "&u=" + i, questions: m.draw, pass: m.pass };
+        u.quiz = { id: id, title: m.title || ("اختبار الوحدة " + (i + 1)), href: "/quiz/" + t.id + "/" + i + "/", questions: m.draw, pass: m.pass };
       });
     });
   })();
@@ -1496,10 +1635,12 @@ window.COURSE = {
   }
 
   /* درجة درس من التمارين: lessons[] (الجديد) أو quiz[] (القديم) */
+  var PASS = 85; /* المصدر الوحيد لدرجة النجاح */
+
   function passedRec(p, id) {
     var r = (p.lessons && p.lessons[id]) || (p.quiz && p.quiz[id]) || null;
     if (!r) return null;
-    return (r.score || 0) >= (r.need || 85) ? r : null;
+    return (r.score || 0) >= (r.need || PASS) ? r : null;
   }
 
   function unitOpen(unitIndex, p, id) {
@@ -1517,27 +1658,37 @@ window.COURSE = {
     var list = allLessons(id);
     for (var i = 0; i < list.length; i++) {
       if (list[i].lesson.n !== n) continue;
-      var unitIdx = units.indexOf(list[i].unit);
-      if (!unitOpen(unitIdx, p, id)) {
-        return { locked: true, why: "unit", unit: list[i].unit, need: units[unitIdx - 1].quiz };
+      if (i === 0) return { locked: false };
+      var prev = list[i - 1];
+      /* السلسلة درس ورا درس: الدرس بيفتح لما اللي قبله ينجح بـ٨٥٪ في تمرينه */
+      if (!passedRec(p, prev.lesson.id)) {
+        return { locked: true, why: "lesson", prev: prev.lesson, need: PASS, unit: list[i].unit };
       }
-      if (i > 0) {
-        var prevExs = exsOf(list[i - 1].lesson);
-        /* لازم تمرينين على الأقل من تمرين الدرس اللي قبله (أو كلهم لو أقل من اتنين) */
-        var needEx = Math.min(2, prevExs.length);
-        var gotEx = 0, firstUnsolved = null;
-        var prevDone = !!passedRec(p, list[i - 1].lesson.id);
-        for (var k = 0; k < prevExs.length; k++) {
-          if (prevDone || (p.solved || {})[prevExs[k].id]) gotEx += 1;
-          else if (!firstUnsolved) firstUnsolved = prevExs[k].id;
+      /* عبور وحدة: لازم اختبار الوحدة اللي قبلها كمان. مفيش فتح على مستوى الوحدة. */
+      var unitIdx = -1, prevUnitIdx = -1;
+      for (var k = 0; k < units.length; k++) {
+        var ls = units[k].lessons || [];
+        for (var j = 0; j < ls.length; j++) {
+          if (ls[j].id === list[i].lesson.id) unitIdx = k;
+          if (ls[j].id === prev.lesson.id) prevUnitIdx = k;
         }
-        if (gotEx < needEx) {
-          return { locked: true, why: "exercise", gate: firstUnsolved, unit: list[i].unit, need: needEx, got: gotEx };
+      }
+      if (unitIdx > 0 && prevUnitIdx === unitIdx - 1) {
+        var pq = units[unitIdx - 1].quiz;
+        if (pq && !quizPassed(pq, p, id)) {
+          return { locked: true, why: "quiz", unit: units[unitIdx - 1], need: pq };
         }
       }
       return { locked: false };
     }
     return { locked: false };
+  }
+
+  function quizPassed(q, p, id) {
+    if (!q) return true;
+    var r = (p.quiz || {})[q.id];
+    var need = Math.ceil((q.questions || 20) * (q.pass || 0.85));
+    return !!r && (r.score || 0) >= (r.need || need);
   }
 
   /* عدد دروس المسار و«هل يفتح»: بيتقروا من الوحدات نفسها، مش من قايمة
@@ -1559,23 +1710,15 @@ window.COURSE = {
     for (var i = 0; i < units.length; i++) {
       var u = units[i], q = u.quiz;
       if (!q || q.id !== quizId) continue;
-      if (!unitOpen(i, p, id)) return { locked: true, why: "unit", unit: u };
-      /* نفس قاعدة البوابة: تمرينين على الأقل من كل درس في الوحدة */
-      var short = null, gateId = null, needAll = 0, gotAll = 0;
+      if (i > 0 && units[i - 1].quiz && !quizPassed(units[i - 1].quiz, p, id)) {
+        return { locked: true, why: "quiz", unit: units[i - 1] };
+      }
+      /* الاختبار بيفتح لما كل درس في الوحدة ينجح بـ٨٥٪ — مفيش فتح على مستوى الوحدة */
+      var short = null;
       (u.lessons || []).forEach(function (l) {
-        var exs = exsOf(l);
-        var need = Math.min(2, exs.length);
-        /* تمرين الدرس بيتحل جوه صفحة الدرس، والدرجة بتتسجل في p.quiz[l.id].
-           قبل كده البوابة كانت بتقرا p.solved بس — اللي كان بيكتبه صفحة exercise القديمة. */
-        var lessonPassed = !!passedRec(p, l.id);
-        var got = lessonPassed ? need : exs.filter(function (e) { return !!((p.solved || {})[e.id]); }).length;
-        needAll += need; gotAll += Math.min(got, need);
-        if (got < need && !short) {
-          short = l;
-          gateId = (exs.filter(function (e) { return !((p.solved || {})[e.id]); })[0] || {}).id || null;
-        }
+        if (!short && !passedRec(p, l.id)) short = l;
       });
-      if (short) return { locked: true, why: "exercise", gate: gateId, need: needAll, got: gotAll };
+      if (short) return { locked: true, why: "lesson", lesson: short, unit: u };
       return { locked: false };
     }
     return { locked: false };
@@ -1601,13 +1744,16 @@ window.COURSE = {
     tracks: C.tracks,
     trackId: trackId,
     track: track,
+    trackForPath: trackForPath,
     setTrack: setTrack,
     unitsOf: unitsOf,
     trackOf: trackById,
     allLessons: allLessons,
     lessonByNumber: lessonByNumber,
     nextLesson: nextLesson,
+    PASS: PASS,
     unitOpen: unitOpen,
+    quizPassed: quizPassed,
     lessonState: lessonState,
     quizState: quizState,
     trackLessons: trackLessons,
