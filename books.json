@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:00:28+02:00",
+ "updated": "2026-12-13T17:10:16+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1169,7 +1169,7 @@
    "level": "advanced",
    "title": "راست للمستوى المتقدم",
    "status": "ready",
-   "promise": "بعد الكتاب ده تكتب مكتبة راست كاملة لوحدك: دوال عامة بتشتغل على أي نوع، ومشاركة بيانات بين خيوط من غير سباقات، وخدمة async، واختبارات وأرقام أداء مقاسة قبل التحسين.",
+   "promise": "تكتب دوال عامة تشتغل على أي نوع، وتشارك بيانات بين خيوط من غير سباقات، وتشغّل خدمة async، وتقيس أداء مكتبتك قبل ما تحسّنه.",
    "pages": 70,
    "chapters": 11,
    "size": "١٫٣ ميجا",
@@ -1192,7 +1192,7 @@
     {
      "label": "rust-advanced-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/rust-advanced/rust-advanced-project.zip",
-     "size": "٢ كيلو"
+     "size": "١ كيلو"
     }
    ]
   },
@@ -1335,9 +1335,9 @@
    "title": "PHP بعد الأساسيات",
    "status": "ready",
    "promise": "تكتب كود PHP مقسّم لأصناف وطبقات، وتتكلم مع قاعدة بيانات بأمان، وترفض المدخلات الغلط باستثناءات، وتختبره قبل ما تسلّمه.",
-   "pages": 65,
+   "pages": 72,
    "chapters": 11,
-   "size": "١٫٢ ميجا",
+   "size": "١٫٣ ميجا",
    "cover": "php-intermediate-cover.webp",
    "file": "php-intermediate-book.pdf",
    "preview": [
@@ -1357,7 +1357,7 @@
     {
      "label": "php-intermediate-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/php-intermediate/php-intermediate-project.zip",
-     "size": "٦ كيلو"
+     "size": "٥ كيلو"
     }
    ]
   },
@@ -1390,7 +1390,7 @@
     {
      "label": "python-advanced-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/python-advanced/python-advanced-project.zip",
-     "size": "٦ كيلو"
+     "size": "٥ كيلو"
     }
    ]
   },
@@ -1401,7 +1401,7 @@
    "title": "Go · المستوى المتوسط",
    "status": "ready",
    "promise": "تكتب أنواعك الخاصة وواجهات صغيرة، وتغلّف الأخطاء وتفحصها بالسلسلة، وتقسّم برنامجك على حزم واختبارات، وتشغّل شغل متزامن في مشروع كامل من ملفات حقيقية.",
-   "pages": 75,
+   "pages": 82,
    "chapters": 11,
    "size": "١٫٣ ميجا",
    "cover": "go-intermediate-cover.webp",
@@ -1423,7 +1423,73 @@
     {
      "label": "go-intermediate-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/go-intermediate/go-intermediate-project.zip",
-     "size": "٣ كيلو"
+     "size": "٢ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "rust-intermediate",
+   "track": "rust",
+   "level": "middle",
+   "title": "راست بعد الأساسيات",
+   "status": "ready",
+   "promise": "تصلّح أخطاء الملكية والاستعارة بنفسك، وتتعامل مع الفشل كقيمة، وتكتب سمات ومكررات، وتضيف ميزة لمشروع Cargo مقسّم لوحدات.",
+   "pages": 76,
+   "chapters": 10,
+   "size": "١٫٤ ميجا",
+   "cover": "rust-intermediate-cover.webp",
+   "file": "rust-intermediate-book.pdf",
+   "preview": [
+    "rust-intermediate-preview-01.webp",
+    "rust-intermediate-preview-02.webp",
+    "rust-intermediate-preview-03.webp",
+    "rust-intermediate-preview-04.webp",
+    "rust-intermediate-preview-05.webp",
+    "rust-intermediate-preview-06.webp",
+    "rust-intermediate-preview-07.webp",
+    "rust-intermediate-preview-08.webp",
+    "rust-intermediate-preview-09.webp",
+    "rust-intermediate-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "rust-intermediate-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/rust-intermediate/rust-intermediate-project.zip",
+     "size": "٢ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "go-advanced",
+   "track": "go",
+   "level": "advanced",
+   "title": "Go · المستوى المتقدم",
+   "status": "ready",
+   "promise": "تكتب كود جنيريك آمن الأنواع، وتتحكم في عمر الشغل بالـcontext، وتشغّل عمال وأنماط تزامن، وتنشر خدمة HTTP مختبرة ومقيسة.",
+   "pages": 97,
+   "chapters": 14,
+   "size": "١٫٤ ميجا",
+   "cover": "go-advanced-cover.webp",
+   "file": "go-advanced-book.pdf",
+   "preview": [
+    "go-advanced-preview-01.webp",
+    "go-advanced-preview-02.webp",
+    "go-advanced-preview-03.webp",
+    "go-advanced-preview-04.webp",
+    "go-advanced-preview-05.webp",
+    "go-advanced-preview-06.webp",
+    "go-advanced-preview-07.webp",
+    "go-advanced-preview-08.webp",
+    "go-advanced-preview-09.webp",
+    "go-advanced-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "go-advanced-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/go-advanced/go-advanced-project.zip",
+     "size": "٢ كيلو"
     }
    ]
   }
