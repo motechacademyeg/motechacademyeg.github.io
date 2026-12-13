@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:06:13+02:00",
+ "updated": "2026-12-13T18:16:00+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -804,7 +804,7 @@
    "promise": "تكتب أنواع ومصفوفات ودوال في TypeScript، وتخلي المترجم يمسك الغلط قبل التشغيل، وتبني مدير مهام في الطرفية، وتظبط مشروعك بـ tsconfig.",
    "pages": 70,
    "chapters": 11,
-   "size": "١٫٢ ميجا",
+   "size": "١٫٣ ميجا",
    "cover": "typescript-beginner-cover.webp",
    "preview": [
     "typescript-preview-01.webp",
@@ -1177,7 +1177,7 @@
    "title": "راست للمستوى المتقدم",
    "status": "ready",
    "promise": "تكتب دوال عامة تشتغل على أي نوع، وتشارك بيانات بين خيوط من غير سباقات، وتشغّل خدمة async، وتقيس أداء مكتبتك قبل ما تحسّنه.",
-   "pages": 70,
+   "pages": 71,
    "chapters": 11,
    "size": "١٫٣ ميجا",
    "cover": "rust-advanced-cover.webp",
@@ -1243,7 +1243,7 @@
    "title": "قواعد البيانات — المستوى المتقدم",
    "status": "ready",
    "promise": "تشغّل قاعدة بيانات تحت حمل حقيقي: مخطط بيترحّل من غير خسارة بيانات، وفهارس مبنية على خطة التنفيذ، ومعاملات ونسخ احتياطي تعرف تتعامل معاها.",
-   "pages": 60,
+   "pages": 61,
    "chapters": 12,
    "size": "١٫٢ ميجا",
    "cover": "db-advanced-cover.webp",
