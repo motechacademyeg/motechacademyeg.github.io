@@ -549,7 +549,7 @@ document.addEventListener("error", function (e) {
 /* أرقام الموقع كلها عربي-هندي في النص الظاهر، وأرقام الكود تفضل لاتيني */
 (function () {
   var AR = "٠١٢٣٤٥٦٧٨٩";
-  var SKIP = "script,style,code,pre,kbd,samp,textarea,input,select,option,.code,.mono,.editor,[contenteditable]";
+  var SKIP = "script,style,code,pre,kbd,samp,textarea,input,select,option,.code,.code-body,.mono,.editor,[contenteditable]";
   function conv(t) {
     return t.replace(/(^|[^\p{L}\p{N}_.\/\-])(\d+)(?![\p{N}])/gu, function (m, pre, run) { return pre + run; });
   }
