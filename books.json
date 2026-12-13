@@ -1266,7 +1266,7 @@
    "id": "js-advanced",
    "track": "js",
    "level": "advanced",
-   "title": "JavaScript للمستوى المتقدم",
+   "title": "جافاسكريبت للمستوى المتقدم",
    "status": "ready",
    "promise": "تكتب كود غير متزامن تعرف فيه مين بينفّذ إمتى، وتختبره بأدوات Node نفسها، وتفكّك الـevent loop بدل ما تحفظه.",
    "pages": 65,
