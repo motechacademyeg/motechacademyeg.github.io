@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:56:05+02:00",
+ "updated": "2026-12-13T17:58:48+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1150,10 +1150,10 @@
    "level": "middle",
    "title": "سي شارب للمستوى المتوسط",
    "status": "ready",
-   "pages": 94,
-   "chapters": 13,
-   "size": "١٫٠ ميجا",
-   "cover": "csharp-intermediate-cover.png",
+   "pages": 78,
+   "chapters": 12,
+   "size": "١٫٢ ميجا",
+   "cover": "csharp-intermediate-cover.webp",
    "file": "csharp-intermediate-book.pdf",
    "preview": [
     "csharp-intermediate-preview-01.webp",
@@ -1408,9 +1408,9 @@
    "title": "Go · المستوى المتوسط",
    "status": "ready",
    "promise": "تكتب أنواعك الخاصة وواجهات صغيرة، وتغلّف الأخطاء وتفحصها بالسلسلة، وتقسّم برنامجك على حزم واختبارات، وتشغّل شغل متزامن في مشروع كامل من ملفات حقيقية.",
-   "pages": 82,
+   "pages": 95,
    "chapters": 11,
-   "size": "١٫٣ ميجا",
+   "size": "١٫٤ ميجا",
    "cover": "go-intermediate-cover.webp",
    "file": "go-intermediate-book.pdf",
    "preview": [
@@ -1474,7 +1474,7 @@
    "title": "Go · المستوى المتقدم",
    "status": "ready",
    "promise": "تكتب كود جنيريك آمن الأنواع، وتتحكم في عمر الشغل بالـcontext، وتشغّل عمال وأنماط تزامن، وتنشر خدمة HTTP مختبرة ومقيسة.",
-   "pages": 97,
+   "pages": 104,
    "chapters": 14,
    "size": "١٫٤ ميجا",
    "cover": "go-advanced-cover.webp",
