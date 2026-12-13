@@ -474,7 +474,7 @@
    "file": "flutter-book.pdf",
    "pages": 55,
    "chapters": 10,
-   "size": "٠٫٧ ميجا",
+   "size": "١٫١ ميجا",
    "cover": "flutter-cover.png",
    "preview": [
     "flutter-preview-01.webp",
@@ -487,8 +487,7 @@
     "flutter-preview-08.webp",
     "flutter-preview-09.webp",
     "flutter-preview-10.webp"
-   ],
-   "hidden": true
+   ]
   },
   {
    "id": "db-beginner",
