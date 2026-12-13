@@ -397,7 +397,7 @@
    "promise": "بعد الكتاب ده تكتب برنامج C# كامل: متغيرات وأنواع وشروط وحلقات ودوال ومصفوفات وكائنات، وتقرا ملفات وتظبط الأخطاء، وتخلص مشروع صغير شغال.",
    "pages": 60,
    "chapters": 10,
-   "size": "٤٫٥ ميجا",
+   "size": "٤٫٦ ميجا",
    "cover": "csharp-cover.webp",
    "file": "csharp-book.pdf",
    "preview": [
@@ -613,7 +613,8 @@
     "security-preview-09.webp",
     "security-preview-10.webp"
    ],
-   "file": "cybersecurity-book.pdf"
+   "file": "cybersecurity-book.pdf",
+   "hidden": true
   },
   {
    "id": "datascience-beginner",
