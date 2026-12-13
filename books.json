@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:50:58+02:00",
+ "updated": "2026-12-13T17:53:25+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1087,13 +1087,13 @@
    "id": "cpp-intermediate",
    "track": "cpp",
    "level": "middle",
-   "title": "سي++ للمستوى المتوسط",
+   "title": "سي++: المستوى المتوسط",
    "status": "ready",
-   "promise": "بعد الكتاب ده تكتب C++ بمستوى أعلى: دوال متقدمة وقوالب، وإدارة ذاكرة ومؤشرات ذكية، وكلاسات ووراثة وتعدد أشكال، وحاويات STL، وتخلص مشروع نظام مكتبة شغال.",
-   "pages": 118,
-   "chapters": 10,
-   "size": "٠٫٨ ميجا",
-   "cover": "cpp-intermediate-cover.png",
+   "promise": "تكتب برامج سي++ بتقرا مدخلات وتتحقق منها، وتبني شروط وحلقات ودوال، وتشتغل بـ vector والنصوص، وتقرا رسايل المترجم بنفسك.",
+   "pages": 65,
+   "chapters": 8,
+   "size": "١٫٣ ميجا",
+   "cover": "cpp-intermediate-cover.webp",
    "file": "cpp-intermediate-book.pdf",
    "preview": [
     "cpp-intermediate-preview-01.webp",
@@ -1108,7 +1108,14 @@
     "cpp-intermediate-preview-10.webp"
    ],
    "hidden": true,
-   "noExtras": "data/old/report.txt مجرد نص بيتعدّل في مثال replace()."
+   "noExtras": "data/old/report.txt مجرد نص بيتعدّل في مثال replace().",
+   "extras": [
+    {
+     "label": "cpp-intermediate-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/cpp-intermediate/cpp-intermediate-project.zip",
+     "size": "١ كيلو"
+    }
+   ]
   },
   {
    "id": "js-intermediate",
