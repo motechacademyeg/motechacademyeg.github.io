@@ -564,8 +564,7 @@
     "bi-preview-08.webp",
     "bi-preview-09.webp",
     "bi-preview-10.webp"
-   ],
-   "hidden": true
+   ]
   },
   {
    "id": "gamedev-beginner",
@@ -628,7 +627,7 @@
    "promise": "بعد الكتاب ده تشتغل على بيانات حقيقية ببايثون: قوائم وجداول numpy و pandas، وتنضيف وتجميع، وترسم، وتعمل أول موديل تصنيف.",
    "pages": 96,
    "chapters": 10,
-   "size": "١٫١ ميجا",
+   "size": "١٫٢ ميجا",
    "cover": "datascience-cover.png",
    "preview": [
     "datascience-preview-01.webp",
@@ -642,8 +641,7 @@
     "datascience-preview-09.webp",
     "datascience-preview-10.webp"
    ],
-   "file": "datascience-book.pdf",
-   "hidden": true
+   "file": "datascience-book.pdf"
   },
   {
    "id": "robotics-beginner",
