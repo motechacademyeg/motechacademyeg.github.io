@@ -474,7 +474,7 @@
    "file": "flutter-book.pdf",
    "pages": 55,
    "chapters": 10,
-   "size": "١٫١ ميجا",
+   "size": "٠٫٧ ميجا",
    "cover": "flutter-cover.png",
    "preview": [
     "flutter-preview-01.webp",
@@ -777,7 +777,7 @@
    "file": "kotlin-book.pdf",
    "pages": 53,
    "chapters": 10,
-   "size": "٠٫٨ ميجا",
+   "size": "٠٫٧ ميجا",
    "cover": "kotlin-cover.png",
    "preview": [
     "kotlin-preview-01.webp",
@@ -801,7 +801,7 @@
    "promise": "بعد الكتاب ده تكتب Swift من الأساسيات للـclosures والأخطاء، وتفهم إزاي تطبيق iOS بيشتغل من جوه، وتعمل تطبيق SwiftUI كامل بمشروعه.",
    "pages": 120,
    "chapters": 14,
-   "size": "١٫٣ ميجا",
+   "size": "١٫٤ ميجا",
    "cover": "swift-cover.png",
    "preview": [
     "swift-preview-01.webp",
