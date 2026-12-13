@@ -446,7 +446,7 @@
     "csharp-beginner-preview-09.webp",
     "csharp-beginner-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "php-beginner",
@@ -1134,7 +1134,7 @@
     "js-intermediate-preview-10.webp"
    ],
    "promise": "تكتب دوال بترجّع قيم، وتحوّل وتختار في المصفوفات، وتجمّع البيانات في كائنات بـreduce، وتطلّع تقرير مصاريف كامل مرتّب.",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "data/tasks.json بيتولد من أداة الـCLI اللي الطالب بيكتبها."
   },
   {
