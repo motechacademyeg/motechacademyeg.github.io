@@ -347,7 +347,7 @@
    "promise": "بعد الكتاب ده تصمّم واجهة يستخدمها الناس بسهولة: ترتيب الشاشات، والتنقل، والتجربة من أول فكرة لحد نموذج ملموس.",
    "pages": 60,
    "chapters": 13,
-   "size": "١٫٠ ميجا",
+   "size": "١٫٥ ميجا",
    "cover": "uiux-cover.png",
    "preview": [
     "uiux-preview-01.webp",
@@ -361,8 +361,7 @@
     "uiux-preview-09.webp",
     "uiux-preview-10.webp"
    ],
-   "file": "uiux-book.pdf",
-   "hidden": true
+   "file": "uiux-book.pdf"
   },
   {
    "id": "cpp-beginner",
@@ -666,8 +665,7 @@
     "robotics-preview-09.webp",
     "robotics-preview-10.webp"
    ],
-   "file": "robotics-book.pdf",
-   "hidden": true
+   "file": "robotics-book.pdf"
   },
   {
    "id": "drones-beginner",
@@ -908,7 +906,7 @@
    "promise": "بعد الكتاب ده تظبط يومك ومذاكرتك من أول الترم، وتتعامل مع الدكاترة والامتحانات والمشاريع من غير لخبطة، وتطلع من الكلية وإنت عارف خطوتك الجاية.",
    "pages": 67,
    "chapters": 12,
-   "size": "١٫٣ ميجا",
+   "size": "١٫٩ ميجا",
    "cover": "university-cover.png",
    "preview": [
     "university-preview-01.webp",
@@ -922,8 +920,7 @@
     "university-preview-09.webp",
     "university-preview-10.webp"
    ],
-   "file": "student-track-book.pdf",
-   "hidden": true
+   "file": "student-track-book.pdf"
   },
   {
    "id": "git-beginner",
