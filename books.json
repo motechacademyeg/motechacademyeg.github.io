@@ -1107,7 +1107,7 @@
     "cpp-intermediate-preview-09.webp",
     "cpp-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "noExtras": "data/old/report.txt مجرد نص بيتعدّل في مثال replace().",
    "extras": [
     {
