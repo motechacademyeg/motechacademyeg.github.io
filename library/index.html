@@ -416,10 +416,17 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
     try { window.localStorage.setItem(PHONE_KEY, v); } catch (e) {}
   }
 
+  /* فتح الملف في تاب واحد بس. window.open مع noopener بيرجّع null،
+     فالشرط القديم كان بيفتح تاب فاضي كمان بيحوّل الصفحة نفسها للملف. */
   function openFile(file) {
     var href = url(file);
-    var w = window.open(href, "_blank", "noopener");
-    if (!w) location.href = href;
+    var a = document.createElement("a");
+    a.href = href;
+    a.target = "_blank";
+    a.rel = "noopener";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
   }
 
   function sendLead(phone, bookId) {
