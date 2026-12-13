@@ -1168,7 +1168,7 @@
     "csharp-intermediate-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تكتب C# بمستوى أعلى: خصائص وتغليف ووراثة وواجهات، وenums وstructs وrecords، ومجموعات وGenerics وLINQ، وأحداث وشغل غير متزامن، وتخلص مشروع مكتبة صغيرة شغال.",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "rust-advanced",
@@ -1425,7 +1425,7 @@
     "go-intermediate-preview-09.webp",
     "go-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "go-intermediate-project.zip",
@@ -1491,7 +1491,7 @@
     "go-advanced-preview-09.webp",
     "go-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "go-advanced-project.zip",
