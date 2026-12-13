@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:24:54+02:00",
+ "updated": "2026-12-13T18:28:49+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -170,9 +170,9 @@
    "title": "HTML و CSS للمبتدئين",
    "status": "ready",
    "promise": "تبني صفحة كاملة بعنوانها وصورها وقوائمها، وتظبط ألوانها وخطوطها بـ CSS، وترتّب صناديقها بمسافات وحدود، وتصفّ عناصرها جنب بعض بـ Flexbox.",
-   "pages": 74,
+   "pages": 77,
    "chapters": 11,
-   "size": "٢٫٢ ميجا",
+   "size": "٢٫٤ ميجا",
    "cover": "htmlcss-beginner-cover.webp",
    "preview": [
     "htmlcss-beginner-preview-01.webp",
@@ -854,9 +854,9 @@
    "title": "راست من الصفر",
    "status": "ready",
    "promise": "بعد الكتاب ده تكتب برامج Rust آمنة: ملكية واستعارة، وستراكت وإنام وmatch، وحاويات، ومعالجة أخطاء، وتخلص مشروع مكتبة صغيرة شغال.",
-   "pages": 63,
-   "chapters": 11,
-   "size": "١٫١ ميجا",
+   "pages": 65,
+   "chapters": 12,
+   "size": "١٫٣ ميجا",
    "cover": "rust-beginner-cover.webp",
    "file": "rust-beginner-book.pdf",
    "preview": [
@@ -1641,6 +1641,32 @@
     "ts-advanced-preview-08.webp",
     "ts-advanced-preview-09.webp",
     "ts-advanced-preview-10.webp"
+   ],
+   "hidden": true
+  },
+  {
+   "id": "htmlcss-advanced",
+   "track": "htmlcss",
+   "level": "advanced",
+   "title": "HTML و CSS للمستوى المتقدم",
+   "status": "ready",
+   "promise": "تبني صفحة بتصدّ مش بتشتغل بس: دلالة ووصول، وشلال محسوب، وتخطيط بـ Grid، وتجاوب حقيقي، ونماذج وحركة، ومشروع كامل.",
+   "pages": 65,
+   "chapters": 12,
+   "size": "١٫٤ ميجا",
+   "cover": "htmlcss-advanced-cover.webp",
+   "file": "htmlcss-advanced-book.pdf",
+   "preview": [
+    "htmlcss-advanced-preview-01.webp",
+    "htmlcss-advanced-preview-02.webp",
+    "htmlcss-advanced-preview-03.webp",
+    "htmlcss-advanced-preview-04.webp",
+    "htmlcss-advanced-preview-05.webp",
+    "htmlcss-advanced-preview-06.webp",
+    "htmlcss-advanced-preview-07.webp",
+    "htmlcss-advanced-preview-08.webp",
+    "htmlcss-advanced-preview-09.webp",
+    "htmlcss-advanced-preview-10.webp"
    ],
    "hidden": true
   }
