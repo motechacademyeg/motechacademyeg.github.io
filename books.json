@@ -1187,7 +1187,7 @@
     "rust-advanced-preview-09.webp",
     "rust-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "rust-advanced-project.zip",
@@ -1352,7 +1352,7 @@
     "php-intermediate-preview-09.webp",
     "php-intermediate-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "php-intermediate-project.zip",
@@ -1385,7 +1385,7 @@
     "python-advanced-preview-09.webp",
     "python-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "python-advanced-project.zip",
@@ -1418,7 +1418,7 @@
     "go-intermediate-preview-09.webp",
     "go-intermediate-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "go-intermediate-project.zip",
@@ -1451,7 +1451,7 @@
     "rust-intermediate-preview-09.webp",
     "rust-intermediate-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "rust-intermediate-project.zip",
@@ -1484,7 +1484,7 @@
     "go-advanced-preview-09.webp",
     "go-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "go-advanced-project.zip",
