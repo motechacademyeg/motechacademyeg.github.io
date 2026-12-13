@@ -239,7 +239,7 @@
     "python-preview-10.webp"
    ],
    "file": "python-book.pdf",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "python-intermediate",
@@ -265,7 +265,7 @@
     "python-intermediate-preview-10.webp"
    ],
    "promise": "تقرا وتكتب ملفات، وتخزّن في قواميس، وتمسك الأخطاء، وتنظّم برنامجك في كلاسات، وتختبره قبل ما تسلّمه.",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "أسماء الملفات جوه أمثلة كود؛ الكتاب بيكتب الملف بنفسه (open(..., \"w\"))."
   },
   {
@@ -552,7 +552,7 @@
     "database-preview-10.webp"
    ],
    "file": "database-book.pdf",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
   },
   {
