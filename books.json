@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:46:22+02:00",
+ "updated": "2026-12-13T16:54:36+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1193,6 +1193,39 @@
      "label": "rust-advanced-project.zip",
      "url": "https://motech-books.motechacademyeg.workers.dev/extras/rust-advanced/rust-advanced-project.zip",
      "size": "٢ كيلو"
+    }
+   ]
+  },
+  {
+   "id": "db-intermediate",
+   "track": "db",
+   "level": "middle",
+   "title": "قواعد البيانات للمستوى المتوسط",
+   "status": "ready",
+   "promise": "تصمّم قاعدة بيانات وتكتب استعلامات تربط وتجمّع وتفلتر وتحمي نفسها من الحقن، من غير ما تسحب البيانات كلها للبرنامج.",
+   "pages": 64,
+   "chapters": 12,
+   "size": "١٫٢ ميجا",
+   "cover": "db-intermediate-cover.webp",
+   "file": "db-intermediate-book.pdf",
+   "preview": [
+    "db-intermediate-preview-01.webp",
+    "db-intermediate-preview-02.webp",
+    "db-intermediate-preview-03.webp",
+    "db-intermediate-preview-04.webp",
+    "db-intermediate-preview-05.webp",
+    "db-intermediate-preview-06.webp",
+    "db-intermediate-preview-07.webp",
+    "db-intermediate-preview-08.webp",
+    "db-intermediate-preview-09.webp",
+    "db-intermediate-preview-10.webp"
+   ],
+   "hidden": true,
+   "extras": [
+    {
+     "label": "db-intermediate-project.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/extras/db-intermediate/db-intermediate-project.zip",
+     "size": "٦ كيلو"
     }
    ]
   }
