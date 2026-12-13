@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:40:12+02:00",
+ "updated": "2026-12-13T18:42:37+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -752,8 +752,8 @@
    "promise": "بعد الكتاب ده تفهم إزاي الروبوت بيحس ويتحرك، وتكتب أول كود بتحكم في أردوينو، وتخلّص مشروع روبوت تتبع خط شغال.",
    "pages": 139,
    "chapters": 14,
-   "size": "١٫٣ ميجا",
-   "cover": "robotics-cover.png",
+   "size": "١٫٥ ميجا",
+   "cover": "robotics-beginner-cover.webp",
    "preview": [
     "robotics-preview-01.webp",
     "robotics-preview-02.webp",
