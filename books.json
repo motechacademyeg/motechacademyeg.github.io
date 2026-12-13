@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:41:03+02:00",
+ "updated": "2026-12-13T14:42:37+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -395,9 +395,9 @@
    "title": "C# للمبتدئين",
    "status": "ready",
    "promise": "بعد الكتاب ده تكتب برنامج C# كامل: متغيرات وأنواع وشروط وحلقات ودوال ومصفوفات وكائنات، وتقرا ملفات وتظبط الأخطاء، وتخلص مشروع صغير شغال.",
-   "pages": 60,
+   "pages": 61,
    "chapters": 10,
-   "size": "٤٫٦ ميجا",
+   "size": "٠٫٨ ميجا",
    "cover": "csharp-cover.webp",
    "file": "csharp-book.pdf",
    "preview": [
