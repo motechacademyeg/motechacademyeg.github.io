@@ -265,7 +265,7 @@
     "python-intermediate-preview-10.webp"
    ],
    "promise": "تقرا وتكتب ملفات، وتخزّن في قواميس، وتمسك الأخطاء، وتنظّم برنامجك في كلاسات، وتختبره قبل ما تسلّمه.",
-   "hidden": true,
+   "hidden": false,
    "noExtras": "أسماء الملفات جوه أمثلة كود؛ الكتاب بيكتب الملف بنفسه (open(..., \"w\"))."
   },
   {
@@ -292,7 +292,7 @@
     "java-preview-09.webp",
     "java-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "js-beginner",
@@ -1141,7 +1141,7 @@
     "js-intermediate-preview-10.webp"
    ],
    "promise": "تكتب دوال بترجّع قيم، وتحوّل وتختار في المصفوفات، وتجمّع البيانات في كائنات بـreduce، وتطلّع تقرير مصاريف كامل مرتّب.",
-   "hidden": true,
+   "hidden": false,
    "noExtras": "data/tasks.json بيتولد من أداة الـCLI اللي الطالب بيكتبها."
   },
   {
@@ -1616,7 +1616,7 @@
     "php-advanced-preview-09.webp",
     "php-advanced-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   }
  ],
  "guides": [
