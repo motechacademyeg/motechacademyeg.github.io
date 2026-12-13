@@ -292,7 +292,7 @@
     "java-preview-09.webp",
     "java-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "js-beginner",
@@ -446,7 +446,7 @@
     "csharp-beginner-preview-09.webp",
     "csharp-beginner-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "php-beginner",
@@ -472,7 +472,7 @@
     "php-preview-10.webp"
    ],
    "file": "php-book.pdf",
-   "hidden": false,
+   "hidden": true,
    "noExtras": "الكود بيعمل mkdir و new PDO اللي بيcreate القاعدة، و products.csv بيتكتب بـfopen(...,\"w\")."
   },
   {
@@ -819,7 +819,7 @@
     "typescript-preview-10.webp"
    ],
    "file": "typescript-book.pdf",
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "go-beginner",
@@ -1194,7 +1194,7 @@
     "rust-advanced-preview-09.webp",
     "rust-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "rust-advanced-project.zip",
@@ -1260,7 +1260,7 @@
     "db-advanced-preview-09.webp",
     "db-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "db-advanced-project.zip",
@@ -1293,7 +1293,7 @@
     "js-advanced-preview-09.webp",
     "js-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "js-advanced-project.zip",
@@ -1359,7 +1359,7 @@
     "php-intermediate-preview-09.webp",
     "php-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "php-intermediate-project.zip",
@@ -1458,7 +1458,7 @@
     "rust-intermediate-preview-09.webp",
     "rust-intermediate-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "rust-intermediate-project.zip",
@@ -1557,7 +1557,7 @@
     "cs-advanced-preview-09.webp",
     "cs-advanced-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "cpp-advanced",
@@ -1616,7 +1616,7 @@
     "php-advanced-preview-09.webp",
     "php-advanced-preview-10.webp"
    ],
-   "hidden": false
+   "hidden": true
   },
   {
    "id": "ts-advanced",
