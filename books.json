@@ -265,7 +265,8 @@
     "python-intermediate-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تنظّم مشروع بايثون كامل: وحدات و venv و pip، ودوال متقدمة و generators، وكلاسات ووراثة، وملفات pathlib و JSON و CSV، واختبارات، وتخلص مشروع نظام تذاكر شغال.",
-   "hidden": true
+   "hidden": true,
+   "noExtras": "أسماء الملفات جوه أمثلة كود؛ الكتاب بيكتب الملف بنفسه (open(..., \"w\"))."
   },
   {
    "id": "java-beginner",
@@ -343,7 +344,24 @@
     "pm-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تاخد فكرة مشروع، تقسّمها لمهام، تحط خطة بمواعيد واقعية، تتابع التقدم، وتتعامل مع التغيير والمخاطر، كله بملفات بسيطة.",
-   "hidden": true
+   "hidden": true,
+   "extras": [
+    {
+     "label": "ملفات المشروع",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/tasks.csv",
+     "size": "١ كيلو"
+    },
+    {
+     "label": "سجل المخاطر",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/risks.csv",
+     "size": "٠ كيلو"
+    },
+    {
+     "label": "سجل التغييرات",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/changes.csv",
+     "size": "٠ كيلو"
+    }
+   ]
   },
   {
    "id": "uiux-beginner",
@@ -369,7 +387,14 @@
     "uiux-preview-10.webp"
    ],
    "file": "uiux-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "extras": [
+    {
+     "label": "viz.py",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/viz.py",
+     "size": "١١ كيلو"
+    }
+   ]
   },
   {
    "id": "cpp-beginner",
@@ -447,7 +472,8 @@
     "php-preview-10.webp"
    ],
    "file": "php-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "noExtras": "الكود بيعمل mkdir و new PDO اللي بيcreate القاعدة، و products.csv بيتكتب بـfopen(...,\"w\")."
   },
   {
    "id": "linux-beginner",
@@ -473,7 +499,8 @@
     "linux-preview-09.webp",
     "linux-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": true,
+   "noExtras": "المسارات جزء من أوامر mkdir/touch اللي الطالب بينفّذها بنفسه."
   },
   {
    "id": "flutter-beginner",
@@ -525,7 +552,8 @@
     "database-preview-10.webp"
    ],
    "file": "database-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
   },
   {
    "id": "analytics-beginner",
@@ -551,7 +579,19 @@
    ],
    "cover": "analytics-cover.png",
    "file": "analytics-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "extras": [
+    {
+     "label": "ملف التمارين",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/countries.csv",
+     "size": "١ كيلو"
+    },
+    {
+     "label": "ملف السكان",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/population.csv",
+     "size": "٢ كيلو"
+    }
+   ]
   },
   {
    "id": "bi-beginner",
@@ -577,7 +617,39 @@
     "bi-preview-09.webp",
     "bi-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": true,
+   "extras": [
+    {
+     "label": "المبيعات",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/sales.csv",
+     "size": "٩٩ كيلو"
+    },
+    {
+     "label": "المبيعات الخام",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/sales_raw.csv",
+     "size": "١٠٣ كيلو"
+    },
+    {
+     "label": "المنتجات",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/products.csv",
+     "size": "١ كيلو"
+    },
+    {
+     "label": "الفروع",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/branches.csv",
+     "size": "٠ كيلو"
+    },
+    {
+     "label": "العملاء",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/customers.csv",
+     "size": "١٠ كيلو"
+    },
+    {
+     "label": "الأهداف",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/targets.csv",
+     "size": "٣ كيلو"
+    }
+   ]
   },
   {
    "id": "gamedev-beginner",
@@ -629,7 +701,14 @@
     "security-preview-10.webp"
    ],
    "file": "cybersecurity-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "extras": [
+    {
+     "label": "cyber-lab.zip",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/cyber-lab.zip",
+     "size": "١٣ كيلو"
+    }
+   ]
   },
   {
    "id": "datascience-beginner",
@@ -655,7 +734,14 @@
     "datascience-preview-10.webp"
    ],
    "file": "datascience-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "extras": [
+    {
+     "label": "iris.csv",
+     "url": "https://motech-books.motechacademyeg.workers.dev/data/iris.csv",
+     "size": "٤ كيلو"
+    }
+   ]
   },
   {
    "id": "robotics-beginner",
@@ -941,7 +1027,8 @@
     "university-preview-10.webp"
    ],
    "file": "student-track-book.pdf",
-   "hidden": true
+   "hidden": true,
+   "noExtras": "الكود بيكتب data/grades.csv بنفسه."
   },
   {
    "id": "git-beginner",
@@ -993,7 +1080,8 @@
     "java-intermediate-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تكتب كود جافا منظّم: وراثة وواجهات، ومجموعات List وSet وMap، وأنواع عامة، وستريمز وlambda، وتتعامل مع الاستثناءات والملفات، وتخلص مشروع نظام مكتبة شغال.",
-   "hidden": true
+   "hidden": true,
+   "noExtras": "الكود بيكتب sales.csv/library.csv بنفسه (Files.writeString)."
   },
   {
    "id": "cpp-intermediate",
@@ -1019,7 +1107,8 @@
     "cpp-intermediate-preview-09.webp",
     "cpp-intermediate-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": true,
+   "noExtras": "data/old/report.txt مجرد نص بيتعدّل في مثال replace()."
   },
   {
    "id": "js-intermediate",
@@ -1045,7 +1134,8 @@
     "js-intermediate-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تكتب جافاسكريبت بجد: closures ودوال بتاخد دوال، ومصفوفات وكائنات متقدمة، وMap وSet وJSON، وكلاسات وthis، وasync/await، وتختبر كودك وتخلص مشروع كامل شغال.",
-   "hidden": true
+   "hidden": true,
+   "noExtras": "data/tasks.json بيتولد من أداة الـCLI اللي الطالب بيكتبها."
   },
   {
    "id": "csharp-intermediate",
