@@ -552,7 +552,7 @@
     "database-preview-10.webp"
    ],
    "file": "database-book.pdf",
-   "hidden": true,
+   "hidden": false,
    "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
   },
   {
