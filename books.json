@@ -525,7 +525,7 @@
    "promise": "بعد الكتاب ده تنضّف بيانات وتطلع منها أرقام وتقرير تفهم منه الحكاية.",
    "pages": 97,
    "chapters": 10,
-   "size": "٠٫٧ ميجا",
+   "size": "٠٫٨ ميجا",
    "preview": [
     "analytics-preview-01.webp",
     "analytics-preview-02.webp",
@@ -539,8 +539,7 @@
     "analytics-preview-10.webp"
    ],
    "cover": "analytics-cover.png",
-   "file": "analytics-book.pdf",
-   "hidden": true
+   "file": "analytics-book.pdf"
   },
   {
    "id": "bi-beginner",
