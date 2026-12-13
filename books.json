@@ -1253,7 +1253,7 @@
     "db-advanced-preview-09.webp",
     "db-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "db-advanced-project.zip",
@@ -1286,7 +1286,7 @@
     "js-advanced-preview-09.webp",
     "js-advanced-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "js-advanced-project.zip",
