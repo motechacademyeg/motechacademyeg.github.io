@@ -1187,7 +1187,7 @@
     "rust-advanced-preview-09.webp",
     "rust-advanced-preview-10.webp"
    ],
-   "hidden": false,
+   "hidden": true,
    "extras": [
     {
      "label": "rust-advanced-project.zip",
