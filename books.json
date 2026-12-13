@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:02:12+02:00",
+ "updated": "2026-12-13T18:05:16+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -172,7 +172,7 @@
    "promise": "تبني صفحة كاملة بعنوانها وصورها وقوائمها، وتظبط ألوانها وخطوطها بـ CSS، وترتّب صناديقها بمسافات وحدود، وتصفّ عناصرها جنب بعض بـ Flexbox.",
    "pages": 61,
    "chapters": 11,
-   "size": "١٫٩ ميجا",
+   "size": "٢٫٠ ميجا",
    "cover": "htmlcss-beginner-cover.webp",
    "preview": [
     "htmlcss-beginner-preview-01.webp",
@@ -196,10 +196,10 @@
    "title": "HTML وCSS للمستوى المتوسط",
    "status": "ready",
    "promise": "بعد الكتاب ده تنظّم صفحة كاملة بنفسك: دلالية HTML، ونماذج، وGrid وFlex، وحركة، وتصميم متجاوب حقيقي، وتفتح أدوات المتصفح وتلاقي أي قاعدة CSS بتحكم في أي عنصر.",
-   "pages": 109,
-   "chapters": 13,
-   "size": "١٫٩ ميجا",
-   "cover": "htmlcss-intermediate-cover.png",
+   "pages": 65,
+   "chapters": 7,
+   "size": "١٫٤ ميجا",
+   "cover": "htmlcss-intermediate-cover.webp",
    "preview": [
     "htmlcss-intermediate-preview-01.webp",
     "htmlcss-intermediate-preview-02.webp",
@@ -1278,7 +1278,7 @@
    "promise": "تكتب كود غير متزامن تعرف فيه مين بينفّذ إمتى، وتختبره بأدوات Node نفسها، وتفكّك الـevent loop بدل ما تحفظه.",
    "pages": 65,
    "chapters": 12,
-   "size": "١٫١ ميجا",
+   "size": "١٫٢ ميجا",
    "cover": "js-advanced-cover.webp",
    "file": "js-advanced-book.pdf",
    "preview": [
@@ -1615,6 +1615,32 @@
     "php-advanced-preview-08.webp",
     "php-advanced-preview-09.webp",
     "php-advanced-preview-10.webp"
+   ],
+   "hidden": true
+  },
+  {
+   "id": "ts-advanced",
+   "track": "typescript",
+   "level": "advanced",
+   "title": "TypeScript للمستوى المتقدم",
+   "status": "ready",
+   "promise": "تشتق أنواع من أنواع، وتمنع خلط القيم المتشابهة، وتوسّع أنواع مكتبة من غير ما تعدّلها.",
+   "pages": 65,
+   "chapters": 12,
+   "size": "١٫٥ ميجا",
+   "cover": "ts-advanced-cover.webp",
+   "file": "ts-advanced-book.pdf",
+   "preview": [
+    "ts-advanced-preview-01.webp",
+    "ts-advanced-preview-02.webp",
+    "ts-advanced-preview-03.webp",
+    "ts-advanced-preview-04.webp",
+    "ts-advanced-preview-05.webp",
+    "ts-advanced-preview-06.webp",
+    "ts-advanced-preview-07.webp",
+    "ts-advanced-preview-08.webp",
+    "ts-advanced-preview-09.webp",
+    "ts-advanced-preview-10.webp"
    ],
    "hidden": true
   }
