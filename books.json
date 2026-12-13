@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T17:43:35+02:00",
+ "updated": "2026-12-13T17:44:56+02:00",
  "base": "https://motech-books.motechacademyeg.workers.dev/",
  "tracks": [
   {
@@ -1063,10 +1063,10 @@
    "title": "جافا بعد الأساسيات",
    "status": "ready",
    "file": "java-intermediate-book.pdf",
-   "pages": 123,
-   "chapters": 11,
-   "size": "٠٫٣ ميجا",
-   "cover": "java-intermediate-cover.png",
+   "pages": 64,
+   "chapters": 8,
+   "size": "١٫١ ميجا",
+   "cover": "java-intermediate-cover.webp",
    "preview": [
     "java-intermediate-preview-01.webp",
     "java-intermediate-preview-02.webp",
@@ -1079,7 +1079,7 @@
     "java-intermediate-preview-09.webp",
     "java-intermediate-preview-10.webp"
    ],
-   "promise": "بعد الكتاب ده تكتب كود جافا منظّم: وراثة وواجهات، ومجموعات List وSet وMap، وأنواع عامة، وستريمز وlambda، وتتعامل مع الاستثناءات والملفات، وتخلص مشروع نظام مكتبة شغال.",
+   "promise": "تكتب كلاسات بكائنات ووراثة، وتغلّف البيانات، وتجمّع في مجموعات، وتحمي البرنامج بالاستثناءات.",
    "hidden": true,
    "noExtras": "الكود بيكتب sales.csv/library.csv بنفسه (Files.writeString)."
   },
