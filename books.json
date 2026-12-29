@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-13T18:42:37+02:00",
- "base": "https://motech-books.motechacademyeg.workers.dev/",
+ "base": "https://motech-site.motechacademyeg.workers.dev/books/",
  "tracks": [
   {
    "id": "htmlcss",
@@ -173,7 +173,7 @@
    "pages": 77,
    "chapters": 11,
    "size": "٢٫٤ ميجا",
-   "cover": "htmlcss-beginner-cover.webp",
+   "cover": "htmlcss-beginner-cover-sm.webp",
    "preview": [
     "htmlcss-beginner-preview-01.webp",
     "htmlcss-beginner-preview-02.webp",
@@ -186,7 +186,7 @@
     "htmlcss-beginner-preview-09.webp",
     "htmlcss-beginner-preview-10.webp"
    ],
-   "file": "htmlcss-beginner-book.pdf",
+   "file": "htmlcss-beginner-book.51cdd347.pdf",
    "hidden": true
   },
   {
@@ -238,7 +238,7 @@
     "python-preview-09.webp",
     "python-preview-10.webp"
    ],
-   "file": "python-book.pdf",
+   "file": "python-beginner-book.pdf",
    "hidden": true
   },
   {
@@ -274,7 +274,7 @@
    "level": "beginner",
    "title": "جافا للمبتدئين",
    "status": "ready",
-   "file": "java-book.pdf",
+   "file": "java-beginner-book.pdf",
    "promise": "تكتب برنامج جافا كامل بيشتغل، وتخزن بياناتك في متغيرات، وتاخد قرارات بشروط، وتلف على البيانات بحلقات ودوال ومصفوفات.",
    "pages": 67,
    "chapters": 11,
@@ -330,7 +330,7 @@
    "pages": 49,
    "chapters": 10,
    "size": "١٫٠ ميجا",
-   "cover": "pm-cover.png",
+   "cover": "pm-cover.webp",
    "preview": [
     "pm-preview-01.webp",
     "pm-preview-02.webp",
@@ -373,7 +373,7 @@
    "pages": 60,
    "chapters": 13,
    "size": "١٫٥ ميجا",
-   "cover": "uiux-cover.png",
+   "cover": "uiux-cover.webp",
    "preview": [
     "uiux-preview-01.webp",
     "uiux-preview-02.webp",
@@ -471,7 +471,7 @@
     "php-preview-09.webp",
     "php-preview-10.webp"
    ],
-   "file": "php-book.pdf",
+   "file": "php-beginner-book.pdf",
    "hidden": true,
    "noExtras": "الكود بيعمل mkdir و new PDO اللي بيcreate القاعدة، و products.csv بيتكتب بـfopen(...,\"w\")."
   },
@@ -486,7 +486,7 @@
    "pages": 86,
    "chapters": 13,
    "size": "١٫٥ ميجا",
-   "cover": "linux-cover.png",
+   "cover": "linux-cover.webp",
    "preview": [
     "linux-preview-01.webp",
     "linux-preview-02.webp",
@@ -513,7 +513,7 @@
    "pages": 55,
    "chapters": 10,
    "size": "٠٫٧ ميجا",
-   "cover": "flutter-cover.png",
+   "cover": "flutter-cover.webp",
    "preview": [
     "flutter-preview-01.webp",
     "flutter-preview-02.webp",
@@ -551,7 +551,7 @@
     "database-preview-09.webp",
     "database-preview-10.webp"
    ],
-   "file": "database-book.pdf",
+   "file": "db-beginner-book.pdf",
    "hidden": true,
    "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
   },
@@ -577,7 +577,7 @@
     "analytics-preview-09.webp",
     "analytics-preview-10.webp"
    ],
-   "cover": "analytics-cover.png",
+   "cover": "analytics-cover.webp",
    "file": "analytics-book.pdf",
    "hidden": true,
    "extras": [
@@ -604,7 +604,7 @@
    "pages": 92,
    "chapters": 10,
    "size": "٠٫٩ ميجا",
-   "cover": "bi-cover.png",
+   "cover": "bi-cover.webp",
    "preview": [
     "bi-preview-01.webp",
     "bi-preview-02.webp",
@@ -661,7 +661,7 @@
    "pages": 69,
    "chapters": 12,
    "size": "٠٫٣ ميجا",
-   "cover": "gamedev-cover.png",
+   "cover": "gamedev-cover.webp",
    "preview": [
     "gamedev-preview-01.webp",
     "gamedev-preview-02.webp",
@@ -687,7 +687,7 @@
    "pages": 83,
    "chapters": 13,
    "size": "١٫٤ ميجا",
-   "cover": "security-cover.png",
+   "cover": "security-cover.webp",
    "preview": [
     "security-preview-01.webp",
     "security-preview-02.webp",
@@ -720,7 +720,7 @@
    "pages": 96,
    "chapters": 10,
    "size": "١٫٢ ميجا",
-   "cover": "datascience-cover.png",
+   "cover": "datascience-cover.webp",
    "preview": [
     "datascience-preview-01.webp",
     "datascience-preview-02.webp",
@@ -753,7 +753,7 @@
    "pages": 139,
    "chapters": 14,
    "size": "١٫٣ ميجا",
-   "cover": "robotics-beginner-cover.webp",
+   "cover": "robotics-cover.webp",
    "preview": [
     "robotics-preview-01.webp",
     "robotics-preview-02.webp",
@@ -779,7 +779,7 @@
    "pages": 93,
    "chapters": 14,
    "size": "١٫٠ ميجا",
-   "cover": "drone-cover.png",
+   "cover": "drone-cover.webp",
    "file": "drone-book.pdf",
    "preview": [
     "drone-preview-01.webp",
@@ -844,7 +844,7 @@
     "go-preview-09.webp",
     "go-preview-10.webp"
    ],
-   "file": "go-book.pdf",
+   "file": "go-beginner-book.pdf",
    "hidden": true
   },
   {
@@ -884,7 +884,7 @@
    "pages": 53,
    "chapters": 10,
    "size": "٠٫٧ ميجا",
-   "cover": "kotlin-cover.png",
+   "cover": "kotlin-cover.webp",
    "preview": [
     "kotlin-preview-01.webp",
     "kotlin-preview-02.webp",
@@ -909,7 +909,7 @@
    "pages": 120,
    "chapters": 14,
    "size": "١٫٤ ميجا",
-   "cover": "swift-cover.png",
+   "cover": "swift-cover.webp",
    "preview": [
     "swift-preview-01.webp",
     "swift-preview-02.webp",
@@ -935,7 +935,7 @@
    "pages": 93,
    "chapters": 13,
    "size": "١٫٤ ميجا",
-   "cover": "networks-cover.png",
+   "cover": "networks-cover.webp",
    "preview": [
     "networks-preview-01.webp",
     "networks-preview-02.webp",
@@ -961,7 +961,7 @@
    "pages": 62,
    "chapters": 12,
    "size": "١٫٠ ميجا",
-   "cover": "devops-cover.png",
+   "cover": "devops-cover.webp",
    "preview": [
     "devops-preview-01.webp",
     "devops-preview-02.webp",
@@ -987,7 +987,7 @@
    "pages": 109,
    "chapters": 16,
    "size": "١٫٩ ميجا",
-   "cover": "embedded-cover.png",
+   "cover": "embedded-cover.webp",
    "file": "embedded-book.pdf",
    "preview": [
     "embedded-preview-01.webp",
@@ -1013,7 +1013,7 @@
    "pages": 67,
    "chapters": 12,
    "size": "١٫٦ ميجا",
-   "cover": "university-cover.png",
+   "cover": "university-cover.webp",
    "preview": [
     "university-preview-01.webp",
     "university-preview-02.webp",
@@ -1040,7 +1040,7 @@
    "pages": 79,
    "chapters": 8,
    "size": "٠٫٧ ميجا",
-   "cover": "git-cover-v2.png",
+   "cover": "git-cover-v2.webp",
    "preview": [
     "git-preview-01.webp",
     "git-preview-02.webp",
