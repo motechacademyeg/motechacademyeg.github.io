@@ -187,7 +187,7 @@
     "htmlcss-beginner-preview-10.webp"
    ],
    "file": "htmlcss-beginner-book.51cdd347.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "htmlcss-intermediate",
@@ -238,7 +238,7 @@
     "python-preview-10.webp"
    ],
    "file": "python-beginner-book.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "python-intermediate",
@@ -290,7 +290,7 @@
     "java-preview-09.webp",
     "java-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "js-beginner",
@@ -316,7 +316,7 @@
     "js-beginner-preview-09.webp",
     "js-beginner-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "pm-beginner",
@@ -416,7 +416,7 @@
     "cpp-beginner-preview-09.webp",
     "cpp-beginner-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "csharp-beginner",
@@ -442,7 +442,7 @@
     "csharp-beginner-preview-09.webp",
     "csharp-beginner-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "php-beginner",
@@ -468,7 +468,7 @@
     "php-preview-10.webp"
    ],
    "file": "php-beginner-book.pdf",
-   "hidden": true,
+   "hidden": false,
    "noExtras": "الكود بيعمل mkdir و new PDO اللي بيcreate القاعدة، و products.csv بيتكتب بـfopen(...,\"w\")."
   },
   {
@@ -495,7 +495,7 @@
     "linux-preview-09.webp",
     "linux-preview-10.webp"
    ],
-   "hidden": true,
+   "hidden": false,
    "noExtras": "المسارات جزء من أوامر mkdir/touch اللي الطالب بينفّذها بنفسه."
   },
   {
@@ -547,7 +547,7 @@
     "database-preview-10.webp"
    ],
    "file": "db-beginner-book.pdf",
-   "hidden": true,
+   "hidden": false,
    "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
   },
   {
@@ -693,7 +693,7 @@
     "security-preview-10.webp"
    ],
    "file": "cybersecurity-book.pdf",
-   "hidden": true,
+   "hidden": false,
    "extras": [
     {
      "label": "cyber-lab.zip",
@@ -808,7 +808,7 @@
     "typescript-preview-10.webp"
    ],
    "file": "typescript-book.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "go-beginner",
@@ -834,7 +834,7 @@
     "go-preview-10.webp"
    ],
    "file": "go-beginner-book.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "rust-beginner",
@@ -860,7 +860,7 @@
     "rust-beginner-preview-09.webp",
     "rust-beginner-preview-10.webp"
    ],
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "kotlin-beginner",
@@ -936,7 +936,7 @@
     "networks-preview-10.webp"
    ],
    "file": "networks-book.pdf",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "devops-beginner",
@@ -1038,7 +1038,7 @@
     "git-preview-10.webp"
    ],
    "promise": "بعد الكتاب ده تعمل مستودع وتتابع كل تغيير في شغلك، وتشتغل على فرع لوحدك، وتدمج الفروع وتصلّح التعارضات، وترفع مشروعك على مستودع بعيد (remote).",
-   "hidden": true
+   "hidden": false
   },
   {
    "id": "java-intermediate",
