@@ -401,7 +401,7 @@ dialog.gate::backdrop { background: rgba(4,6,5,.86); }
   function readyIn(trackId) {
     return booksIn(trackId).filter(function (b) { return b.status === "ready"; }).length;
   }
-  function url(file) { return data.base + file; }
+  function url(file) { return /^https?:\/\//.test(file) ? file : data.base + file; }
 
   /* ---------- رقم الواتساب + التحميل ---------- */
   function normPhone(raw) {
