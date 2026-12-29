@@ -174,18 +174,7 @@
    "chapters": 11,
    "size": "٢٫٤ ميجا",
    "cover": "htmlcss-beginner-cover-sm.webp",
-   "preview": [
-    "htmlcss-beginner-preview-01.webp",
-    "htmlcss-beginner-preview-02.webp",
-    "htmlcss-beginner-preview-03.webp",
-    "htmlcss-beginner-preview-04.webp",
-    "htmlcss-beginner-preview-05.webp",
-    "htmlcss-beginner-preview-06.webp",
-    "htmlcss-beginner-preview-07.webp",
-    "htmlcss-beginner-preview-08.webp",
-    "htmlcss-beginner-preview-09.webp",
-    "htmlcss-beginner-preview-10.webp"
-   ],
+   "preview": [],
    "file": "htmlcss-beginner-book.51cdd347.pdf",
    "hidden": false
   },
@@ -225,18 +214,7 @@
    "chapters": 7,
    "size": "١٫٣ ميجا",
    "cover": "python-beginner-cover.webp",
-   "preview": [
-    "python-preview-01.webp",
-    "python-preview-02.webp",
-    "python-preview-03.webp",
-    "python-preview-04.webp",
-    "python-preview-05.webp",
-    "python-preview-06.webp",
-    "python-preview-07.webp",
-    "python-preview-08.webp",
-    "python-preview-09.webp",
-    "python-preview-10.webp"
-   ],
+   "preview": [],
    "file": "python-beginner-book.pdf",
    "hidden": false
   },
@@ -278,18 +256,7 @@
    "chapters": 11,
    "size": "١٫٣ ميجا",
    "cover": "java-beginner-cover.webp",
-   "preview": [
-    "java-preview-01.webp",
-    "java-preview-02.webp",
-    "java-preview-03.webp",
-    "java-preview-04.webp",
-    "java-preview-05.webp",
-    "java-preview-06.webp",
-    "java-preview-07.webp",
-    "java-preview-08.webp",
-    "java-preview-09.webp",
-    "java-preview-10.webp"
-   ],
+   "preview": [],
    "hidden": false
   },
   {
@@ -455,18 +422,7 @@
    "chapters": 7,
    "size": "١٫٣ ميجا",
    "cover": "php-beginner-cover.webp",
-   "preview": [
-    "php-preview-01.webp",
-    "php-preview-02.webp",
-    "php-preview-03.webp",
-    "php-preview-04.webp",
-    "php-preview-05.webp",
-    "php-preview-06.webp",
-    "php-preview-07.webp",
-    "php-preview-08.webp",
-    "php-preview-09.webp",
-    "php-preview-10.webp"
-   ],
+   "preview": [],
    "file": "php-beginner-book.pdf",
    "hidden": false,
    "noExtras": "الكود بيعمل mkdir و new PDO اللي بيcreate القاعدة، و products.csv بيتكتب بـfopen(...,\"w\")."
@@ -534,18 +490,7 @@
    "chapters": 5,
    "size": "١٫٣ ميجا",
    "cover": "db-beginner-cover.webp",
-   "preview": [
-    "database-preview-01.webp",
-    "database-preview-02.webp",
-    "database-preview-03.webp",
-    "database-preview-04.webp",
-    "database-preview-05.webp",
-    "database-preview-06.webp",
-    "database-preview-07.webp",
-    "database-preview-08.webp",
-    "database-preview-09.webp",
-    "database-preview-10.webp"
-   ],
+   "preview": [],
    "file": "db-beginner-book.pdf",
    "hidden": false,
    "noExtras": "قاعدة library.db بيتعملها create بأمر sqlite3 جوه الدرس."
@@ -821,18 +766,7 @@
    "chapters": 7,
    "size": "١٫٢ ميجا",
    "cover": "go-beginner-cover.webp",
-   "preview": [
-    "go-preview-01.webp",
-    "go-preview-02.webp",
-    "go-preview-03.webp",
-    "go-preview-04.webp",
-    "go-preview-05.webp",
-    "go-preview-06.webp",
-    "go-preview-07.webp",
-    "go-preview-08.webp",
-    "go-preview-09.webp",
-    "go-preview-10.webp"
-   ],
+   "preview": [],
    "file": "go-beginner-book.pdf",
    "hidden": false
   },
