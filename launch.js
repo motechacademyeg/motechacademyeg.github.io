@@ -3,10 +3,10 @@
    بعد الموعد: الموقع الحقيقي، من غير أي تعديل بالإيد يوم الافتتاح.
    ملاحظة: ده تنظيم للعرض بس. الحماية الحقيقية للدروس على الوركر. */
 (function () {
-  var AT = new Date("2027-01-01T00:05:00+02:00").getTime();
+  var AT = new Date("2027-01-01T20:00:00+02:00").getTime();
 
   /* الأكاديمية نفسها. الرابط بيظهر بعد الافتتاح بس، والوركر نفسه محمي بالتاريخ. */
-  var LESSONS = "https://motech-lessons.motechacademyeg.workers.dev/";
+  var LESSONS = "https://motech-site.motechacademyeg.workers.dev/";
 
   function isOpen(ts) {
     return (typeof ts === "number" ? ts : Date.now()) >= AT;
